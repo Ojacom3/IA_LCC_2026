@@ -1,0 +1,23 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno y claves
+.env
+.env.*
+
+# Excepción: plantilla de variables
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ChromaDB (base de datos local)
+chroma/
