@@ -13,6 +13,7 @@ from app.chunk import chunk_text
 from app.embed import GoogleAIEmbedder
 from app.store import ChromaStore
 
+from app.generate import GeminiGenerator
 
 app = FastAPI(
     title="RAG API",
@@ -115,13 +116,33 @@ def query_documents(request: QueryRequest):
     if not question:
         raise HTTPException(status_code=400, detail="La pregunta no puede estar vacía.")
 
-    # Generate the question embedding.
-    embedder = GoogleAIEmbedder()
-    question_embedding = embedder.embed_text(question)
+    try:
+        # 1. Generate the question embedding.
+        embedder = GoogleAIEmbedder()
+        question_embedding = embedder.embed_text(question)
 
-    # Retrieve relevant chunks.
-    store = ChromaStore()
+        # 2. Retrieve relevant chunks.
+        store = ChromaStore()
 
-    results = store.query(embedding=question_embedding, n_results=request.top_k)
+        results = store.query(embedding=question_embedding, n_results=request.top_k)
 
-    return {"question": question, "retrieved_count": len(results), "results": results}
+        # 3. Generate an answer using retrieved evidence.
+        generator = GeminiGenerator()
+
+        generated = generator.generate_answer(
+            question=question, retrieved_chunks=results
+        )
+
+        # 4. Return the complete response.
+        return {
+            "question": question,
+            "answer": generated["answer"],
+            "abstained": generated["abstained"],
+            "citations": generated["citations"],
+            "retrieved_count": len(results),
+        }
+
+    except Exception as error:
+        raise HTTPException(
+            status_code=502, detail=f"Error al procesar la consulta: {str(error)}"
+        )

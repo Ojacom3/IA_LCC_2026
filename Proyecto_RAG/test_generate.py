@@ -16,7 +16,7 @@ retrieved_chunks = [
     }
 ]
 
-question = "¿Qué institución publica información sobre el desarrollo urbano de Cancún?"
+question = "¿Cuál es la capital de Japón?"
 
 # Initialize the generator.
 generator = GeminiGenerator()

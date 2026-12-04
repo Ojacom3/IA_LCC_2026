@@ -1,0 +1,178 @@
+"""
+Streamlit interface for the RAG application.
+
+All backend operations are performed through FastAPI.
+"""
+
+import requests
+import streamlit as st
+
+
+# --------------------------------------------------
+# Configuration
+# --------------------------------------------------
+
+API_URL = "http://127.0.0.1:8000"
+
+
+# --------------------------------------------------
+# Page configuration
+# --------------------------------------------------
+
+st.set_page_config(page_title="RAG Chatbot", page_icon="📚", layout="wide")
+
+st.title("📚 RAG Chatbot")
+st.caption("Asistente de preguntas y respuestas basado en documentos.")
+
+
+# --------------------------------------------------
+# Session state
+# --------------------------------------------------
+
+if "messages" not in st.session_state:
+    st.session_state.messages = []
+
+
+# --------------------------------------------------
+# Sidebar: document ingestion
+# --------------------------------------------------
+
+with st.sidebar:
+    st.header("Gestión de documentos")
+
+    st.write("Incorpora documentos para que el chatbot pueda consultarlos.")
+
+    uploaded_file = st.file_uploader("Selecciona un documento", type=["txt", "md"])
+
+    if st.button(
+        "Incorporar documento", disabled=uploaded_file is None, use_container_width=True
+    ):
+        try:
+            with st.spinner("Procesando documento..."):
+                response = requests.post(
+                    f"{API_URL}/ingest",
+                    files={
+                        "file": (
+                            uploaded_file.name,
+                            uploaded_file.getvalue(),
+                            uploaded_file.type or "text/plain",
+                        )
+                    },
+                    timeout=180,
+                )
+
+                response.raise_for_status()
+                data = response.json()
+
+            st.success("Documento incorporado correctamente.")
+
+            st.write(f"**Archivo:** {data['source']}")
+            st.write(f"**Fragmentos agregados:** {data['chunks_added']}")
+            st.write(f"**Total de fragmentos:** {data['total_chunks']}")
+
+        except requests.RequestException as error:
+            st.error(f"Error al incorporar el documento: {error}")
+
+        except (ValueError, KeyError) as error:
+            st.error(f"Respuesta inesperada de la API: {error}")
+
+    st.divider()
+
+    if st.button("Limpiar conversación", use_container_width=True):
+        st.session_state.messages = []
+        st.rerun()
+
+    st.caption("Backend: FastAPI · ChromaDB · Google AI")
+
+
+# --------------------------------------------------
+# Chat history
+# --------------------------------------------------
+
+for message in st.session_state.messages:
+    with st.chat_message(message["role"]):
+        st.markdown(message["content"])
+
+        if message["role"] == "assistant" and message.get("citations"):
+            with st.expander("Consultar fuentes"):
+                for citation in message["citations"]:
+                    st.markdown(f"**[{citation['index']}] {citation['source']}**")
+
+                    st.write(citation["text"])
+
+
+# --------------------------------------------------
+# Chat input
+# --------------------------------------------------
+
+question = st.chat_input("Escribe tu pregunta...")
+
+if question:
+    # Display and save user message.
+    st.session_state.messages.append({"role": "user", "content": question})
+
+    with st.chat_message("user"):
+        st.markdown(question)
+
+    # Query the FastAPI backend.
+    with st.chat_message("assistant"):
+        try:
+            with st.spinner("Buscando información..."):
+                response = requests.post(
+                    f"{API_URL}/query",
+                    json={"question": question, "top_k": 3},
+                    timeout=180,
+                )
+
+                response.raise_for_status()
+                data = response.json()
+
+            answer = data["answer"]
+            citations = data.get("citations", [])
+
+            st.markdown(answer)
+
+            if data.get("abstained"):
+                st.info("No se encontró evidencia suficiente.")
+
+            if citations:
+                with st.expander("Consultar fuentes"):
+                    for citation in citations:
+                        st.markdown(f"**[{citation['index']}] {citation['source']}**")
+
+                        st.write(citation["text"])
+
+            st.session_state.messages.append(
+                {"role": "assistant", "content": answer, "citations": citations}
+            )
+
+        except requests.HTTPError as error:
+            detail = response.text
+            error_message = f"No fue posible procesar la consulta: {detail}"
+
+            st.error(error_message)
+
+            st.session_state.messages.append(
+                {"role": "assistant", "content": error_message, "citations": []}
+            )
+
+        except requests.RequestException as error:
+            error_message = (
+                "No se pudo establecer comunicación con FastAPI. "
+                "Comprueba que el servidor esté funcionando."
+            )
+
+            st.error(f"{error_message}\n\nDetalle: {error}")
+
+            st.session_state.messages.append(
+                {"role": "assistant", "content": error_message, "citations": []}
+            )
+
+        except (ValueError, KeyError) as error:
+            error_message = f"La API devolvió una respuesta inesperada: {error}"
+
+            st.error(error_message)
+
+            st.session_state.messages.append(
+                {"role": "assistant", "content": error_message, "citations": []}
+            )
