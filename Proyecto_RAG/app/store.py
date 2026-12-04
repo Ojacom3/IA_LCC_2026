@@ -58,22 +58,26 @@ class ChromaStore:
 
         return ids
 
-    def query(self, embedding: list[float], n_results: int = 3) -> list[dict]:
-        """
-        Retrieve the most similar chunks to a query embedding.
-        """
-
+    def query(
+        self, embedding: list[float], n_results: int = 3, source: str | None = None
+    ) -> list[dict]:
         if n_results <= 0:
             raise ValueError("n_results must be greater than zero.")
 
         if self.collection.count() == 0:
             return []
 
-        results = self.collection.query(
-            query_embeddings=[embedding],
-            n_results=min(n_results, self.collection.count()),
-            include=["documents", "metadatas", "distances"],
-        )
+        query_args = {
+            "query_embeddings": [embedding],
+            "n_results": min(n_results, self.collection.count()),
+            "include": ["documents", "metadatas", "distances"],
+        }
+
+        # Si se especifica un archivo, limitar la búsqueda a su contenido.
+        if source is not None:
+            query_args["where"] = {"source": source}
+
+        results = self.collection.query(**query_args)
 
         matches = []
 
@@ -86,7 +90,6 @@ class ChromaStore:
                     "distance": results["distances"][0][i],
                 }
             )
-
         return matches
 
     def count(self) -> int:

@@ -15,6 +15,9 @@ from app.store import ChromaStore
 
 from app.generate import GeminiGenerator
 
+from urllib.parse import unquote
+
+
 app = FastAPI(
     title="RAG API",
     description="API para ingesta y recuperación de información",
@@ -28,8 +31,9 @@ app = FastAPI(
 
 
 class QueryRequest(BaseModel):
-    question: str = Field(min_length=1)
-    top_k: int = Field(default=3, gt=0, le=20)
+    question: str
+    top_k: int = Field(default=3, ge=1, le=20)
+    source: str | None = None
 
 
 # --------------------------------------------------
@@ -124,7 +128,9 @@ def query_documents(request: QueryRequest):
         # 2. Retrieve relevant chunks.
         store = ChromaStore()
 
-        results = store.query(embedding=question_embedding, n_results=request.top_k)
+        results = store.query(
+            embedding=question_embedding, n_results=request.top_k, source=request.source
+        )
 
         # 3. Generate an answer using retrieved evidence.
         generator = GeminiGenerator()
@@ -146,3 +152,26 @@ def query_documents(request: QueryRequest):
         raise HTTPException(
             status_code=502, detail=f"Error al procesar la consulta: {str(error)}"
         )
+
+
+@app.delete("/documents/{source}")
+def delete_document(source: str):
+    source = unquote(source)
+
+    store = ChromaStore()
+
+    existing = store.collection.get(where={"source": source}, include=[])
+
+    if not existing["ids"]:
+        raise HTTPException(status_code=404, detail=f"Document '{source}' not found.")
+
+    chunks_deleted = len(existing["ids"])
+
+    store.delete_source(source)
+
+    return {
+        "message": "Document deleted successfully.",
+        "source": source,
+        "chunks_deleted": chunks_deleted,
+        "remaining_chunks": store.count(),
+    }
