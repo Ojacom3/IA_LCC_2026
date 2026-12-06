@@ -44,39 +44,37 @@ with st.sidebar:
 
     st.write("Incorpora documentos para que el chatbot pueda consultarlos.")
 
-    uploaded_file = st.file_uploader("Selecciona un documento", type=["txt", "md"])
+    uploaded_files = st.file_uploader(
+        "Selecciona los documentos geográficos",
+        type=["txt", "md"],
+        accept_multiple_files=True,
+    )
 
-    if st.button(
-        "Incorporar documento", disabled=uploaded_file is None, use_container_width=True
-    ):
-        try:
-            with st.spinner("Procesando documento..."):
-                response = requests.post(
-                    f"{API_URL}/ingest",
-                    files={
-                        "file": (
-                            uploaded_file.name,
-                            uploaded_file.getvalue(),
-                            uploaded_file.type or "text/plain",
-                        )
-                    },
-                    timeout=180,
-                )
+    if uploaded_files and st.button("Incorporar documentos"):
+        files = [
+            ("files", (file.name, file.getvalue(), "text/plain"))
+            for file in uploaded_files
+        ]
 
-                response.raise_for_status()
-                data = response.json()
+        response = requests.post(f"{API_URL}/ingest", files=files)
 
-            st.success("Documento incorporado correctamente.")
+        if response.status_code == 200:
+            data = response.json()
 
-            st.write(f"**Archivo:** {data['source']}")
-            st.write(f"**Fragmentos agregados:** {data['chunks_added']}")
-            st.write(f"**Total de fragmentos:** {data['total_chunks']}")
+            st.success(
+                f"Proceso finalizado: {data['successful']} documentos incorporados."
+            )
 
-        except requests.RequestException as error:
-            st.error(f"Error al incorporar el documento: {error}")
+            for result in data["results"]:
+                if result["status"] == "success":
+                    st.write(f"✅ {result['source']}")
+                else:
+                    st.write(f"❌ {result['source']}: {result['message']}")
 
-        except (ValueError, KeyError) as error:
-            st.error(f"Respuesta inesperada de la API: {error}")
+            st.rerun()
+
+        else:
+            st.error(f"Error: {response.text}")
 
     st.divider()
 

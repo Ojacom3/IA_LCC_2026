@@ -52,52 +52,79 @@ def health_check():
 
 
 @app.post("/ingest")
-async def ingest_document(file: UploadFile = File(...)):
+async def ingest_documents(files: list[UploadFile] = File(...)):
 
-    # Validate file extension.
-    filename = Path(file.filename or "").name
-    extension = Path(filename).suffix.lower()
-
-    if extension not in {".txt", ".md"}:
-        raise HTTPException(
-            status_code=400, detail="Solo se permiten archivos .txt y .md."
-        )
-
-    # Read and decode file content.
-    content = await file.read()
-
-    if not content:
-        raise HTTPException(status_code=400, detail="El archivo está vacío.")
-
-    try:
-        text = content.decode("utf-8-sig").strip()
-    except UnicodeDecodeError:
-        raise HTTPException(
-            status_code=400, detail="No fue posible leer el archivo como UTF-8."
-        )
-
-    if not text:
-        raise HTTPException(status_code=400, detail="El documento no contiene texto.")
-
-    # Cada archivo representa un distrito completo.
-    chunks = [Chunk(index=0, text=text)]
-
-    # Generate embeddings.
     embedder = GoogleAIEmbedder()
-    embeddings = embedder.embed_texts([chunk.text for chunk in chunks])
-
-    # Store chunks and embeddings.
     store = ChromaStore()
 
-    # Remove the previous version if this filename was ingested before.
-    store.delete_source(filename)
+    results = []
 
-    ids = store.add_chunks(chunks=chunks, embeddings=embeddings, source=filename)
+    for file in files:
+        filename = Path(file.filename or "").name
+        extension = Path(filename).suffix.lower()
+
+        if extension not in {".txt", ".md"}:
+            results.append(
+                {
+                    "source": filename,
+                    "status": "error",
+                    "message": "Formato no permitido.",
+                }
+            )
+            continue
+
+        content = await file.read()
+
+        try:
+            text = content.decode("utf-8-sig").strip()
+        except UnicodeDecodeError:
+            results.append(
+                {
+                    "source": filename,
+                    "status": "error",
+                    "message": "El archivo no tiene codificación UTF-8.",
+                }
+            )
+            continue
+
+        if not text:
+            results.append(
+                {
+                    "source": filename,
+                    "status": "error",
+                    "message": "El documento está vacío.",
+                }
+            )
+            continue
+
+        # Un documento representa un distrito completo.
+        chunks = [Chunk(index=0, text=text)]
+
+        try:
+            embeddings = embedder.embed_texts([chunk.text for chunk in chunks])
+
+            # Reemplazar una versión anterior del documento.
+            store.delete_source(filename)
+
+            ids = store.add_chunks(
+                chunks=chunks, embeddings=embeddings, source=filename
+            )
+
+            results.append(
+                {"source": filename, "status": "success", "chunks_added": len(ids)}
+            )
+
+        except Exception as error:
+            results.append(
+                {"source": filename, "status": "error", "message": str(error)}
+            )
 
     return {
-        "message": "Documento incorporado correctamente.",
-        "source": filename,
-        "chunks_added": len(ids),
+        "message": "Proceso de ingesta finalizado.",
+        "files_processed": len(results),
+        "successful": sum(r["status"] == "success" for r in results),
+        "failed": sum(r["status"] == "error" for r in results),
+        "results": results,
         "total_chunks": store.count(),
     }
 
