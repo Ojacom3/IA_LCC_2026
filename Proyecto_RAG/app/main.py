@@ -175,3 +175,27 @@ def delete_document(source: str):
         "chunks_deleted": chunks_deleted,
         "remaining_chunks": store.count(),
     }
+
+
+@app.get("/documents")
+def list_documents():
+    store = ChromaStore()
+
+    results = store.collection.get(include=["metadatas"])
+
+    document_counts = {}
+
+    for metadata in results["metadatas"]:
+        source = metadata["source"]
+        document_counts[source] = document_counts.get(source, 0) + 1
+
+    documents = [
+        {"source": source, "chunks": count}
+        for source, count in sorted(document_counts.items())
+    ]
+
+    return {
+        "documents": documents,
+        "total_documents": len(documents),
+        "total_chunks": store.count(),
+    }

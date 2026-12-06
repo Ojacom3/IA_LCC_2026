@@ -7,6 +7,8 @@ All backend operations are performed through FastAPI.
 import requests
 import streamlit as st
 
+from urllib.parse import quote
+
 
 # --------------------------------------------------
 # Configuration
@@ -78,6 +80,62 @@ with st.sidebar:
 
     st.divider()
 
+    st.header("Documentos indexados")
+
+    try:
+        documents_response = requests.get(f"{API_URL}/documents", timeout=15)
+        documents_response.raise_for_status()
+
+        documents_data = documents_response.json()
+        documents = documents_data["documents"]
+
+        st.caption(
+            f"Documentos: {documents_data['total_documents']} "
+            f"· Fragmentos: {documents_data['total_chunks']}"
+        )
+
+        document_options = ["Todos los documentos"] + [
+            document["source"] for document in documents
+        ]
+
+        selected_document = st.selectbox(
+            "Consultar documentos", options=document_options
+        )
+
+        source_filter = (
+            None if selected_document == "Todos los documentos" else selected_document
+        )
+
+        if source_filter is not None:
+            st.caption(
+                f"Fragmentos indexados: "
+                f"{next(d['chunks'] for d in documents if d['source'] == source_filter)}"
+            )
+
+            confirm_delete = st.checkbox(f"Confirmar eliminación de {source_filter}")
+
+            if st.button(
+                "Eliminar documento",
+                disabled=not confirm_delete,
+                use_container_width=True,
+            ):
+                try:
+                    delete_response = requests.delete(
+                        f"{API_URL}/documents/{quote(source_filter, safe='')}",
+                        timeout=30,
+                    )
+                    delete_response.raise_for_status()
+
+                    st.success("Documento eliminado correctamente.")
+                    st.rerun()
+
+                except requests.RequestException as error:
+                    st.error(f"No fue posible eliminar el documento: {error}")
+
+    except requests.RequestException as error:
+        source_filter = None
+        st.error(f"No fue posible consultar los documentos: {error}")
+
     if st.button("Limpiar conversación", use_container_width=True):
         st.session_state.messages = []
         st.rerun()
@@ -118,10 +176,14 @@ if question:
     with st.chat_message("assistant"):
         try:
             with st.spinner("Buscando información..."):
+                query_payload = {
+                    "question": question,
+                    "top_k": 3,
+                    "source": source_filter,
+                }
+
                 response = requests.post(
-                    f"{API_URL}/query",
-                    json={"question": question, "top_k": 3},
-                    timeout=180,
+                    f"{API_URL}/query", json=query_payload, timeout=180
                 )
 
                 response.raise_for_status()
