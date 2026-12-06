@@ -1,0 +1,854 @@
+INFORMACIÓN GEOGRÁFICA DE DISTRITO 10
+Municipio: Benito Juárez
+Localidad: Cancún
+
+LUGARES
+- CLASES DE RUSO
+- Soriana
+- Composto
+- Chedraui
+- Rotonda Villa Maya
+- Alberca Villa Maya
+- Little Álamos
+- Rotonda Catania
+- María Desatadora de Nudos
+- Farmacias Similares
+- Dr. Simi
+- Oxxo
+- Cerrada Frailes
+- Cerrada Gallegos
+- Cerrada Alcázares
+- Cerrada Torre Vieja
+- Cerrada Zaragoza
+- Cerrada La Coruña
+- Cerrada Colmenar
+- Cerrada Almeria
+- Cerrada Palmilla
+- Cerrada Miraflores
+- Cerrada Mediterráneo
+- Cerrada Catalán
+- Cerrada Osasuna
+- Cerrada Serrania
+- Cerrada Dunas Doradas
+- Cerrada Llano Grande
+- Cerrada El Palomar
+- 7-Eleven
+- Cerrada Carpentier
+- Cerrada Las Fuentes
+- Cerrada Las Lomas
+- Cerrada Manglar
+- Starbucks
+- Cerrada El Ruedo
+- Cerrada Bécquer
+- Supermanzana 325
+- Supermanzana 327
+- Supermanzana 326
+- Supermanzana 333
+- Supermanzana 332
+- Supermaznana 331
+- Supermanzana 334
+- Supermanzana 340
+- Supermanzana 341
+- Supermanzana 342
+- Supermanzana 343
+- Supermanzana 337
+- Supermanzana 338
+- Supermanzana 339
+- Supermanzana 335
+- Supermanzana 330
+- Supermanzana 329
+- Plaza Arbolada
+- Residencial Rio by Cumbres
+- Andria 4.ª Etapa
+- Andria 3.ª Etapa
+- Andria 2.ª Etapa
+- Andria 1.ª Etapa
+
+CALLES Y VIALIDADES
+- Calle Paseo de Alicante
+- Calle Porto Novo
+- Porto Novo
+- Avenida Río Niágara
+- Privada Porto Stefano
+- Privada Porto Chavarí
+- Catalán
+- Privada Porto Benedetti
+- Avenida 145
+- Privada Porto Velani
+- Calle Paseo de Aragón
+- Calle Paseo de Cataluña
+- Calle Da Vinci
+- Paseo de Alicante
+- Calle Paseo de Valenciana
+- Porto Calabria
+- Privada Porto Carlo
+- Privada Porto Viareggio
+- Calle Carrinton
+- Calle Paseo de la Mancha
+- Calle de los Reyes
+- Coronel
+- Privada Porto Nápoli
+- Porto Taranto
+- Cerrada Mediterráneo
+- Calle Miles
+- Privada Porto Bonelli
+- Calle Eiffel
+- Privada Porto Génova
+- Privada Porto Venere
+- Privada Porto Capri
+- Porto Messina
+- Porto Parma
+- Ponce
+- Privada Porto Urandi
+- Cerrada Porto Llerandi
+- Calle Legorreta
+- Privada Porto Madero
+- Porto Torino
+- Calle Sullivan
+- Privada Porto Vecchio
+- Calle Paseo de Baleares
+- Calle Izquierdo
+- Porto Milano
+- Cerrada Barcelona
+- Calle Murillo
+- Porto Foggia
+- Privada Porto Pisa
+- Privada Porto Donato
+- Mérida
+- Porto Speza
+- Porto Sofia
+- Privada Porto Comacchio
+- Privada Porto Llerandi
+- Privada Porto Venecia
+- Porto Siracusa
+- Almería
+- Privada Porto Carrara
+- Porto Palermo
+- Porto Catania
+- Privada Porto Giorgio
+- Calle Soriano
+- Calle Paseo de Málaga
+- Privada Porto Alberti
+- Privada Porto Caglairi
+- En Privada Miramar
+- Porto Benevento
+- Calle Porto Ferrato
+- Calle Paseo de Cádiz
+- Calle Miguel Ángel
+- Calle Paseo de Burgos
+- Murcia
+- Calle Paseo de León
+- Paseo de Salamanca
+- Privada Porto Pizza
+- Avenida Rodin
+- Isla del Rey
+- Sierra Morena
+- Calle Tolsá
+- Calle Anguiano
+- Calle Gaudi
+- Mediterráneo
+- Barcelona
+- Avenida Chac Mool
+- Calle Rivera
+- Calle Porto Ferrari
+- Calle Bernini
+- Calle Frida Kahlo
+- Calle Barragán
+- Calle Agua
+- Calle Alberti
+- Avenida 135
+- Vizcaya
+- Calle Porto Milazzo
+- Avenida 127
+- Vista Azul
+- Calle Siqueiros
+- Calle Varo
+- Calle Leona Vicario
+- Calle Topasio
+- Calle Jade
+- Avenida Fonatur
+- Calle Zafiro
+- Islas Británicas
+- Islas del Egeo
+- Blvd. Paraíso Cancún
+- Islas Pescadores
+- Isla del Carmen
+- Islas Galápagos
+- Islas Caimán
+- Isla de Tremiti
+- Isla de Mallorca
+- Islas Hawái
+- Islas Bermudas
+- Islas Fiji
+- Islas Revillagigedo
+- Islas Jónicas
+- Avenida Islas Carolinas
+- Isla de Java
+- Calle Bahía
+- Calle Paseo de Segovia
+- Avenida Huayacán
+- Calle Paseo Arbolada
+- Calle Amate
+- Calle Abedul
+- Calle Arce
+- Calle Altea
+- Calle Alcanfor
+- Calle Ahuehuete
+- Calle Ceiba
+- Calle Banyan
+- Arbolada Norte
+- Calle Bellasombra
+- Calle Carpino
+- Calle Calistemo
+- Calle Castaño
+- Calle Cerecino
+- Calle Cirián
+- Calle Ciruelo
+- Calle Eucalipto
+- Calle Enebro
+- Calle Ficus
+- Calle Tamarindo
+- Calle Nispero
+- Calle Mangle
+- Calle Lluvia de Oro
+- Calle Jacaranda
+- Calle Guanastle
+- Calle Fresno
+- Calle Secuoya
+- Calle Sabino
+- Calle Sauce
+- Calle Robina
+- Calle Olmo
+- Arbolada Sur
+- Calle Aponwao
+- Calle de las Arboledas
+- Privada de las Rosas
+- Privada Violetas
+- Calle Cumbu
+- Calle Kayab
+- Calle Chac
+- Privada Lirios
+- Calle Ek Chuah
+- Avenida Robles
+- Calle Cocotero
+- Avenida Jade
+- Privada Girasoles
+- Privada Gaviota
+- Calle Uayeb
+- Calle Xaman Ek
+- Calle Yamanek
+- Calle del Prado
+- Privada Cuyuni
+- Calle Hunab
+- Caleta
+- Calle Ix Tab
+- Privada Turquesa
+- Privada Coral
+- Calle Caracol
+- Calle Cuarzo
+- Avenida Hunab
+- Circuito Hunab
+- Calle Brisa
+- Avenida de las Palmas
+- Mora
+- Calle Esmeralda
+- Avenida Los Arboles
+- Calle Turquesa
+- Avenida Itzan Na
+- Calle Orquideas
+- Cerrada 1
+- Cerrada 2
+- Cerrada 3
+- Cerrada Icabru
+- Privada 2
+- Privada 1
+- Privada Higos
+- Privada Tamarindo
+- Privada Chirimato
+- Privada Frambuesa
+- Privada Mandarina
+- Privada Nisperos
+- Avenida Mar del Sur
+- Privada Lichi
+- Privada Arándanos
+- Avenida Mallorca
+- Privada Melocotón
+- Avenida Jardines de México
+- Prolongación Avenida 135
+- Avenida La Hacienda
+- Calle Zaragoza
+- Avenida Rioja
+- Calle de los Pirineos
+- Cerrada de Madrid
+- Calle Tenerife
+- Calle Cantabria
+- Cerrada Córdoba
+- Sofía
+- Calle Sevilla
+- Calle Santa Isabel
+- Cádiz
+- Calle Albacete
+- Ibiza
+- Canarias
+- Cerrada Osasuna
+- La Coruña
+- Calle Granada
+- Córdoba
+- Calle Córdoba
+- Osasuna
+- Pamplona
+- San Fernando
+- Calle Toledo
+- Cerrada Colón
+- Calle Santa María
+- Calle Santander
+- Gran Canaria
+- Cartagena
+- Castilla
+- Salamanca
+- Calle Colón
+- Cervantes
+- Fermin
+- Cáceres
+- Calle la Coruña
+- Avenida España
+- Avenida Sierra Madre
+- Porto Roma
+- Calle Faro
+- Calle Arena
+- Circuito Costa
+- Calle Arrecife
+- Avenida México
+- Fuente de Trevi
+- Fuente de Navona
+- Fuente de la Diana
+- Fuente de los Leones
+- Fuente de Neptuno
+- Paseo de las Fuentes
+- Fuente de Tebas
+- Fuente de Lourdes
+- Fuente de Pisa
+- Fuente de Pescador
+- Fuente de Tivoli
+- Fuente de Verona
+- Fuente de Quijote
+- Fuente de Cervantes
+- Fuente del Rey
+- Fuente de Hermes
+- Fuente de Jupiter
+- Fuente de Venus
+- Fuente de Versalles
+- Fuente de La Vida
+- Fuente Mágica
+- Fuente de los Delfines
+- Ciclopista Av. Huayacán
+- Circuito Hidalgo
+- Circuito del Pardo
+- Privada del Pardo
+- Circuito del Prado
+- Privada del Prado
+- Cerrada Miraflores
+- Circuito Miraflores
+- Cerrada Virreyes
+- San Sebastián
+- Avenida Villa Maya
+- Circuito Gallegos
+- Circuito Colmenar
+- Privada Hidalgo
+- Circuito Torre Vieja
+- Cerrada Torre Vieja
+- Avenida El Retiro
+- Circuito Frailes
+- Cerrada Frailes
+- Circuito Almeria
+- Cerrada Almeria
+- Cerrada Colmenar
+- Cerrada Pamplona
+- Madrid
+- Calle Palmilla
+- Calle El Callo
+- Calle Serapio Flota Mass
+- Calle Baja California
+- Calle Lázaro Cárdenas
+- Calle Pitahaya
+- Calle Tulipan
+- Calle Pukte
+- Calle Nance
+- Calle Mora
+- Calle Kaniste
+- Calle Junquillo
+- Calle Junipero
+- Calle Jicaro
+- Calle Jabin
+- Calle Helecho
+- Calle Granadillo
+- Calle Icaco
+- Calle Akits
+- Calle Bari
+- Calle Bonete
+- Calle Bromelia
+- Calle Caimito
+- Calle Chakah
+- Calle Ciricote
+- Calle Marte
+- Cerrada Alcázares
+- Calle Mayorca
+- Circuito Alcázares
+- Cerrada 4
+- Privada 4
+- Galicia
+- Calle Miro
+- Avenida Mayorca
+- Calle Villareal
+- Calle Amatista
+- Calle Ámbar
+- Calle Nogal
+- Calle Caoba
+- Calle Anona
+- Avenida Jardines del Sol
+- Calle Saramuyo
+- Calle Cereza
+- Calle Chicozapote
+- Calle Tecoma
+- Circuito Abedul
+- Calle Palma Kuká
+- Calle Kerpis
+- Calle Chit
+- Calle Huano
+- Calle Palma Real
+- Cerrada Xiat
+- Cerrada Sabal
+- CalleTasiste
+- Calle Nacax
+- Avenida Jardines de la Luna
+- Calle Noni
+- Circuito Chechen
+- Calle Makalis
+- Calle Pich
+- Calle Galeano
+- Calle Chacah
+- Calle Samaní
+- Calle Mangle Negro
+- Calle Mngle Botoncillo
+- Calle Mangle Blanco
+- Calle Mangle Rojo
+- Calle Fresa
+- Calle Dragon
+- Fénix
+- Calle Jupiter
+- Calle Menorca
+- Calle Jazmines
+- Calle Andromeda
+- Calle Casiopea
+- Calle Pegaso
+- Avenida Durango
+- Privada Kama Meru
+- Privada Chinak Merú
+- Circuito Palmanova
+- Calle Granate
+- Calle Venus
+- Calle Cocoyol
+- Privada Tulipanes
+- Calle Laguna
+- Calle Langosta
+- Avenida la Rioja
+- Isla de la Juventud
+- Isla de Aves
+- Calle Altamar
+- Calle Paseo de Andalucía
+- Virreyes
+- Calle Asturias
+- Calle San Lorenzo
+- Privada 3
+- Avenida Caroní
+- Privada Churún Merú
+- Cerrada Makalis 2
+- Calle Cedro
+- Córcega
+- Calle Valladolid
+- El Palomar
+- Llano Grande
+- Lontananza
+- Calle Cartagena
+- Monte Alto
+- Villa del Mar
+- Piedras Negras
+- El Retiro
+- El Manglar
+- Sendero
+- Limonaria
+- Alberti
+- Carpentier
+- Rulfo
+- Celas
+- Machado
+- Las Fuentes
+- Unamuno
+- Selva Negra
+- Chaparral
+- Páramo
+- Crepúsculo
+- Pastizales
+- La Cascada
+- Dunas Doradas
+- Las Lomas
+- Los Cafetales
+- Cañaveral
+- Cañotal
+- Ojo de Agua
+- Calle Flor de Naranjo
+- Valparaíso
+- Calle la Floresta
+- La Floresta
+- Vía Monte
+- Lagos
+- La Pradera
+- Manantial
+- Serrania
+- Matorral
+- Noria
+- Los Molinos
+- Granero
+- Paso de Piedras
+- La Huerta
+- El Ruedo
+- Arreola
+- Quevedo
+- Sabines
+- Mistral
+- Quiroga
+- Sábato
+- Martí
+- Neruda
+- Valle-Inclán
+- Darío
+- Jimenéz
+- Galeano
+- Paz
+- Benedetti
+- Bécquer
+- Cortázar
+- Castellano
+- Villoro
+- Nervo
+- Monsiváis
+- Baroja
+- Lope de Vega
+- García Lorca
+- Allende
+- Islas Mauricio
+- Isla Montserrat
+- Islas Cocos
+- Circuito Catania
+- Rua Capricornio
+- Calle Unicornio
+- Calle Osa Mayor
+- Calle Acuario
+- Calle Cangrejo
+- Calle C. Rogelio Castorena
+- Isla Mujeres
+- Privada Teya
+- Privada Celestun
+- Privada Forta
+- Calle Via Nogal
+- Calle Via Caoba
+- Jardines Bugambilias 04
+- Avenida Via Jarambia
+- Alcatraz
+- Calle Kings
+- Calle Priamo
+- Calle Mercurio
+- Calle Hidra
+- Calle Urano
+- Calle Río Sena
+- Calle Río Támesis
+- Calle Río Volga
+- Calle Río Orinoco
+- Calle Río Danubio
+- Calle Río Congo
+- Calle Río Grijalva
+- Calle Río Hudson
+- Calle Río de la Plata
+- Calle Río Nilo
+- Calle Río Misuri
+- Avenida Paseo del Río
+- Calle Río Amazonas
+- Calle Río Colorado
+- Calle Río Bravo
+- Calle Río Yukón
+- Calle Hercules
+- Calle Teseo
+- Calle Perseo
+- Cerrada Zaragoza
+- Calle Morocoy
+- Jirón
+- Avellaneda
+- Dam
+- Almonte
+- Portobello
+- Mayor
+- Arenal
+- Calle Cenote
+- Calle Lago
+- Calle Retorno Acantilado
+- Boulevard Cumbres Element
+- Calle Piedra
+- Calle Cantera
+- Calle Niebla
+- Calle Cielo
+- Calle Veleta
+- Calle Viento
+- Calle Ventisca
+- Calle Aura
+- Calle Aire
+- Calle Retorno Nube
+- Calle Risco
+- Calle Acantilado
+- Calle Lava
+- Calle Crater
+- Calle Antorcha
+- Calle Brasas
+- Calle Relámpago
+- Calle Llamarada
+- Calle Lumbre
+- Calle Volcan
+- Calle Cascada
+- Calle Cañada
+- Calle Lluvia
+- Calle Retorno Manglar
+- Calle Fuego
+- Calle Arcilla
+- Calle Caliza
+- Calle Duna
+- Calle Tierra
+- Calle Madison
+- Calle Madison R15
+- Calle Río Rhin
+- Calle Orquídea
+- Calle Saiba
+- Calle Tasiste
+- Calle Tule
+- Calle Tzalam
+- Calle Zapote
+- Fuentes de La Concordia
+- Calle Águila
+- Calle Madison R14
+- Jardines Bugambilias 05
+- Cont. Blvd. Paraíso Cancún
+- Islas del Canal
+- Islas de la Bahía
+- Isla de Colba
+- Islas Marianas
+- Islas Marquesas
+- Islas Marshall
+- Retiro
+- Recoletos
+- Preciados
+- Reforma
+- Betis
+- Uría
+- Via Monte
+- Rambla
+- Paulista
+- Triana
+- Paseo de Gracia
+- Altamirano
+- Benaventes
+- Rayuela
+- Vallejo
+- Gallegos
+- Fuente de las Cibeles
+- Calle Dalia 03
+- Calle Dalia 01
+- Calle Jardines Margaritas 01
+- Calle Jardines Margaritas 02
+- Calle Jardines Margaritas 10
+- Calle Dalia 05
+- Calle Dalia 02
+- Calle Jardines Margaritas 05
+- Calle Dalia 04
+- Calle Madison R13
+- Calle Madison R12
+- Calle Rioja
+- Privada Avere
+- Privada Valoare
+- Jardines del Sur 6
+- Calle Pelicano
+- Calle Ladera
+- Calle Retorno Ladera
+- Calle Manglar
+- Calle Manantial
+- Calle Océano
+- Calle Nube
+- Privada Homún
+- San Angelo
+- Calle Geiser
+- Calle Humo
+- Calle Ceniza
+- Calle Retorno Ceniza
+- Calle Retorno Manantial
+- Calle Retorno Risco
+- Calle Ciclón
+- Calle Retorno Brisa
+- Calle Retorno Arcilla
+- Calle Retorno Duna
+- Calle Delfín
+
+DIVISIONES TERRITORIALES
+- Gran Sante Fé 1
+- Gran Santa Fé 2
+- Supermanzana 325
+- Supermanzana 327
+- Supermanzana 326
+- Supermanzana 333
+- Supermanzana 332
+- Supermanzana 331
+- Supermanzana 334
+- Supermanzana 340
+- Supermanzana 341
+- Supermanzana 342
+- Supermanzana 343
+- Supermanzana 337
+- Supermanzana 338
+- Supermanzana 339
+- Supermanzana 335
+- Supermanzana 330
+- Supermanzana 329
+- Soriana Súper
+- Centro Escolar Natkán
+- MultiPlaza Chac Mool
+- Little Alamos
+- Rotonda Catania
+- Parque Villa Maya
+- Parque Colmenar II
+- Parque Alcázares
+- Parque Torre Vieja
+- Parque Frailes
+- Parque Gallegos II
+- Parque Gallegos I
+- Parque Manglar
+- Parque Serrania
+- Parque Las Lomas
+- Parque Dunas Doradas
+- Parque Ruedo
+- Parque El Palomar
+- Parque Llano Grande
+- Parque Colmenar I
+- Parque Almeria
+- Walmart
+- Parque Palmilla I
+- Parque Palmilla II
+- Parque Miraflores
+- Parque Carpentier
+- Parque Fuentes
+- Parque Casas Muestra GSF Plus
+- Parque Andria III
+- Parque Andria I
+- Parque Andria II
+- Secretaría de Seguridad Pública
+- Manzana 49
+- Manzana 39
+- Manzana 41
+- Manzana 40
+- Manzana 38
+- Manzana 37
+- Manzana 50
+- Manzana 43
+- Manzana 46
+- Manzana 44
+- Manzana 47
+- Manzana 08
+- Manzana 09
+- Manzana 07
+- Manzana 10
+- Manzana 30
+- Manzana 45
+- Manzana 29
+- Manzana 28
+- Manzana 27
+- Pemex
+- Manzana 23
+- Manzana 25
+- Manzana 05
+- Manzana 06
+- Manzana 42
+- Jardines del Sur 6
+- Manzana 12
+- Manzana 14
+- Manzana 11
+- Manzana 13
+- Manzana 15
+- Manzana 16
+- Manzana 20
+- Manzana 19
+- Manzana 21
+- Manzana 04
+- Manzana 34
+- Manzana 35
+- Manzana 33
+- Manzana 32
+- Manzana 31
+- Madison R14
+- Torre 20
+- Torre 21
+- Torre 22
+- Torre 23
+- Torre 24
+- Torre 25
+- Madison R15
+- Madison R13
+- Madison R12
+- Piscina Castaño
+- Piscina Fresa
+- Piscina Mangle
+- Piscina Samaní
+- Piscina Noni
+- Piscina Palma Real
+- Piscina Abedul
+- Piscina Caoba
+- Piscina Tecoma
+- Piscina Chechen
+- Piscina Ciruelo
+- Piscina Anona
+- Jardines del Sur 3
+- Long Island
+- Jardines del Sur
+- Villa Maya
+- Kalam
+- Jade
+- Maderos
+- Jardines del Sur 5
+- Jardines del Sur 4
+- Jardines del Sur 2
+- Villas del Arte
+- Paseo de la Selva
+- Gran Santa Fe Plus 1
+- Gran Santa Fe Plus 2
+- Gran Santa Fe 3
+- Midtown B
+- Cuyagua
+- Monteverde
+- Punta Estrella Cancún
+- Ombu Apartments
+- Andria 2.ª Etapa
+- Andria 1.ª Etapa
+- A
+- B
+- C
+- Arbolada
+- D
+- E
+- F
+- G
+- H
+- I
+- L
+- K
+- J
+- O
+- N
+- M
+- 7-Eleven
+- Andria 3.ª Etapa
+- Parque Andria IV
+- Andria 4.ª Etapa

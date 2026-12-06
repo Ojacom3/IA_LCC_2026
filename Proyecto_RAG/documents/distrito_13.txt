@@ -1,0 +1,198 @@
+INFORMACIÓN GEOGRÁFICA DE DISTRITO 13
+Municipio: Benito Juárez
+Localidad: Cancún
+
+LUGARES
+- Nuevo Hospital General
+- Universidad Politécnica de Quintana Roo
+
+CALLES Y VIALIDADES
+- Avenida Kabah
+- Avenida Paseo de la Ceiba
+- Calle Paseo del Cactus
+- Privada Novena Privada Kabáh
+- Privada Amapolas 2
+- Calle Ninguno (10163)
+- Calle 10Ma Privada Kabah
+- Privada 2 Amapolas
+- Privada Segunda de Girasoles
+- Primera Privada de Girasoles
+- Calle Ninguno (10165)
+- Paseo el Avellano
+- Pase El Avellano
+- Calle Ninguno (10161)
+- Privada Primera de Cactus
+- Calle Primera Amapolas
+- Calle 10Ma. Privada Kabah
+- Calle Segunda de Cactus
+- Privada Segunda El Girasoles
+- Calle Ninguno (10164)
+- Tercera Privada El Avellano
+- Avenida Paseo el Limonero
+- Avenida Paseo de Amapolas
+- Privada Décima Kaba
+- Paseo de Frambuesas
+- Paseo de Girasoles
+- Calle Ninguno (10160)
+- Calle Ninguno (10162)
+- Arco Norte
+- Calle Paseo El Limonero
+- Paseo de Petuñas
+- Calle Paseo el Limonero
+- Paseo de los Treboles
+- Paseo de Violetas
+- Calle Paseo de Avellano
+- Avenida Paseo Las Gardeñas
+- Calle Genianos 1
+- Avenida Paseo de Jacarandas
+- Calle Geranio 7
+- Calle Genianos 2
+- Calle Geranios 8
+- Calle Geranios 9
+- Calle Genianos 3
+- Calle Genianos 4
+- Calle Genianos 5
+- Calle Geranios 6
+- Avenida Paseo de Crisantemos
+- Calle Jacarandas 03
+- Avenida Paseo los Claveles
+- Calle Crisantemos 2
+- Privada Crisantemos 3
+- Calle Crisantemos 1
+- Calle Las Gardenias 4
+- Calle Las Gardenias 1
+- Calle las Gardenias 5
+- Calle Las Gardenias 2
+- Calle Las Gardenias 3
+- Calle Claveles 6
+- Calle Claveles 1
+- Avenida Paseo Los Alcatraces
+- Calle Claveles 3
+- Calle Claveles 4
+- Calle Claveles 5
+- Calle Claveles 2
+- Calle Treboles 01
+- Calle Treboles 02
+- Calle Treboles 03
+- Calle Treboles 04
+- Calle Treboles 05
+- Calle Treboles
+- Cerrada 1A de Tréboles
+- Primera Privada Petuñas
+- Calle Girasoles 7
+- Calle Girasoles 6
+- Calle Girasoles 5
+- Calle Girasoles 3
+- Calle Girasoles 10
+- Calle Girasoles 1
+- Calle Girasoles 8
+- Calle Girasoles 2
+- Calle Girasoles 4
+- Calle Petunias 1
+- Calle Petunias 7
+- Calle Petunias 2
+- Calle Petunias 4
+- Calle Petunias 6
+- Calle Los Alcatraces
+- Calle Paseo de Amapolas
+- Calle los Alcatraces
+- Alcatraces 6
+- Alcatraces 10
+- Avenida Chac Mool
+- Avenida El Cedral
+- Privada Chelem Ha
+- Privada Chahum Ha
+- Privada Chontal
+- Privada Chen Ha
+- Privada Caracol
+- Privada Pokoman
+- Privada Cancún
+- 2da Privada de Petunias
+- Avenida La Joya
+- Avenida Paseo Nikte
+- Calle Paseo de Petuñas
+- Cerrada 1Ra Citrino
+- Cerrada 2Da Diamante
+- Cerrada 4Ta Diamante
+- Cerrada 5Ta Piedra Volcanica
+- Cerrada 1Ra Piedra Volcanica
+- Primera Privada de Cactus
+- Primera Privada de Franbuesas
+- Calle Petunias 3
+- Calle Paseo Los Alcatraces
+- Calle Paseo de Jacarandas
+- Avenida Paseo los Geranios
+- Calle Crisantemos 3
+- Primera Privada de Frambuesas
+- Calle Jacarandas 01
+- Calle Jacarandas 02
+- Calle Isla Creta
+- Calle Isla Holbox
+- Calle Isla Okinawa
+- Calle Isla Guyana
+- Calle Isla Sumatra
+- Calle Isla Tanera
+- Calle Isla Magdalena
+- Calle Isla La Palma
+- Avenida Lak'In
+- Avenida Isla Saona
+- Libramiento Isla Mujeres
+- Calle Isla Groelandia
+- Calle Isla Borneo
+- Calle Isla Chipre
+- Privada 2Da Isla Sumatra
+- Privada 1Ra Isla Sumatra
+- Calle Isla de Java
+- Avenida 135
+- Avenida Arco Norte
+- Avenida Isla Aruba
+- Avenida Isla Hawai
+- Calle Isla de Lesbos
+- Calle Isla de los Pinos
+- Calle Isla Lealtad
+- Calle Isla Wallis
+- 1ª Privada Isla de Aruba
+- 2ª Privada Isla de Aruba
+- 3ª Privada Isla de Aruba
+- Calle Isla Dodecaneso
+- Calle Isla Fiji
+- Calle Isla Nueva Caledonia
+- Calle Isla de la Sociedad
+- Calle Isla Tenerife
+- Calle Isla del Rosario
+- Calle Isla Maui
+- Calle Isla Mykonos
+- Calle Isla Ibiza
+- Calle Isla Canarias
+- Calle Isla Madeira
+- Calle Isla Elba
+- Calle Isla Maldivas
+- Calle Isla Chica
+- Calle Isla Sri Lanka
+- Rotorno Calle Isla Madeira
+- Calle Isla Mallorca
+- Calle Isla Baleares
+- Calle Isla Niza
+- Avenida Isla Desertora
+- Calle Islas Esporadas
+- Avenida Paseo de los Tréboles
+- Calle Islas Croatas
+- Calle Isla Palermo
+- Calle Isla Sicilia
+- 1ª Privada Isla Malta
+- Calle Islas Jonicas
+- Calle Isla Santa Clara
+- Calle Isla Ischia
+- Calle Isla Eolias
+- Ramal Norte
+- 6ta Cerrada Diamante
+- Avenida Sacbe
+- Avenida Itza
+- Privada Las Moras
+
+DIVISIONES TERRITORIALES
+- Universidad Politécnica de Quintana Roo
+- Bodega Aurrera Express
+- Esc. Prim. Jose Pablo Moncayo
+- Supermanzana 248
+- Parque Amapola

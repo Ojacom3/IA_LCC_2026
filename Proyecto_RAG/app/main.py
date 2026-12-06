@@ -9,7 +9,7 @@ from pathlib import Path
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from pydantic import BaseModel, Field
 
-from app.chunk import chunk_text
+from app.chunk import Chunk
 from app.embed import GoogleAIEmbedder
 from app.store import ChromaStore
 
@@ -79,13 +79,8 @@ async def ingest_document(file: UploadFile = File(...)):
     if not text:
         raise HTTPException(status_code=400, detail="El documento no contiene texto.")
 
-    # Split document into chunks.
-    chunks = chunk_text(text, chunk_size=300, overlap=60)
-
-    if not chunks:
-        raise HTTPException(
-            status_code=400, detail="No se pudieron generar fragmentos."
-        )
+    # Cada archivo representa un distrito completo.
+    chunks = [Chunk(index=0, text=text)]
 
     # Generate embeddings.
     embedder = GoogleAIEmbedder()
