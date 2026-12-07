@@ -1,0 +1,900 @@
+MANZANA: 95
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 3
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 87
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 116
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 86
+
+LUGARES:
+- SIX
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Prolongación Tulum
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 155
+
+CALLES:
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 134
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 136
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 115
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Taller Municipal
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- CECATI 149
+- Cancun 86
+- Centro De Salud No.2
+- IMSS
+- IMSS UMF 13
+- Jardín De Niños Chac Mool
+- Supermanzana 89
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Pemex
+- Supermanzana 90
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle 56 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 56 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+
+---
+
+MANZANA: 13
+
+CALLES:
+- Calle 56 Poniente
+
+DIVISIONES:
+- Supermanzana 90
+- Tienda de Muebles
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle 56 Poniente
+- Calle 61
+
+DIVISIONES:
+- Supermanzana 89
+- TELE BODEGA
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 56 Poniente
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 4
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 4
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 2
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 6
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 3
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Hawai
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Isla Madeira
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Hawai
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Isla Canarias
+- Paseo de Girasoles
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Paseo de Girasoles
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle 6 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Avenida José López Portillo
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Avenida José López Portillo
+- Calle 77
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Avenida José López Portillo
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Avenida José López Portillo
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Avenida José López Portillo
+- Calle 71
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 88
+
+CALLES:
+- 73 Norte
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle 6 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle 10 Poniente
+- Calle 69
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 74
+
+LUGARES:
+- Oxxo
+
+CALLES:
+- Avenida José López Portillo
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 115
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 60
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle 4 Poniente
+- Calle 67
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 143
+
+LUGARES:
+- Pemex
+
+DIVISIONES:
+- Chedraui
+- Supermanzana 61
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle 4 Poniente
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Maria machetes
+
+CALLES:
+- Avenida Chichen-Itzá
+- Calle 63
+- Calle 65
+- Calle 69
+- Calle 71 Norte
+- Calle 75 Norte
+- Calle 85
+- Chichén Itzá
+
+DIVISIONES:
+- Alberca Olímpica del Gobierno del Estado
+- Supermanzana 60
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Playa Carey
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Playa Palmar
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle Azul
+- Calle Playa Mocambo
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle Playa Olasa
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle Playa Quieta
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Playa Regatas
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Playa Caleta
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Playa Hermosa
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Playa Hermosa
+
+DIVISIONES:
+- Supermanzana 29

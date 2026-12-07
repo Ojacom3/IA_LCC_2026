@@ -1,0 +1,962 @@
+MANZANA: 7
+
+LUGARES:
+- Pizza
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 6
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Mártires de Río Blanco
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Mártires de Río Blanco
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 150
+
+CALLES:
+- Avenida Xpuhil
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Avenida Xpuhil
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle Caimito
+- Calle Nance
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle Caimito
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 32
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle Chiabal
+- Calle Grosella
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Anona
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Saramuyo
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 50
+
+LUGARES:
+- Buenos Muchachos Cancun
+- Oxxo
+
+CALLES:
+- Calle Marañón
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 49
+
+LUGARES:
+- Car Shop
+- Electrónica González
+- Flamingos
+- Hertz
+- Opticas tolosa
+
+CALLES:
+- Calle Chiabal
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 34
+
+LUGARES:
+- Kumi boutique
+
+CALLES:
+- Chiabal
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle Piña
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Anona
+- Calle Ciruela
+- Calle Guanábana
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Anona
+- Calle Guanábana
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Anona
+- Calle Ciruela
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 2
+
+LUGARES:
+- 28
+- Game Restaurant and Video Bar
+- R2 from hotel zone
+
+CALLES:
+- Calle Anona
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle Ciruela
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Guaya
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Guaya
+- Retorno Huaya
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Retorno Jícama
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 54
+
+LUGARES:
+- Cancun Smile
+- D'Francia Floreria
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 38
+
+LUGARES:
+- Banco Santander
+- Plaza Sunyaxchen
+- Santander
+- recpak
+
+CALLES:
+- Avenida Sunyaxchen
+- Retorno Grosella
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 71
+
+LUGARES:
+- Bao Vegan
+- Cafetería Nativos
+
+CALLES:
+- Avenida Sunyaxchen
+- Calle Caimito
+- Calle Grosella
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 60
+
+LUGARES:
+- Oxxo
+
+CALLES:
+- Avenida Sunyaxchen
+- Calle Tauch
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle Saramuyo
+- Calle Tauch
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 29
+
+LUGARES:
+- 100% NATURAL
+- Burdeos Alta
+- Hospital Azura
+- Pescaditos
+- Suzuki
+
+CALLES:
+- Avenida Sunyaxchen
+- Calle Saramuyo
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Tauch
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Grosella
+
+DIVISIONES:
+- Parque Grosella
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chiabal
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Guanábana
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Piña
+
+DIVISIONES:
+- Supermanzana 25
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Doña Chonita
+- Quesadillas Luis
+- Quesadillas de Javier
+- Supermanzana 22
+- Taqueria
+
+DIVISIONES:
+- Las Palapas
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Parque Folklórico
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Calle Orquídeas
+
+DIVISIONES:
+- Cancun International Suites
+- Parque del pintor
+
+---
+
+MANZANA: 6
+
+LUGARES:
+- La Michocana
+- La habichuela Cancun
+
+CALLES:
+- Calle Jazmines
+
+---
+
+MANZANA: 20
+
+LUGARES:
+- Pasillo de las Carnes Asadas
+
+CALLES:
+- Calle Margaritas
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque Folklórico
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle Margaritas
+
+---
+
+MANZANA: 9
+
+LUGARES:
+- La Palapita Tulum
+- ikire Coffee
+
+CALLES:
+- Retorno Azucenas
+
+---
+
+MANZANA: 14
+
+LUGARES:
+- Centro de Distribución Red Natura
+- El Rinconcito de Puebla
+- Oxxo
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Telcel
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- 11:11
+
+CALLES:
+- Calle Claveles
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Andandor Claveles
+
+---
+
+MANZANA: 7
+
+LUGARES:
+- Chedraui
+- Puerta Del Cielo
+- Tienda cuba
+
+DIVISIONES:
+- Chedraui
+- Parque Folklórico
+
+---
+
+MANZANA: 75
+
+DIVISIONES:
+- Jardin de niños Itza
+
+---
+
+MANZANA: 24
+
+LUGARES:
+- Opticas Cancun
+- Papeleria El Recreo
+
+DIVISIONES:
+- Cancun International Suites
+
+---
+
+MANZANA: 23
+
+LUGARES:
+- Chill & Quill
+- Picana & Grill
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Avenida Yaxchilán
+
+---
+
+MANZANA: 30
+
+LUGARES:
+- La Parrilla
+
+CALLES:
+- Avenida Yaxchilán
+
+---
+
+MANZANA: 13
+
+LUGARES:
+- La cubana
+- Restaurante Cubano Q' Bolá
+- Tienda cuba
+- Tienda cuba ropa y comida
+
+CALLES:
+- Avenida Yaxchilán
+- Calle Rosas
+- Privada Rosas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Margaritas
+
+DIVISIONES:
+- Iglesia Cristo Rey
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Los Tacos de la Madriguera
+
+DIVISIONES:
+- Parque del Artesano
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- 7-Eleven
+- Market Ki Huic
+- Mundo Terra
+- Supermanzana 5
+
+CALLES:
+- Ciclovía Av. Tulum
+
+---
+
+MANZANA: 2
+
+LUGARES:
+- Banamex
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque del Ayuntamiento
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- BBVA México
+
+CALLES:
+- Ciclovía Av. Tulum
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Explanada Ayuntamiento
+- Palacio Municipal Ayuntamiento Benito Juárez
+- Parque del Ayuntamiento
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque del Ayuntamiento
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Av. Tulum
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque del Ayuntamiento
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Taqueria coapenitos
+
+DIVISIONES:
+- Parque del Ayuntamiento
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Farmacias Especializados
+- Scotiabank
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Banjercito Cancún
+
+---
+
+MANZANA: 5
+
+DIVISIONES:
+- FONATUR
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- DHL
+- FedEx
+- Pharma Value
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- America Car Rental - Centro
+- Banco Santander
+- Cambio San Jorge
+- Oxxo
+- Renta de Autos en Cancun Centro
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- El Poblano
+- Mi Pueblito
+
+CALLES:
+- Ciclovía Av. Tulum
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Av. Tulum
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Carlos Nader
+
+---
+
+MANZANA: 70
+
+LUGARES:
+- Supermanzana 3
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Pargo
+
+DIVISIONES:
+- British International School
+
+---
+
+MANZANA: 53
+
+LUGARES:
+- La Fonda del Zancudo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Róbalo
+
+---
+
+MANZANA: 33
+
+LUGARES:
+- La Dolce Vita
+- Magnicharters
+
+DIVISIONES:
+- Instituto Benavente
+
+---
+
+MANZANA: 36
+
+LUGARES:
+- Kotarō
+
+CALLES:
+- Calle Cazón
+
+---
+
+MANZANA: 20
+
+LUGARES:
+- Ritual Coffee Brunch
+
+---
+
+MANZANA: 6
+
+LUGARES:
+- El Socio Naiz
+- Wokingdead Nader
+
+---
+
+MANZANA: 27
+
+LUGARES:
+- El Pescado Ciego
+- El Tigre y El Toro
+
+---
+
+MANZANA: 19
+
+LUGARES:
+- Farmacias del Ahorro
+
+---
+
+MANZANA: 63
+
+LUGARES:
+- FedEx Office
+- RASTREALO - Rastreo GPS Vehicular
+
+---
+
+MANZANA: 28
+
+LUGARES:
+- Du Mexique
+
+---
+
+MANZANA: 6
+
+DIVISIONES:
+- Instituto Benavente
+
+---
+
+MANZANA: 17
+
+LUGARES:
+- Cancun Plastic Surgery
+
+---
+
+MANZANA: 9
+
+LUGARES:
+- Peter's Restaurante
+
+---
+
+MANZANA: 2
+
+LUGARES:
+- Rino Pizza Time
+
+DIVISIONES:
+- Cámara y Asociados
+
+---
+
+MANZANA: 7
+
+LUGARES:
+- Luum
+
+---
+
+MANZANA: 59
+
+LUGARES:
+- Banamex
+
+CALLES:
+- Anémona
+- Erizo
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Caracol
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Erizo
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Erizo
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 27

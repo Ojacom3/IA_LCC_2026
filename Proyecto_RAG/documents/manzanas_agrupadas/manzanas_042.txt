@@ -1,0 +1,900 @@
+MANZANA: 0
+
+CALLES:
+- Circuito de Porto Marmara
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 13
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 6
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 139
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Cerrada Porto Baracoa
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 126
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 26
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 313
+
+CALLES:
+- Cerrada Porto Vendito
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 150
+
+CALLES:
+- Cerrada Porto Regina
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Cerrada Porto Grande
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Cerrada Porto Bello
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Cerrada Porto Alto
+- Circuito de Porto Marmara
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Circuito de Porto Marmara
+- Circuito de Puerto Barantes
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle Porto Barantes
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle Porto Barantes
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 21
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 190
+
+CALLES:
+- Cerrada Porto Real
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Cerrada de Porto Avante
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Circuito de Porto Marmara
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Circuito de Puerto Kara
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Cerrada Caracoles
+
+DIVISIONES:
+- Virgen de San Juan
+
+---
+
+MANZANA: 271
+
+CALLES:
+- Cerrada Arrecife
+
+DIVISIONES:
+- Paraiso
+
+---
+
+MANZANA: 226
+
+LUGARES:
+- Petit's
+
+CALLES:
+- Cerrada Brisa
+
+DIVISIONES:
+- Paraiso
+
+---
+
+MANZANA: 180
+
+LUGARES:
+- Instituto Francés Cancún
+
+CALLES:
+- Cerrada Arena
+- Circuito de Porto Marmara
+
+DIVISIONES:
+- Paraiso
+- Parque Paraíso Villas
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Cerrada de la Palmera
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Cerrada de la Palmera
+
+DIVISIONES:
+- Paraiso
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Avenida Holbox
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Avenida Holbox
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Avenida Punta Celaráin
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Avenida Contoy
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Avenida Acanceh
+- Calle Contoy
+
+DIVISIONES:
+- Hospital Galenia
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida Holbox
+- Avenida Isla Mujeres
+
+DIVISIONES:
+- Parque Nizuc
+
+---
+
+MANZANA: 139
+
+LUGARES:
+- Supermanzana 16
+
+CALLES:
+- Calle Rinconada Isla Blanca
+- Retorno Punta Allen
+- Retorno Yoluk
+
+---
+
+MANZANA: 169
+
+LUGARES:
+- Boston's Pizza
+- Go Mart
+- Imperio club
+- Perfection
+- Subway
+
+CALLES:
+- Calle Rinconada Punta Celarain
+- Calle Rinconada Yalaham
+- Cerrada Alaxhom
+
+DIVISIONES:
+- Gulf
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Acanceh
+- Avenida Nizuc
+
+DIVISIONES:
+- One Cancún Centro hotel
+
+---
+
+MANZANA: 248
+
+LUGARES:
+- Supermanzana 13
+- Tradiciones Latte Art Café
+
+CALLES:
+- Avenida Holbox
+- Avenida Nizuc
+
+DIVISIONES:
+- PriceTravel
+
+---
+
+MANZANA: 434
+
+LUGARES:
+- SHOW TIME
+
+CALLES:
+- Avenida Holbox
+- Avenida Kabah
+- Avenida Nichupté
+
+---
+
+MANZANA: 75
+
+LUGARES:
+- Lued Cafe
+- Pepe Piranha
+- Superama
+- Walmart Express
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Banco Chinchorro
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Cabo Catoche
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Kabah
+- Puente Nichupté
+
+DIVISIONES:
+- Antigua Torre de Control
+- Supermanzana 54
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 54
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Kabah
+
+DIVISIONES:
+- Central Turbogas Cancún
+- Pemex
+- Supermanzana 54
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Avenida Holbox
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Avenida Holbox
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Cerrada Alaxhom
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Avenida Holbox
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Rinconada Punta Celarain
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Avenida Holbox
+
+---
+
+MANZANA: 11
+
+LUGARES:
+- 7-Eleven
+
+---
+
+MANZANA: 36
+
+LUGARES:
+- Baskin-Robbins
+- Cafe Nader
+- Chez Guau
+- Evobike Matriz Nichupté
+- Sushi Roll
+
+CALLES:
+- Avenida Nichupté
+- Retorno Yoluk
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Yoluk
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Rinconada Isla Blanca
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle Rinconada Isla Blanca
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Punta Allen
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Retorno Punta Allen
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 159
+
+CALLES:
+- Avenida Cancún
+
+DIVISIONES:
+- Entrada Santa Fe
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Gema
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Avenida Cancún
+- Avenida Prolongación La Luna
+- Avenida de la Luna
+- Calle Cuarzo
+- Calle Esmeralda
+- Calle Rubí
+
+DIVISIONES:
+- Oxxo
+- Parque Público Santa Fe 1
+
+---
+
+MANZANA: 326
+
+CALLES:
+- Avenida Santa Fe
+- Calle Circonia
+- Calle Gema
+- Calle Jade
+- Calle Perla
+- Calle Zafiro
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle 44
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque Público Santa Fe 1
+
+---
+
+MANZANA: 398
+
+CALLES:
+- Avenida Huayacán
+- Avenida de las Américas
+- Calle Brasil
+- Calle Dominicana
+- Calle Uruguay
+- Privada Argentina
+- Privada Brasil
+- Privada Uruguay
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Granada
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Avenida Huayacán
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Avenida Huayacán
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 510
+
+LUGARES:
+- Banamex
+
+CALLES:
+- Avenida México
+- Privada Bolivia
+- Privada Chile
+- Privada Paraguay
+- Privada Venezuela
+
+DIVISIONES:
+- La Gas
+- Supermanzana 57
+
+---
+
+MANZANA: 23
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Avenida Huayacán
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Avenida Huayacán
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 24
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Avenida Huayacán
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Avenida Huayacán
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Avenida Huayacán
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 526
+
+LUGARES:
+- EQUIPOHOTEL
+- Go Mart
+- Porsche
+- Toyota
+
+CALLES:
+- Calle Panamá
+- Privada Belice
+- Privada Costa Rica
+- Privada El Salvador
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 201
+
+CALLES:
+- Calle 104
+- Calle L. Milagros
+- Calle Mahahual
+
+DIVISIONES:
+- Supermanzana 225

@@ -1,0 +1,777 @@
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 173
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 88
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 184
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 113
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 171
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 205
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 111
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 104
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 146
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 305
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Cerrada 1A de Tréboles
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Cerrada 1A de Tréboles
+- Paseo de los Treboles
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Cerrada 1A de Tréboles
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Avenida Paseo el Limonero
+- Paseo de los Treboles
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 224
+
+CALLES:
+- Calle Paseo de Jacarandas
+
+---
+
+MANZANA: 165
+
+CALLES:
+- Calle Treboles 02
+
+---
+
+MANZANA: 178
+
+CALLES:
+- Calle Jacarandas 02
+
+---
+
+MANZANA: 148
+
+CALLES:
+- Calle Treboles 02
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle Treboles 02
+
+---
+
+MANZANA: 347
+
+CALLES:
+- Calle Jacarandas 01
+- Calle Jacarandas 03
+
+---
+
+MANZANA: 470
+
+CALLES:
+- Calle Treboles
+- Calle Treboles 01
+- Calle Treboles 03
+- Calle Treboles 04
+- Calle Treboles 05
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Calle Paseo de Petuñas
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 104
+
+CALLES:
+- 2da Privada de Petunias
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 93
+
+CALLES:
+- 2da Privada de Petunias
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 254
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 79
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 166
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 202
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Avenida Rancho Viejo
+
+DIVISIONES:
+- Lagas
+
+---
+
+MANZANA: 184
+
+CALLES:
+- Madrid
+
+DIVISIONES:
+- Supermanzana 325
+
+---
+
+MANZANA: 32
+
+DIVISIONES:
+- Paseo de la Selva
+- Supermanzana 325
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Paseo de la Selva
+- Supermanzana 325
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Paseo de la Selva
+- Supermanzana 325
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Paseo de la Selva
+- Supermanzana 325
+
+---
+
+MANZANA: 0
+
+CALLES:
+- El everest MTB
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+- El everest MTB
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Avenida Margaritas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Margaritas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Circuito Natura
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Circuito Natura
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle Kanlol
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Avenida Galaxia del Sol
+- Granadillo
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Avenida Galaxia del Sol
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Privada Granadillo
+
+---
+
+MANZANA: 168
+
+DIVISIONES:
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 327
+
+---
+
+MANZANA: 34
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 32
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Calle Andromeda
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 225
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 252
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 137
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 242
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 114
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 325
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 147
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle Pegaso
+- Calle Perseo
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 327
+
+---
+
+MANZANA: 143
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 150
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 242
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 80
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Avenida 135
+- Avenida Durango
+- Prolongación Avenida 135
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle Pegaso
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Avenida Mayorca
+
+DIVISIONES:
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 327
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332

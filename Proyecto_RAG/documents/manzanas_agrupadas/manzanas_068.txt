@@ -1,0 +1,857 @@
+MANZANA: 48
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Calle Enebro
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Arbolada Norte
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Arbolada Sur
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Arbolada Norte
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 53
+
+LUGARES:
+- Plaza Arbolada
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Arbolada Norte
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Arbolada Sur
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Arbolada Norte
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Arbolada Sur
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Arbolada Norte
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Ceiba
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Arbolada Sur
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Prolongación Avenida 135
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Arbolada Sur
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Arbolada
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle Isla Fiji
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Isla Maldivas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida República Dominicana
+- Privada 2Da Isla Mujeres
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Domino's
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Privada 4Ta Isla de Pascua
+- Privada 5Ta Isla de Pascua
+- Privada 6Ma Isla de Pascua
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Haiti
+- Calle Isla de Pascua
+- Privada 1Ra Isla de Pascua
+- Privada 2Da Isla de Pascua
+- Privada 3Ra Isla de Pascua
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Haiti
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Circuito Arco De Marmol
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida República Dominicana
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle Isla Cozumel
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle Isla Cozumel
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Privada 2Da Isla Margarita
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Isla Miquelon
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Haiti
+
+---
+
+MANZANA: 161
+
+CALLES:
+- Privada del Prado
+
+---
+
+MANZANA: 167
+
+CALLES:
+- Circuito Miraflores
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle Palmilla
+
+---
+
+MANZANA: 54
+
+LUGARES:
+- Cerrada Palmilla
+
+CALLES:
+- Calle Palmilla
+
+DIVISIONES:
+- Parque Palmilla II
+
+---
+
+MANZANA: 470
+
+CALLES:
+- Privada Hidalgo
+
+---
+
+MANZANA: 92
+
+LUGARES:
+- Cerrada Miraflores
+
+CALLES:
+- Circuito Miraflores
+
+DIVISIONES:
+- Parque Miraflores
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Parque Palmilla I
+
+---
+
+MANZANA: 255
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 35
+
+---
+
+MANZANA: 5
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 35
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 35
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 37
+- Manzana 42
+
+---
+
+MANZANA: 0
+
+CALLES:
+- La Cascada
+- Monte Alto
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 37
+- Manzana 38
+- Manzana 40
+- Manzana 42
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 39
+- Parque Llano Grande
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Dunas Doradas
+- La Cascada
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 29
+- Manzana 38
+- Manzana 40
+- Manzana 42
+- Manzana 43
+- Manzana 50
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Crepúsculo
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 41
+- Parque Dunas Doradas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- La Pradera
+- Las Fuentes
+- Manantial
+- Serrania
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 43
+- Manzana 44
+- Manzana 46
+- Manzana 50
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 49
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Gran Santa Fe Plus 1
+- Manzana 47
+- Parque Serrania
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Avenida Monte Pagalo
+
+---
+
+MANZANA: 137
+
+DIVISIONES:
+- Gran Santa Fe 3
+- Parque Gallegos I
+- Parque Gallegos II
+
+---
+
+MANZANA: 164
+
+CALLES:
+- Circuito Gallegos
+
+DIVISIONES:
+- Gran Santa Fe 3
+
+---
+
+MANZANA: 163
+
+DIVISIONES:
+- Gran Santa Fe 3
+
+---
+
+MANZANA: 124
+
+DIVISIONES:
+- Gran Santa Fe 3
+- Parque Frailes
+
+---
+
+MANZANA: 281
+
+CALLES:
+- Circuito Torre Vieja
+
+DIVISIONES:
+- Gran Santa Fe 3
+
+---
+
+MANZANA: 234
+
+DIVISIONES:
+- Gran Santa Fe 3
+- Parque Torre Vieja
+
+---
+
+MANZANA: 267
+
+CALLES:
+- Circuito Alcázares
+
+DIVISIONES:
+- Gran Santa Fe 3
+
+---
+
+MANZANA: 315
+
+DIVISIONES:
+- Gran Santa Fe 3
+- Parque Alcázares
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Circuito Colmenar
+
+DIVISIONES:
+- Gran Santa Fe 3
+- Parque Colmenar II
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Circuito Colmenar
+
+DIVISIONES:
+- Gran Santa Fe 3
+
+---
+
+MANZANA: 87
+
+LUGARES:
+- Cerrada Colmenar
+
+DIVISIONES:
+- Gran Santa Fe 3
+- Parque Colmenar I
+
+---
+
+MANZANA: 172
+
+CALLES:
+- Circuito Almeria
+
+DIVISIONES:
+- Gran Santa Fe 3
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Circuito Almeria
+
+DIVISIONES:
+- Gran Santa Fe 3
+- Parque Almeria
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Las Fuentes
+
+DIVISIONES:
+- Gran Santa Fe Plus 2
+- Manzana 09
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Gran Santa Fe Plus 2
+- Manzana 08
+- Parque Fuentes
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Las Fuentes
+- Unamuno
+
+DIVISIONES:
+- Gran Santa Fe Plus 2
+- Manzana 07
+- Manzana 09
+- Manzana 10
+
+---
+
+MANZANA: 208
+
+CALLES:
+- Calle Ceiba
+
+---
+
+MANZANA: 220
+
+CALLES:
+- Calle Zafiro
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle Carbonero
+
+---
+
+MANZANA: 303
+
+CALLES:
+- Avenida Paseo Kuzamil
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Avenida Paseo Kuzamil
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Avenida Paseo Kuzamil
+
+---
+
+MANZANA: 202
+
+CALLES:
+- Avenida Paseo Kuzamil
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Avenida Paseo Kuzamil
+- Boulevard Lago Victoria
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Paseo Kuzamil
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Avenida Paseo Kuzamil
+
+---
+
+MANZANA: 23
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 21
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329

@@ -1,0 +1,762 @@
+MANZANA: 55
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Calle Pericos
+
+---
+
+MANZANA: 6
+
+CALLES:
+- La Gloria Lor
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Calle Ninguno 1
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Calle Ninguno 1
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 506
+
+CALLES:
+- Avenida Cancún
+- La Gloria Lor
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 145
+
+CALLES:
+- Calle Sereno
+
+---
+
+MANZANA: 211
+
+CALLES:
+- Calle Zacatecas
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 25
+
+DIVISIONES:
+- Primaria "Mi Patria es Primero"
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 158
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 190
+
+CALLES:
+- Avenida Tres Reyes
+
+DIVISIONES:
+- Margarita Maza de Juárez
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle Pericos
+
+---
+
+MANZANA: 262
+
+DIVISIONES:
+- Independencia
+
+---
+
+MANZANA: 855
+
+CALLES:
+- Avenida Cancún
+- Calle Zacatecas
+- Privada Chetumal
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle las Bugambilias
+
+---
+
+MANZANA: 186
+
+CALLES:
+- Calle Veracruz
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle las Bugambilias
+
+---
+
+MANZANA: 521
+
+CALLES:
+- Avenida Tres Reyes
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Avenida Cristo Viene
+- Calle José Valdez
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tres Reyes
+
+---
+
+MANZANA: 29
+
+DIVISIONES:
+- Esc. Sec. Tv. Rosario Sansores Sabido
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tres Reyes
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Avenida Cristo Viene
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Avenida Cristo Viene
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Avenida Cristo Viene
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Lauro Aguirre Espinoza
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle José Valdez
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle José Valdez
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle José Valdez
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle José Valdez
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle José Valdez
+
+---
+
+MANZANA: 545
+
+CALLES:
+- Calle Efraín Pineda
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Calle Efraín Pineda
+- Calle José Valdez
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Avenida Cristo Viene
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle José Valdez
+
+---
+
+MANZANA: 150
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 150
+
+DIVISIONES:
+- ESCUELA PRIMARIA OTILIO MONTAÑO
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Tres Reyes
+
+---
+
+MANZANA: 152
+
+CALLES:
+- Calle José Valdez
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 341
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 86
+
+---
+
+MANZANA: 129
+
+DIVISIONES:
+- Distrito 3
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 86
+
+CALLES:
+- Avenida José López Portillo
+- Ciclovía Puerto Juárez
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 86
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Puerto Juárez
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 86
+- Zona Sujeta a Conservación Ecológica Refugio Estatal de Flora y Fauna Sistema Lagunar Chacmochuch
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 6
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 6
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 6
+
+DIVISIONES:
+- Supermanzana 6
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 6
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Hertz
+- JAMBOX
+- Oh my Ggo
+- Yachtcancun
+
+CALLES:
+- Avenida Rambla
+- Avenida Sayil
+
+DIVISIONES:
+- Supermanzana 6
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Sayil
+
+DIVISIONES:
+- Supermanzana 6
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 6
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 6
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 4-B
+
+CALLES:
+- Calle Bromelias
+- Calle Orquídeas
+
+DIVISIONES:
+- Supermanzana 4-B
+- Área de Protección de Flora y Fauna Jacinto Pat
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+- Circuito Natura
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Arco Norte
+- Avenida Arrecifes
+- Avenida Franciso I. Madero
+- Boulevard Lago Victoria
+
+---
+
+MANZANA: 427
+
+CALLES:
+- Avenida Chetumal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Galaxia del Sol
+- Camilo Izaguirre Nieto
+
+---
+
+MANZANA: 456
+
+CALLES:
+- Calle Ciruela
+
+---
+
+MANZANA: 414
+
+CALLES:
+- Calle Ciruela
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Arco Norte
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Arco Norte
+- Avenida Chetumal
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Avenida Galaxia del Sol
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Camilo Izaguirre Nieto
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Avenida Lak'In
+- Camilo Izaguirre Nieto
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Avenida Lak'In
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Camilo Izaguirre Nieto
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Avenida Galaxia del Sol
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Cerrada Abalon
+- Cerrada Turmalina
+- Circuito Malaquita
+
+---
+
+MANZANA: 175
+
+CALLES:
+- Avenida Tules
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tules
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Avenida Tules
+- PRIVADA AGATA
+
+---
+
+MANZANA: 199
+
+CALLES:
+- Cerrada Arenisca
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida La Joya
+- Avenida Tules
+- Cerrada Jade
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Circuito Cuarzo
+
+---
+
+MANZANA: 215
+
+CALLES:
+- Circuito Cuarzo
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle Copal
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle Opalo
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Avenida Tules
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Avenida Tules
+- Cerrada Gema
+- PRIVADA OJO DE TIGRE
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tules
+
+---
+
+MANZANA: 154
+
+CALLES:
+- Avenida Tules
+- Cerrada Abalon
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Avenida Tules
+- Cerrada Coral
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Avenida Centenario

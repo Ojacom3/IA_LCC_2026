@@ -1,0 +1,908 @@
+MANZANA: 37
+
+CALLES:
+- Calle 2
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 146
+
+CALLES:
+- Calle Saturno
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 155
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle Farallón
+
+DIVISIONES:
+- Supermanzana 39
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- BBVA México
+- BTM Outlets Cancún
+- California Fitness
+- Carl's Jr.
+- Cinemex
+- Italiannis
+- Outlet cancun 12km
+- Starbucks
+- Sushi Ken
+- Toks
+
+CALLES:
+- Avenida Kohunlich
+
+DIVISIONES:
+- City Club
+- Supermanzana 39
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Chacmuctún
+
+DIVISIONES:
+- Supermanzana 39
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 149
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Bodega Aurrera
+- La Iglesia de Jesucristo de los Santos de los Últimos Días
+- Soriana
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 48 Poniente
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle 46 Poniente
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle 46 Poniente
+
+---
+
+MANZANA: 137
+
+CALLES:
+- Calle 44 Poniente
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 44 Poniente
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 126
+
+CALLES:
+- Calle 34 Poniente
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 34 Poniente
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 32 Poniente
+
+---
+
+MANZANA: 142
+
+CALLES:
+- Calle 32 Poniente
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle 30 Poniente
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Calle 30 Poniente
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle 24 Poniente
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle 24 Poniente
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle 22
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle 22
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 20 Poniente
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle 20 Poniente
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle 16 Poniente
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Puerto Santo
+
+DIVISIONES:
+- A
+- Amara Cancún 1
+- B
+- C
+- Distrito 3
+- Gimnasio Amara
+- Puerta del Mar
+- Sala de usos Múltiples
+- Supermanzana 84
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Estuario
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Canal
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Anvenida 1
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 84
+
+CALLES:
+- Calle Benito Juárez
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Puerta del Mar
+- Supermanzana 84
+
+---
+
+MANZANA: 80
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 40
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Cuenca
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Estero
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 106
+
+DIVISIONES:
+- Distrito 3
+- La Playa
+- Supermanzana 84
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Canal
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Anvenida 1
+
+DIVISIONES:
+- Bahía Azul
+- Distrito 3
+- Supermanzana 84
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Distrito 3
+- Dreams Vista Cancún Golf & Spa Resort
+- Supermanzana 84
+
+---
+
+MANZANA: 57
+
+LUGARES:
+- Parasienne
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 204
+
+CALLES:
+- San Cristóbal de las Casas
+- Uruapan
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Meteoro
+
+DIVISIONES:
+- Supermanzana 47
+
+---
+
+MANZANA: 375
+
+DIVISIONES:
+- California
+- Supermanzana 46
+
+---
+
+MANZANA: 197
+
+LUGARES:
+- Cancun Private Transportation
+- HSBC
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 114
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle San Miguel de Allende
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Avenida del Sol
+
+DIVISIONES:
+- Supermanzana 47
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Supermanzana 47
+
+---
+
+MANZANA: 241
+
+LUGARES:
+- Cancun Airport Taxi
+- Pharmacia
+
+CALLES:
+- Avenida del Sol
+- Calle Meteoro
+- Privada Cozumel
+
+DIVISIONES:
+- Supermanzana 47
+
+---
+
+MANZANA: 88
+
+DIVISIONES:
+- Supermanzana 46
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 46
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 46
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Calle Teocaltiche
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle San Cristóbal de las Casas
+- Calle San Miguel de Allende
+- Tlaquepaque
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 465
+
+DIVISIONES:
+- California
+- Supermanzana 46
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 46
+
+---
+
+MANZANA: 11
+
+DIVISIONES:
+- Supermanzana 46
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Supermanzana 46
+
+---
+
+MANZANA: 24
+
+LUGARES:
+- Circle K
+
+CALLES:
+- Calle Real de Minas
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle Meteoro
+
+DIVISIONES:
+- Supermanzana 47
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Privada Tepatitlán
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Privada Tepatitlán
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 155
+
+CALLES:
+- Retorno 2
+- Retorno 3A
+- Retorno Primera
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Retorno Cuarta
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Retorno Zapopan
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 46
+
+---
+
+MANZANA: 177
+
+CALLES:
+- San Cristóbal de las Casas
+
+DIVISIONES:
+- Supermanzana 45
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 146
+
+CALLES:
+- Calle Palma Caribeña
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Calle Palma Areca
+- Calle Palma Real
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 161
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 143
+
+DIVISIONES:
+- Canchas Ocotepec
+- Supermanzana 48
+
+---
+
+MANZANA: 148
+
+CALLES:
+- Avenida La Luna
+- Calle Laja
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 162
+
+CALLES:
+- Calle Amatán
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 319
+
+CALLES:
+- Avenida La Luna
+- Calle Teopisca
+
+DIVISIONES:
+- Primaria Kabah
+- Supermanzana 48
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 182
+
+CALLES:
+- Calle Sunuapa
+
+DIVISIONES:
+- Supermanzana 48

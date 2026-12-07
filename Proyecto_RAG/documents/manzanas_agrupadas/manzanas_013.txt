@@ -1,0 +1,1042 @@
+MANZANA: 0
+
+CALLES:
+- Avenida Copán
+
+---
+
+MANZANA: 31
+
+DIVISIONES:
+- Jardín Miramar
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle Privada Crater
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle Privada Crater
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle Privada Crater
+
+---
+
+MANZANA: 27
+
+LUGARES:
+- Supermanzana 15-A
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle Privada Crater
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Dentalia
+- Petco
+- Starbucks
+
+CALLES:
+- Calle Meseta
+
+DIVISIONES:
+- Urban Center
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Quiosco miramar
+- Supermanzana 15
+
+CALLES:
+- Calle Farallón
+
+DIVISIONES:
+- Jardín Miramar
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- CI Banco
+- Calzedonia
+- Hacienda Tequila
+- Harley Davidson Cancun
+- Hertz
+- Mr Pampas
+- Santander
+- Soriana
+- Zona Hotelera
+
+CALLES:
+- Boulevard Kukulcán
+- Retorno Kukulcán
+
+DIVISIONES:
+- Plaza Kulkulcan
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Banco Azteca
+- Circle K
+
+CALLES:
+- Boulevard Kukulcán
+
+---
+
+MANZANA: 65
+
+LUGARES:
+- Farmacia Cancún
+- Oxxo
+
+CALLES:
+- Boulevard Kukulcán
+- Public beach access
+- Retorno Kukulcán
+
+DIVISIONES:
+- Las Arenas Reales
+- Santander
+- The Royal Sands
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- El Fish Fritanga
+- El Fisherman Cancún
+- La Buena Barra
+- La Europea
+- Oxxo
+
+CALLES:
+- Puente Nichupté
+
+DIVISIONES:
+- Edifico Europea
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+- Retorno Kukulcán
+
+DIVISIONES:
+- The Westin Lagunamar
+
+---
+
+MANZANA: 114
+
+LUGARES:
+- Calzedonia
+- International Medical Center TCMS
+
+CALLES:
+- Boulevard Kukulcán
+
+DIVISIONES:
+- Residencial La Cascada
+
+---
+
+MANZANA: 4
+
+CALLES:
+- 7º Retorno del Rey
+- Boulevard Kukulcán
+- Retorno San Miguelito
+
+DIVISIONES:
+- Golden Parnassus
+- Hotel Pool
+- Kempinski Hotel Cancún
+- Secrets The Vine Cancún
+- Tennis Court
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Chac
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Casa Rolandi
+- Europcar
+- Farmacias del Ahorro
+- Fred's Seafood & Raw Bar
+- McDonald's
+- Oxxo
+- Papa John's
+- Porfirio's
+- RosaNegra
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Boulevard Kukulcán
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+- Retorno Chac
+
+DIVISIONES:
+- JW Marriott Cancun Resort
+- Marriott Cancun Resort
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+- Retorno Chac
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Restaurante Benazuza
+
+CALLES:
+- Boulevard Kukulcán
+- Retorno Gucumatz
+- Retorno Itzaes
+- Retorno Tzotziles
+
+DIVISIONES:
+- Gran Oasis Cancun
+- Hotel Fiesta Americana Condesa
+- Paradisus Cancún
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Tzotziles
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Tzotziles
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- 7-Eleven
+- Manta Dive & Snorkel Cancun
+- Oxxo
+- Scuba Total
+
+CALLES:
+- Retorno Gucumatz
+
+DIVISIONES:
+- Aquaworld
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+- Retorno Itzaes
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Itzaes
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Gucumatz
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+- Retorno Gucumatz
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Lacandones
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+
+DIVISIONES:
+- Seadust Cancun Family Resort
+
+---
+
+MANZANA: 13
+
+LUGARES:
+- Dressel Divers
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+- Calle Lacandones
+
+DIVISIONES:
+- Iberostar
+- Iberostar Selection Cancun
+- Iberostar Selection Coral Cancun
+- Seadust Cancun Family Resort
+- Área de Protección de Flora y Fauna Playa Delfines
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+
+DIVISIONES:
+- Iberostar Selection Cancun
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Grand Island
+
+DIVISIONES:
+- Iberostar Golf Club Cancun
+- Museo de Sitio, Zona Arqueológica El Rey
+- las ruinas de EL REY
+- Área de Protección de Flora y Fauna Playa Delfines
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+- Museo Maya - zona arqueológica roundtrip
+- Retorno Gucumatz
+- Retorno Lacandones
+
+DIVISIONES:
+- Emporio Cancun
+- Hilton Cancun Mar Caribe All-Inclusive Resort
+- Museo Maya de Cancún
+- The Royal Islander
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- KM 19.5 Restaurant by Joe
+- Navios
+- Oxxo
+
+DIVISIONES:
+- Iberostar Golf Club Cancun
+
+---
+
+MANZANA: 258
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+
+DIVISIONES:
+- Arrecife
+- Bell Air Cancun
+- Cancun Plaza
+- Club Regina Cancun
+- Jacuzzi
+- Lahia
+- Royal Solaris Cancun
+- Secrets Mirabel Cancun
+- Sun Palace
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Secundaria General 15 de mayo
+
+CALLES:
+- Acanceh
+- Avenida Chichen-Itzá
+- Calle Timul
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Calle Aries
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 115
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle Géminis
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 150
+
+CALLES:
+- Calle Astros
+- Calle Itzal
+- Calle Sierra Batuc
+- Calle Sierra Hojazenal
+- Calle Sierra Mazapil
+- Calle Sierra Mojarra
+- Calle Sierra Nohinora
+
+DIVISIONES:
+- Supermanzana 40
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle Capricornio
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle Acuario
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 113
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Calle Géminis
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 142
+
+CALLES:
+- Calle Tauro
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Calle Aries
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 179
+
+LUGARES:
+- Chevrolet
+- Ford
+
+CALLES:
+- Avenida Chichen-Itzá
+- Muna
+- Panabá
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Avenida Chichen-Itzá
+- Avenida Kohunlich
+- Calle Piscis
+
+DIVISIONES:
+- LaGas
+- Supermanzana 38
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle Piscis
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 118
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Sierra Mazapil
+- Calle Tepehuanes
+
+DIVISIONES:
+- Jardín Acambaro
+- Parque AV.Andrés Quintana ROO
+- Parque del Acambaro
+- Parque infonavit 1
+- Supermanzana 40
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Parque irapuato
+- Supermanzana 40
+
+---
+
+MANZANA: 193
+
+DIVISIONES:
+- Supermanzana 40
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle Sierra del Chancote
+
+DIVISIONES:
+- Parque Chancote
+- Parque Hojazenal
+- Parque Nohinora
+- Supermanzana 40
+
+---
+
+MANZANA: 181
+
+CALLES:
+- Calle Sierra Acuachi
+- Calle Sierra Carichic
+- Calle Sierra Nohinora
+- Calle Sierra Nomindra
+
+DIVISIONES:
+- Supermanzana 40
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Sierra Huachinera
+
+DIVISIONES:
+- Supermanzana 40
+
+---
+
+MANZANA: 147
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Primaria Eleuterio Llanes Pasos
+
+CALLES:
+- Calle Itzal
+- Calle Leo
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chichen-Itzá
+- Avenida Kinik
+
+DIVISIONES:
+- LaGas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chichen-Itzá
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 158
+
+CALLES:
+- Calle Acuario
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle Capricornio
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle Leo
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 51
+
+LUGARES:
+- Farmacias Yza
+
+CALLES:
+- Calle Virgo
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle Tepehuanes
+
+DIVISIONES:
+- Parque AV.Andrés Quintana ROO
+- Parque Morelia
+- Parque irapuato
+- Supermanzana 40
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Avenida Kohunlich
+
+DIVISIONES:
+- Supermanzana 42
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 40
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 40
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 42
+
+---
+
+MANZANA: 128
+
+LUGARES:
+- Oxxo
+
+CALLES:
+- Avenida Itzal
+
+DIVISIONES:
+- Supermanzana 38
+- Supermanzana 39
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Andrés Quintana Roo
+- Avenida Kinik
+- Calle España
+- Calle Toledo
+- Calle Valencia
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Kinik
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle Bilbao
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle Cataluña
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Extremadura
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle España
+- Calle Granada
+- Calle Madrid
+- Calle Oviedo
+- Calle Santander
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Oviedo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chichen-Itzá
+- Calle Akil
+- Calle Komchen
+
+DIVISIONES:
+- Supermanzana 41
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Santander
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Asturias
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Sierra Acuachi
+
+DIVISIONES:
+- Supermanzana 40
+
+---
+
+MANZANA: 39
+
+DIVISIONES:
+- Supermanzana 42
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle Nicolas Bravo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle Nicolas Bravo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle Andrés Quintana Roo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle Andrés Quintana Roo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle Andrés Quintana Roo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle Miguel Hidalgo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 114
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle Simon Bolivar
+- Calle Vicente Guerrero
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Vicente Guerrero
+
+DIVISIONES:
+- Distrito 3
+- Mundo Maya
+- Supermanzana 64
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle Andrés Quintana Roo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64

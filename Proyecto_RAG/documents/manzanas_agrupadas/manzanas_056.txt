@@ -1,0 +1,835 @@
+MANZANA: 72
+
+CALLES:
+- Calle Ceiba
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle Ceiba
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- GOmart Muniain
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle Nogal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Nogal
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Ceiba
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Privada Nogal
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Privada Nogal
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Flamboyanes
+- Privada Nogal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Álamos
+- Calle Ciricote
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Avenida Álamos
+- Calle Ciricote
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Avenida Álamos
+- Calle Ciricote
+- Calle Pino
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Pino
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Huayacán
+- Calle Orquídeas
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Avenida Huayacán
+- Ciclopista Av. Huayacán
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Ciricote
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Prolongación La Luna
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Prolongación La Luna
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Avenida Huayacán
+- Avenida Álamos
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Huayacán
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Sierra Madre
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Calle Laureles
+
+---
+
+MANZANA: 2
+
+LUGARES:
+- SRC AUTOS
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Calle Orquídeas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Orquídeas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Sierra Madre
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle Orquídeas
+
+---
+
+MANZANA: 159
+
+CALLES:
+- Calle Chukum
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 269
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 137
+
+CALLES:
+- Calle Chukum
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 455
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Chukum
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle 81
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chukum
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle Lago Tahoe
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Avenida 149
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Avenida 149
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 40
+
+LUGARES:
+- Condominio Esmeralda
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Arco Norte
+
+---
+
+MANZANA: 5
+
+LUGARES:
+- GOmart López Portillo I
+
+CALLES:
+- Arco Norte
+
+---
+
+MANZANA: 201
+
+CALLES:
+- Privada Dracenas
+
+---
+
+MANZANA: 219
+
+CALLES:
+- Privada Laguna Kana
+
+---
+
+MANZANA: 191
+
+CALLES:
+- Privada Laguna Ciega
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Laguna Esmeralda
+
+---
+
+MANZANA: 153
+
+CALLES:
+- Cerrada Violetas
+
+---
+
+MANZANA: 228
+
+CALLES:
+- Cerrada Langosta
+
+---
+
+MANZANA: 164
+
+CALLES:
+- Calle Caguama
+
+---
+
+MANZANA: 144
+
+CALLES:
+- Laguna Esmeralda
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Laguna Esmeralda
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Arco Norte
+
+---
+
+MANZANA: 275
+
+CALLES:
+- Privada Cinerarias
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Arco Norte
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida José López Portillo
+- Calle Thel
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Arco Norte
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Jabin
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle Ceiba
+
+---
+
+MANZANA: 31
+
+LUGARES:
+- Mercedes-Benz
+
+CALLES:
+- Avenida Álamos
+- Boulevard Luis Donaldo Colosio
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Bancomer
+- Cafe Antoinette
+- Cumbres
+- Farmacia Similares
+- La Europea
+- Peter Piper Pizza
+- Starbucks
+- TGI Friday's
+- Vips
+- Wasser
+
+CALLES:
+- Boulevard Cumbres
+- Calle Sierra Madre
+
+DIVISIONES:
+- Hampton Inn
+- Pabellón Cumbres
+- Sam's Club
+- Walmart Express
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 159
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle Rivera
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle Alberti
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle Gaudi
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Alberti
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Da Vinci
+- Calle Eiffel
+- Calle Tolsá
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Gaudi
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Varo
+
+DIVISIONES:
+- Walmart
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Alberti
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Calle Alberti
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 29
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Calle Gaudi
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida 135
+- Avenida Rioja
+- Calle Agua
+- Privada Avere
+- Privada Forta
+- Privada Valoare
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 325
+- Villas del Arte
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Siqueiros
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Frida Kahlo
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Avenida 135
+- Calle Agua
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 213
+
+CALLES:
+- Privada Turquesa
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Brisa
+- Calle Cocotero
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Caracol
+- Calle Cocotero
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Rioja
+- Calle Porto Milazzo
+- Calle Porto Novo
+- Porto Novo
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Avenida 135
+- Porto Foggia
+
+---
+
+MANZANA: 312
+
+CALLES:
+- Calle Aponwao
+- Privada Cuyuni
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Calle Aponwao
+
+---
+
+MANZANA: 367
+
+CALLES:
+- Avenida de las Palmas
+- Calle Jazmines
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 183
+
+CALLES:
+- Avenida de las Palmas
+- Calle del Prado
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 873
+
+CALLES:
+- Avenida de las Palmas
+- Privada Girasoles
+- Privada de las Rosas
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Privada de las Rosas
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 504
+
+CALLES:
+- Calle del Prado
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326

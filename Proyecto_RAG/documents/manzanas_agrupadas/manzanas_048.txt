@@ -1,0 +1,742 @@
+MANZANA: 11
+
+CALLES:
+- Avenida Margaritas
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Avenida Margaritas
+- Calle Pedernal
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Avenida Cancún
+- Calle Mármol
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida José López Portillo
+- Avenida Pedregal
+
+---
+
+MANZANA: 183
+
+DIVISIONES:
+- Fullgas
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Avenida Margaritas
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 162
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Granito
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Avenida Margaritas
+- Calle Granito
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Avenida Cancún
+- Avenida Margaritas
+- Calle Granito
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Avenida Cancún
+- Calle 1 de Mayo
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Calle 1 de Mayo
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Avenida Pedregal
+- Calle Caliza
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Avenida Cancún
+- Avenida Pedregal
+- Calle Diamante
+- Calle Granito
+- Calle Pedernal
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Avenida Cancún
+- Calle Mármol
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Privada Jaspe
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Avenida Margaritas
+- Calle Zafiro
+- Privada Jaspe
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle Ópalo
+- Privada Roca
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Ópalo
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle Ópalo
+
+---
+
+MANZANA: 13
+
+CALLES:
+- Privada Jaspe
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Avenida Margaritas
+- Calle Jade
+- Calle Obsidiana
+- Calle Topasio
+- Calle Zafiro
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Avenida Margaritas
+- Calle Cantera
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle Cantera
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Avenida Fonatur
+- Calle Obsidiana
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Jade
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle Topasio
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Privada Roca
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Privada Roca
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Avenida Margaritas
+- Calle Ónix
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Ónix
+
+---
+
+MANZANA: 13
+
+CALLES:
+- Calle Jade
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Topasio
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Ojo de Tigre
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Ojo de Tigre
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Avenida Margaritas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Jade
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Topasio
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Avenida Rioja
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Avenida Margaritas
+- Avenida Pedregal
+- Avenida Rioja
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Cuarzo
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Avenida Margaritas
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Cuarzo
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Avenida Margaritas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Margaritas
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Privada Celestun
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida José López Portillo
+
+DIVISIONES:
+- Bodega Aurrera
+
+---
+
+MANZANA: 199
+
+CALLES:
+- Calle Peotillon
+
+---
+
+MANZANA: 157
+
+CALLES:
+- Privada Tlaxco
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle Izúcar
+
+---
+
+MANZANA: 326
+
+CALLES:
+- Calle Amozoc
+- Calle Tecali
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Avenida Quinta Los Gavilanes
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle El Cardizo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle El Cardizo
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Avenida Quinta Los Gavilanes
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle Catepec
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Avenida Quinta Los Gavilanes
+- Calle Catepec
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Catepec
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Calle Catepec
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Avenida 149
+- Calle Catepec
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Calle El Cardizo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Hacienda Mina
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Catepec
+- Calle Chimax
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Catepec
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle El Cardizo
+- Calle Las Ánimas
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Avenida 149
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Hacienda de Chable
+- Calle La Plata
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Chimax
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Avenida Niños Héroes
+- Avenida Quinta Los Gavilanes
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Avenida Niños Héroes
+- Calle Quinta El Almenal
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle Catepec
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle Acanceh
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Acanceh
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Avenida 149
+- Calle Acanceh
+
+---
+
+MANZANA: 151
+
+CALLES:
+- Calle Begoña
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Avenida 149
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Avenida 149
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle Begoña
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Privada Ninguno
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Privada 01
+- Privada 02
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Avenida El Roble
+- Privada 03
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Avenida El Roble
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Avenida El Roble
+- Privada 04
+- Privada Ninguno
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Avenida El Roble
+- Privada 05
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Avenida El Roble
+- Privada 06
+
+---
+
+MANZANA: 147
+
+CALLES:
+- Avenida Centenario
+- Calle Paseo de Persia

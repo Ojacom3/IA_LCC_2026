@@ -1,0 +1,800 @@
+MANZANA: 36
+
+CALLES:
+- Calle Allende
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Guanajuato
+- Calle Independencia
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Allende
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle Durango
+- Calle Independencia
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Calle Allende
+- Calle Colima
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Independencia
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Ignacio Zaragoza
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Independencia
+- Calle Querétaro
+- Calle Quintana Roo
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Allende
+- Calle Ignacio Zaragoza
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Independencia
+- Privada Baja California
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Independencia
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Allende
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Independencia
+
+---
+
+MANZANA: 25
+
+LUGARES:
+- Accès Jade
+- Infirmerie
+- La Creperie
+- La Hacienda
+- Las Velas
+
+CALLES:
+- Cicovía Zona Hotelera 3ra Etapa
+- Employés
+- Nizuc
+
+DIVISIONES:
+- Amatista
+- Aquamarina 1
+- Aquamarina 2
+- Aquamarina Pool
+- Aquamarina Reception
+- Bar Las Cazuelas
+- Jade
+- La Estancia
+- La Marina
+- Obsidiana
+- Ping Pong
+- Taco Arte
+- Topacio
+- Turquesa
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Club Med Spa par Avaha
+
+CALLES:
+- Cicovía Zona Hotelera 3ra Etapa
+- Employés
+
+DIVISIONES:
+- Accueil Pickleball
+- Ambar
+- Aquamarina 1
+- Futur Parc Aquatique Club med
+- Granate
+- Onice
+- Opalo
+
+---
+
+MANZANA: 186
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 166
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 176
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 171
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 179
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 209
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 191
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 187
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 76
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 200
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 211
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 168
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 160
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 169
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 194
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 183
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 177
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 178
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 163
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 165
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 153
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 118
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 104
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Avenida Carlos Nader
+
+DIVISIONES:
+- Escuela Primaria Sentimientos de la Nación
+- Supermanzana 259
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Escuela Primaria Sentimientos de la Nación
+- Supermanzana 259
+
+---
+
+MANZANA: 186
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 173
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 198
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 182
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 181
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 172
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 198
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 184
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 173
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 188
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 200
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 161
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 171
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 205
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 179
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 177
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 151
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 80
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Bugambilias
+- Avenida Francisco I. Madero
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Escuela Primaria Pablo Latapí Sarre
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Escuela Primaria Sentimientos de la Nación
+- Supermanzana 259
+
+---
+
+MANZANA: 242
+
+CALLES:
+- Calle Palma Aceitera
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle Palma Aceitera
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 160
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 211
+
+CALLES:
+- Calle Palma Comedor
+- Calle Palma Juba
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 244
+
+CALLES:
+- Calle Palma Roebellini
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Avenida Palma Africana
+- Calle Palma Roebellini
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Palma de Coco
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 211
+
+CALLES:
+- Avenida Centenario
+- Calle Palma Comedor
+- Calle Palma de Coco
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Avenida Centenario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 218
+
+CALLES:
+- Calle Palma Areca
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Avenida Palma Africana
+- Calle Palma Areca
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Palma Azul
+- Calle Palma Blanca
+- Calle Palma Canaria
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle Palma Mcarthur
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 176
+
+CALLES:
+- Calle Palma Catechu
+
+DIVISIONES:
+- Supermanzana 259

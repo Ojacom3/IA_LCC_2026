@@ -1,0 +1,750 @@
+MANZANA: 65
+
+CALLES:
+- Calle Huayin
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Privada Roberta Arreta
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Avenida Ixtepec
+
+---
+
+MANZANA: 148
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle Huayin
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle Huayin
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Calle Huayin
+
+---
+
+MANZANA: 136
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Ixtepec
+
+---
+
+MANZANA: 177
+
+CALLES:
+- 28 de Noviembre
+- Avenida Centenario
+- Avenida Ixtepec
+- Calle Nicte Ha
+- Calle Quetzalcóatl
+- Calle Xcaret
+- Calle Zazil Be
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Calle Valladolid
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Valladolid
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Valladolid
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Niurka
+
+---
+
+MANZANA: 54
+
+CALLES:
+- 28 de Noviembre
+- Avenida 20 de Noviembre
+- Calle Niurka
+- Calle Valladolid
+- Privada Chichén Itzá
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle Xcaret
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle Huayin
+- Calle Niurka
+- Privada Chichén Itzá
+- Privada Xelha
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle Huayin
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Privada Sergio Flores
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle Quetzalcóatl
+- Calle Valladolid
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Calle Huayin
+- Calle Xcaret
+- Privada Nicte Ha
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Niurka
+
+---
+
+MANZANA: 520
+
+CALLES:
+- Cerrada Quinta San Gabriel
+- Cerrada Quinta San Miguel
+- Cerrada Quinta las Gaviotas
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle Villa Española
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle Villa Cascada
+- Calle Villa Márquez
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle Villa Real
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle Villa Brisa
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Calle Estacas
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Cerrada Quinta Casco Viejo
+
+---
+
+MANZANA: 142
+
+CALLES:
+- Cerrada Quinta Casco Viejo
+- Cerrada Quinta las Gaviotas
+
+---
+
+MANZANA: 264
+
+LUGARES:
+- Farmacia Similares
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Cerrada Monte Adi
+
+---
+
+MANZANA: 142
+
+CALLES:
+- Cerrada Monte Abantos
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Cerrada Monte Queralt
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Cerrada Monte Abantos
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Cerrada Monte Jalama
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Cerrada Monte Mulhacen
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Monte Begur
+
+---
+
+MANZANA: 277
+
+CALLES:
+- Calle Mirlo
+
+---
+
+MANZANA: 193
+
+CALLES:
+- Montaña Sagra
+
+---
+
+MANZANA: 250
+
+CALLES:
+- Calle Isleta
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Cerrada Monte Benaocaz
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Cerrada Monte Burgos
+
+---
+
+MANZANA: 20
+
+LUGARES:
+- Six
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle Segunda El Avellano
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 427
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 568
+
+CALLES:
+- Calle Paseo El Limonero
+- Calle Paseo el Limonero
+- Privada Quinta El Limonero
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 430
+
+CALLES:
+- Avenida Kabah
+- Calle 7A El Limonero
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 253
+
+CALLES:
+- Avenida Kabah
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 7A El Limonero
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle 6A El Limonero
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 66
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle 8A El Limonero
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 29
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 95
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 497
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 159
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 285
+
+CALLES:
+- Primera Oriente
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 106
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 158
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 31
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 76
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 118
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 151
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 106
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 153
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 34
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Blvd. Paraíso Cancún
+- Cont. Blvd. Paraíso Cancún
+- Isla de Mallorca
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Isla del Carmen
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 145
+- Blvd. Paraíso Cancún
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida 145
+- Blvd. Paraíso Cancún
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Avenida 145

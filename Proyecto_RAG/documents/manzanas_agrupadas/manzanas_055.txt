@@ -1,0 +1,804 @@
+MANZANA: 4
+
+CALLES:
+- Avenida 145
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 145
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Privada Porto Capri
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Porto Palermo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Porto Ferrari
+- Calle Porto Milazzo
+
+---
+
+MANZANA: 482
+
+CALLES:
+- Privada Porto Alberti
+- Privada Porto Génova
+- Privada Porto Madero
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Privada Porto Chavarí
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle Porto Milazzo
+- Porto Sofia
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Porto Milazzo
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Porto Milazzo
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Starbucks
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle Porto Milazzo
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Paseo de Cataluña
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 34
+
+LUGARES:
+- 7-Eleven
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle Paseo de Valenciana
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 245
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle Paseo de Valenciana
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Avenida 127
+- Paseo de Alicante
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle Paseo de Baleares
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Paseo de Aragón
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Paseo de Alicante
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle Paseo de Alicante
+- Calle Paseo de Burgos
+- Calle Paseo de Málaga
+- Paseo de Alicante
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Calle Paseo de Alicante
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle Paseo de Alicante
+- Calle Paseo de León
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Valparaíso
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle Paseo de Aragón
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Paseo de Burgos
+- Calle Paseo de Cádiz
+- Calle Paseo de Málaga
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 26
+
+LUGARES:
+- Composto
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 32
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- 7-Eleven
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle Paseo de Alicante
+- Calle Paseo de Segovia
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Paseo de Burgos
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 10
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 11
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 21
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 31
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle Almendros
+- Calle Encino
+- Calle Eukalicto
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Paseo del Maule
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle Arces
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle Almendros
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Almendros
+- Calle Fresno
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Avenida Paseo del Maule
+- Calle Fresno
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Avenida Paseo del Maule
+- Calle Eukalicto
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Avenida Paseo del Maule
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle Fresno
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Prolongación La Luna
+- Calle Eukalicto
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Prolongación La Luna
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Avenida Prolongación La Luna
+- Calle Fresno
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Alcanfores
+- Calle Fresno
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Ahuehuete
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle Eukalicto
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Eukalicto
+
+---
+
+MANZANA: 19
+
+LUGARES:
+- Escuela Preparatoria Henbord
+
+CALLES:
+- Calle Abeto
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle Ahuehuete
+- Calle Fresno
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Avenida Paseo del Maule
+- Calle Encino
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Eukalicto
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Avenida Fonatur
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Fonatur
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Alcanfores
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Almendros
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Alamos
+- Calle Encino
+- Calle Fresno
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Avenida Huayacán
+- Calle Orquídea
+- Privada Nogal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Eukalicto
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Avenida Huayacán
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Ciricote
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Avenida Álamos
+- Calle Pucte
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Ciprés
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle Cedro
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Calle Cedro
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Ceiba
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Ceiba
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Ciricote
+- Calle Pucte
+
+---
+
+MANZANA: 388
+
+LUGARES:
+- US Barbershop
+
+CALLES:
+- Avenida Álamos
+- Boulevard Luis Donaldo Colosio
+- Calle Paseo de las Quintas
+- Privada Arboledas
+- Privada Chula Vista
+- Privada Jaleb
+- Privada Pinos
+- Privada Ruiseñor
+
+DIVISIONES:
+- TUI
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle Paseo de las Quintas
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle Paseo de las Quintas
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Caoba
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle Flamboyan
+
+---
+
+MANZANA: 18
+
+LUGARES:
+- Hair In Mexico
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Ciricote
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Flamboyan
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Cafe Nader
+- Oxxo
+- Pemex
+
+CALLES:
+- Calle Sierra Madre
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Chechén
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Paseo de las Quintas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Flamboyanes
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Flamboyanes
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Avenida Huayacán
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Huayacán
+- Avenida Paseo del Maule
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Ceiba

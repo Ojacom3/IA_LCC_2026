@@ -1,0 +1,895 @@
+MANZANA: 39
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Camarones
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Calle Langosta
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Calle Langosta
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Caracol
+- Pulpo
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Pulpo
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle Ostra
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle Estrella
+- Calle Ostra
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 14
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle Camarones
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle Camarones
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Avenida Chichen-Itzá
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Ostra
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Calamar
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 51
+
+LUGARES:
+- Oxxo
+
+CALLES:
+- Anémona
+- Erizo
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Almeja
+- Calle Coral
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle Calamar
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida XelHa
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- BBVA México
+- La Patrona - cocina urbana y tacos
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- El rincon de los recuerdos
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Cocina la Chaya
+- Dulces Típicos Mexicanos
+- El Cejas
+- Mercado 28, plaza bonita
+- la autentica chiquita del Caribe
+
+DIVISIONES:
+- Mercado 28
+- Supermanzana 28
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Super Aki
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Correo postal Mexicano
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 31
+
+LUGARES:
+- Oxxo
+
+DIVISIONES:
+- Mercado 28
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Mr. Robin Barber Shop
+
+DIVISIONES:
+- Supermanzana 28
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida XelHa
+- Avenida Xpuhil
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Estrella
+
+DIVISIONES:
+- Supermanzana 27
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tankah
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Roble
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Flamboyan
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 29
+
+LUGARES:
+- Tienda cuba palmas
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 40
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 59
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 15
+
+LUGARES:
+- Tienda cuba suko
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 32
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Ciricote
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 116
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Roble
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 3
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle Jabin
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Doris
+- El Paisano del 23
+- La Tabasqueña
+
+CALLES:
+- Calle Jabin
+
+DIVISIONES:
+- Mercado 23
+- Supermanzana 23
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle Cedro
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 8
+
+LUGARES:
+- La 4:13 taquería
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Calle Ciricote
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Ciricote
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 25
+
+LUGARES:
+- Salus y Chemo's
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Ciricote
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 2
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 3
+
+LUGARES:
+- Tienda cuba
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 156
+
+LUGARES:
+- Universidad del Sur
+
+CALLES:
+- Avenida Chichen-Itzá
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Ceibo
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle Roble
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Granadillo
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Granadillo
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 10
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Jabin
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chichen-Itzá
+- Calle Chacá
+- Calle Jabin
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Mexican Express
+- Tacos Express
+
+DIVISIONES:
+- Hotel Plaza Caribe
+- Supermanzana 23
+
+---
+
+MANZANA: 56
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 10
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 26
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- Deli Mart
+- Ruta Café
+- Santander
+- Subway
+- Teléfono público
+- centro de envio FedEx
+
+CALLES:
+- Calle Pino
+
+DIVISIONES:
+- ADO Terminal de Autobuses Cancún
+- Supermanzana 23
+
+---
+
+MANZANA: 25
+
+LUGARES:
+- Church's Chicken
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 6
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 15
+
+LUGARES:
+- Oxxo
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chichen-Itzá
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Teatro 8 de octubre
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle Laurel
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 23
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Taqueria Coapenitos
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 2
+
+---
+
+MANZANA: 107
+
+LUGARES:
+- Lavandería Sak Ja
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 2A
+
+---
+
+MANZANA: 87
+
+LUGARES:
+- Café Azul
+- Smart Kitchen
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Oxxo
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Transporte Cancun - Playa del Carmen
+
+DIVISIONES:
+- Estacionamiento Soriana
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- McDonald's
+- McDonalds
+
+---
+
+MANZANA: 96
+
+LUGARES:
+- DentalExpert

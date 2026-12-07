@@ -1,0 +1,793 @@
+MANZANA: 91
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle 66
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 240
+- Supermanzana 89
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 58-A
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 161
+
+CALLES:
+- Calle 58-A
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle 58-A
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle 60-A
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Avenida Niños Héroes
+- Calle 74-A
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 74-A
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 59
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 110
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Emiliano Zapata
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Avenida Niños Héroes
+- Calle 61
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Pemex
+- Supermanzana 240
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 74-A
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 74
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle 65
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Fco. Villa
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Emiliano Zapata
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Emiliano Zapata
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Emiliano Zapata
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 126
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 64
+
+LUGARES:
+- Farmacias Similares
+
+CALLES:
+- Calle 55
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 74-A
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 66
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 83
+
+LUGARES:
+- Farmacias del Ahorro
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 240
+
+---
+
+MANZANA: 154
+
+CALLES:
+- Calle Petén
+- Calle de los Itzales
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle de los Itzales
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Petén
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle de los Faisanes
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle de los Faisanes
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Avenida Nichupté
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Avenida Nichupté
+- Calzada de los Mayas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Nichupté
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle de los Quetzales
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle de los Quetzales
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chenes
+- Calle de los Itzales
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Puc
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle Río Bec
+- Calle de los Jaguares
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle Río Bec
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle Río Bec
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle Petén
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle Petén
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Chenes
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Puc
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle de los Venados
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle de los Venados
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle de los Venados
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle de los Jaguares
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle de los Quetzales
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle de los Quetzales
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle de los Faisanes
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle Chenes
+
+---
+
+MANZANA: 97
+
+LUGARES:
+- Alaciados permanentes Cosette Cancún
+
+CALLES:
+- Calle Chenes
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle de los Itzales
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle Puc
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle de los Jaguares
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle de los Venados
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Avenida Nichupté
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Chenes
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle de los Itzales
+
+---
+
+MANZANA: 481
+
+CALLES:
+- Calle Villas del Coral
+- Calle Villas del Mar
+
+---
+
+MANZANA: 233
+
+CALLES:
+- Avenida Villas del Caribe
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle Villas Célebres
+
+---
+
+MANZANA: 484
+
+CALLES:
+- Cerrada Villas de Mayran
+- Cerrada Villas Índico
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle Villas del Cantábrico
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle Villas del Arábigo
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Cerrada Villas del Atlántico
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Villas de Bacalar
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Calle Villas Catemaco
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Andador Chapala
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle Villas de Chapultepec
+
+---
+
+MANZANA: 164
+
+CALLES:
+- Avenida Villas del Caribe
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Calle Villas de Maracaibo
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Villas de Terminos
+
+---
+
+MANZANA: 211
+
+CALLES:
+- Calle Villas de Tequesquitengo
+- Calle Villas de Terminos
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Villa de Mediterráneo
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Villas del Jordán
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Villas del Jordán
+
+---
+
+MANZANA: 205
+
+CALLES:
+- Cerrada Villas de Cortés
+- Cerrada Villas de Golgota

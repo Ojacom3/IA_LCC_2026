@@ -1,0 +1,801 @@
+MANZANA: 0
+
+CALLES:
+- Avenida Durango
+- Prolongación Avenida 135
+
+DIVISIONES:
+- Supermanzana 332
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzana 327
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 111
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 154
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 34
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 24
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle Priamo
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle Priamo
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Priamo
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 145
+
+CALLES:
+- Calle Acuario
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle Cangrejo
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Mercurio
+- Calle Priamo
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 31
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle Hercules
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 87
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 79
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Mallorca
+
+DIVISIONES:
+- Monteverde
+- Supermanzana 327
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Avenida Mallorca
+
+DIVISIONES:
+- Supermanzana 327
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Rua Capricornio
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Monteverde
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Monteverde
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Mallorca
+
+DIVISIONES:
+- Monteverde
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Monteverde
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Monteverde
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Jacaranda
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Privada Huano
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Privada Huano
+
+---
+
+MANZANA: 146
+
+CALLES:
+- Avenida Flor de Mayo
+
+---
+
+MANZANA: 148
+
+CALLES:
+- Calle Kerpis
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle Kerpis
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Avenida Chetumal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Kerpis
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+
+---
+
+MANZANA: 295
+
+CALLES:
+- Avenida Paseo el Limonero
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Avenida Paseo el Limonero
+
+---
+
+MANZANA: 139
+
+CALLES:
+- Avenida Paseo el Limonero
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Reyezuelo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Circuito Natura
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Privada Abetos
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Avenida Galaxia del Sol
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Galaxia del Sol
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Waxim
+
+---
+
+MANZANA: 283
+
+CALLES:
+- Waxim
+
+---
+
+MANZANA: 287
+
+CALLES:
+- Waxim
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Waxim
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Waxim
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Isla Galapagos
+- Cerrada 1Ra Isla Galapagos
+- Cerrada 2Da Isla Galapagos
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Isla Galapagos
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Escuela Primaria Carlos Fuentes Macías
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Isla Galapagos
+- Cerrada 4Ta Isla Galapagos
+- Cerrada 5Ta Privada Isla Galapagos
+- Cerrada 6Ta Privada Isla Galapagos
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tules
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Isla Guadalupe
+
+DIVISIONES:
+- parque ahiti para familias
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Privada 3Ra Privada Isla Zanzibar
+
+---
+
+MANZANA: 158
+
+CALLES:
+- Cerrada Zafiro
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Cerrada Rubí
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Cerrada Turquesa
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Cerrada Turquesa
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Cerrada Monte Akondia
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle Los Alcatraces
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle Los Alcatraces
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle Los Alcatraces
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle Los Alcatraces
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle Los Alcatraces
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Los Alcatraces
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Alcatraces 6
+
+---
+
+MANZANA: 270
+
+CALLES:
+- Calle Los Alcatraces
+- Calle los Alcatraces
+
+---
+
+MANZANA: 410
+
+CALLES:
+- Calle Girasoles 1
+- Calle Girasoles 10
+- Calle Girasoles 8
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle Girasoles 4
+
+---
+
+MANZANA: 291
+
+CALLES:
+- Calle Girasoles 5
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle Girasoles 4
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle Girasoles 2
+
+---
+
+MANZANA: 271
+
+CALLES:
+- Calle Petunias 7
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle Girasoles 5
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle Girasoles 5
+
+---
+
+MANZANA: 185
+
+CALLES:
+- Paseo de Girasoles
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Petunias 2
+
+---
+
+MANZANA: 171
+
+CALLES:
+- Calle Petunias 2
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle Petunias 2
+
+---
+
+MANZANA: 291
+
+CALLES:
+- Calle Girasoles 6
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Calle Petunias 1
+- Calle Petunias 4
+
+---
+
+MANZANA: 226
+
+CALLES:
+- Calle Petunias 7
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Paseo de Girasoles
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Mérida
+
+DIVISIONES:
+- Gran Santa Fé 2
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Mayorca
+- Mérida
+
+DIVISIONES:
+- Gran Santa Fé 2
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Avenida Rioja
+- Calle Mayorca
+
+DIVISIONES:
+- Gran Santa Fé 2
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle Asturias
+- Calle Granada
+- Mérida
+- San Fernando
+
+DIVISIONES:
+- Gran Santa Fé 2
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Gran Santa Fé 2
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Cuyagua
+- Punta Estrella Cancún
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Punta Estrella Cancún
+- Supermanzana 327
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Cuyagua
+- Punta Estrella Cancún
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Punta Estrella Cancún
+- Supermanzana 327
+
+---
+
+MANZANA: 80
+
+LUGARES:
+- Supermanzana 327
+
+DIVISIONES:
+- Cuyagua
+- Punta Estrella Cancún
+- Supermanzana 327
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Punta Estrella Cancún
+- Supermanzana 327

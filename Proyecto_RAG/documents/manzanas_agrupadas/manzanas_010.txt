@@ -1,0 +1,1057 @@
+MANZANA: 69
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Hotel Riu Cancun
+- Hotel Riu Palace Las Americas
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Ultramar
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- El Timón De Cancún ZH
+- Hertz
+- Xcaret
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Calypso's
+- Casa Tequila
+- Chabad Jewish Center of Cancun
+- Circle K
+- Crocolive
+- Drugs and Deli
+- El agradecido
+- Farmacias Similares
+- Guangzhou Express Comida China
+- Hanaichi
+- Hiroya Ramen
+- Oxxo
+- Renta de Carros en Cancun
+- Shawarma Express Cancun
+- Tacos Rigo
+- Vips
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+
+DIVISIONES:
+- Aloft
+- Cancun Convention Center
+
+---
+
+MANZANA: 68
+
+LUGARES:
+- Casa Ronaldi
+- Doña Yola
+- Farmacia Cancún Caracoles
+- Mr Gory
+- Mr. Gory
+- Vive Cancún Tours & Travel
+
+DIVISIONES:
+- Plaza Caracol
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Fiesta Americana Villas Cancun
+- Hotel Riu Palace Las Americas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Bansì
+- El Timón De Cancún ZH
+- Fiesta Americana Coral Beach
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulkan
+- Calle Punta Cancún
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Cancun Convention Center
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Plaza La Fiesta
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Fiesta Americana Villas Cancun
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- CIBanco
+- Domino's
+- El Granero Grill & Drinks
+- Las Pescadillas
+- Oxxo
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+
+DIVISIONES:
+- Mercado Coral Negro
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Flamingos
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- INTERCONTINENTAL PRESIDENTE CANCUN RESORT
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+
+DIVISIONES:
+- Chedraui
+
+---
+
+MANZANA: 150
+
+LUGARES:
+- 7-Eleven
+- COCO BONGO CANCUN
+- Cajero Bitcoin BTM - Forum By The Sea
+- Chili's
+- Chuchito Perez
+- Farmacias del Ahorro
+- Fat Tuesday
+- Hard Rock Cafe
+- Oxxo
+- Señor Frog's
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Condominios Maralago
+- Ocean Dreams
+- Plaza Forum Cancun
+
+---
+
+MANZANA: 350
+
+CALLES:
+- Boulevard Kukulcán
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Le Blanc Spa Resort
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Cancún
+- Casa Persa
+- MANDALA
+- Mediterraneo
+- Oxxo
+- Restaurante Hacienda El Mortero
+- The City Nightclub Cancun
+- Wing's Army
+
+CALLES:
+- Acceso publico a la playa
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+- Calle Punta Cancún
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Abolengo
+- Bansì
+- Hyatt Ziva Cancun
+- Mandala Beach
+- Monkey Business
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Punta Cancún
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Punta Cancún
+- Ciclovía Zona Hotelera 1ra Etapa
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Mayan Monkey Bar
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Paseo Pok Ta Pok
+
+---
+
+MANZANA: 243
+
+CALLES:
+- Paseo Pok Ta Pok
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Pok Ta Pok
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Pok Ta Pok
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Pok Ta Pok
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Outback Steakhouse
+
+DIVISIONES:
+- Plaza Flamingo
+
+---
+
+MANZANA: 102
+
+LUGARES:
+- Tacun
+
+CALLES:
+- Avenida Paraíso
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+- Calle Lateral Boulevard Kukulcán
+
+DIVISIONES:
+- Melody Maker Cancun
+- The Westin Lagunamar
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Boulevard Kukulcán
+
+CALLES:
+- Boulevard Kukulcán
+- Boulevard Kukulkan
+- Calle Lateral Boulevard Kukulcán
+
+DIVISIONES:
+- Hotel Flamingo
+- Sunscape Resort
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Lorenzillo's
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle 66
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 66
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 66
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 27 Norte
+- Calle 66
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 27 Norte
+- Calle 68 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 68 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 68 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 41 Norte
+- Calle 68 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 70
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 70
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 67
+
+LUGARES:
+- Divino Café
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle Chabacano
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Parque 8 de Octubre
+- Supermanzana 77
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Ciclovía Av. 20 de Noviembre
+
+DIVISIONES:
+- Bodega Aurrera
+- Supermanzana 77
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chabacano
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 298
+
+CALLES:
+- Calle 19
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 212
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Calle 19 Norte
+- Calle 44 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Calle 46 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 46 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 136
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 25 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 150
+
+CALLES:
+- Calle 31 Norte
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 171
+
+CALLES:
+- Calle 31 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle 42 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 160
+
+CALLES:
+- Calle 42 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 164
+
+CALLES:
+- Calle 42 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 247
+
+CALLES:
+- Calle 17 Norte
+- Calle 42 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Calle 17 Norte
+- Calle 44 Oriente
+- Calle 46 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 17 Norte
+- Calle 46
+- Calle 46 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle 17 Norte
+- Calle 46
+- Diagonal Tulum
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 371
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 249
+
+CALLES:
+- Calle 40
+- Calle 46 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 150
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 41 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 41 Norte
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 41 Norte
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calle 46 Oriente
+
+DIVISIONES:
+- Supermanzana 75

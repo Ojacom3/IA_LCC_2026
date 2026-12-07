@@ -1,0 +1,898 @@
+MANZANA: 19
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 119
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 154
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 12
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 128
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 142
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 157
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle 33 Norte
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Parque reg. 234
+- Supermanzana 234
+- iglesia 234
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 87
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 98-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 98-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle 98-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 11
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle 92-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle 88-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle 113
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 127
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 98-A
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 0
+
+CALLES:
+- 73
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 234
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 75
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Técnica 118 - Lázaro Cárdenas
+
+CALLES:
+- Calle 91
+
+DIVISIONES:
+- Escuela Primaria Chichén Itzá
+- Supermanzana 235
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 122-B
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 122-B
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Calle 122-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 122-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 122-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle 122-B
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 66
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle 122-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle 120-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 120-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Calle 120-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 120-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle 122-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 122-B
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle 120-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 113
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 113
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 127
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle Quintana Roo
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 185
+
+CALLES:
+- Calle Campeche
+- Calle Tabasco
+- Calle Veracruz
+
+DIVISIONES:
+- Supermanzana 77

@@ -1,0 +1,908 @@
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 108
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 114
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 221
+- Tecnica no. 20
+- parque de basquetball R. 221
+- parque de futbol R. 221
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 118
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 156
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 164
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 121
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 123
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 75
+
+LUGARES:
+- Farmacia Bazar
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 126
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 126
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 218
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 172
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 108
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 150
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle 78
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle Cenote Azul
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 71 Norte
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 80
+
+LUGARES:
+- Jarro Cafë
+
+CALLES:
+- Calle 90
+
+DIVISIONES:
+- La Casa del Waffle
+- Supermanzana 228
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 114
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 88
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle 107
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 228
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 228

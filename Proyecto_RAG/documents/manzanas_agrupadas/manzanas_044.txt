@@ -1,0 +1,818 @@
+MANZANA: 138
+
+CALLES:
+- Calle Mariano Jiménez
+
+---
+
+MANZANA: 139
+
+CALLES:
+- Calle José María Liceaga
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 848
+
+CALLES:
+- Privada Francisco Javier Mina
+- Privada Ignacio Allende
+- Privada José María Morelos
+
+---
+
+MANZANA: 883
+
+CALLES:
+- Privada Agustín de Iturbide
+- Privada Ignacio Ramírez
+- Privada Pedro Ascencio
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 148
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Centenario
+- Calle Pedro Celestino Negrete
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 144
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 66
+
+---
+
+MANZANA: 667
+
+CALLES:
+- Avenida Leona Vicario
+- Calle 60
+- Calle 62
+- Calle 66
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 62
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Cascada El Encanto
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Calle Cascada Iguazú
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle Cascada El Tamul
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle Cascada Iguazú
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Cascada Agua Azul
+- Calle Cascada Los Helechos
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle Cascada Naolinco
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle Cascada Niágara
+
+---
+
+MANZANA: 173
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Cascada El Corazón
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 201
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Avenida Niños Héroes
+- Calle Cascada Niágara
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Cascada Iguazú
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle 64
+
+---
+
+MANZANA: 186
+
+CALLES:
+- Calle Cascada Iguazú
+
+---
+
+MANZANA: 325
+
+CALLES:
+- Calle 66
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle 62
+
+---
+
+MANZANA: 179
+
+CALLES:
+- Calle 62
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle Moluscos
+- Calle Muelle
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Pemex
+- Super Aki
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle Corales
+- Calle Manglares
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle Corales
+
+---
+
+MANZANA: 188
+
+CALLES:
+- Avenida Francisco I. Madero
+- Avenida Miguel Hidalgo
+- Calle Manglares
+- Calle Moluscos
+- Calle Villa Imperial
+
+---
+
+MANZANA: 134
+
+LUGARES:
+- Mi café
+
+CALLES:
+- Avenida Francisco I. Madero
+- Calle Villa Alicante
+- Calle Villa Chica
+- Calle Villa Creta
+- Calle Villa Maya
+- Calle Villahermosa
+- Calzada Lakin
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle Villa Alicante
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle Villahermosa
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle Villa Chica
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Chedraui
+
+CALLES:
+- Avenida Francisco I. Madero
+- Avenida Lak'In
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Pemex
+- Supermanzana 259
+
+---
+
+MANZANA: 1381
+
+CALLES:
+- Calle Chakay
+- Calle Ha
+- Chik’in
+- Retorno Ch Ib Kay
+- Retorno Chakay
+
+DIVISIONES:
+- Circle K
+- ESCUELA PRIMARIA NIÑOS HEROES DE CHAPULTEPEC
+
+---
+
+MANZANA: 185
+
+CALLES:
+- Calle Peki Ha
+
+---
+
+MANZANA: 1515
+
+CALLES:
+- Calle Kusam
+- Calle Naal
+- Calle Sas-Hal-Cab
+- Calle Tulix
+- Calzada Chik In
+- Calzada Tierra Maya
+- Cerrada Lol
+- Ki’huic
+
+---
+
+MANZANA: 190
+
+CALLES:
+- Chik’in
+
+---
+
+MANZANA: 2196
+
+CALLES:
+- Calle Abak
+- Calle Ak
+- Calle Kaak
+- Calle Leña
+- Calle Retorno Chakaw
+- Calle Xamach
+- Calzada Tierra Maya
+
+---
+
+MANZANA: 299
+
+CALLES:
+- Retorno Buts
+
+---
+
+MANZANA: 302
+
+CALLES:
+- Retorno Chuk
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Chakay
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Retorno Chakay
+
+---
+
+MANZANA: 208
+
+CALLES:
+- Retorno Che
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Retorno Chakay
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Retorno Chakay
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle Retorno Chakaw
+- Retorno Chakay
+
+---
+
+MANZANA: 190
+
+CALLES:
+- Calle Sas-Hal-Cab
+
+---
+
+MANZANA: 311
+
+CALLES:
+- Calle Keken
+
+---
+
+MANZANA: 193
+
+CALLES:
+- Calle Ha
+
+---
+
+MANZANA: 248
+
+CALLES:
+- Calle Ak
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Saban
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Calle Xhazil
+
+---
+
+MANZANA: 173
+
+CALLES:
+- Avenida Instituto Politécnico
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle Nichupté
+- Calle Yamilum
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle Amantina
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle Holbox
+
+---
+
+MANZANA: 258
+
+LUGARES:
+- Roldan Mex
+
+CALLES:
+- Calle Zafiro
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- BBVA México
+- Burger King
+- Cinépolis
+- Kentucky Fried Chiken
+- Suburbia
+- Walmart
+- nail studio
+
+CALLES:
+- Avenida Nichupté
+- Avenida Tecnológico
+
+DIVISIONES:
+- KFC Gran Plaza
+- La Gran Plaza
+- Supermanzana 51
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle Holbox
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Nichupté
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle Nichupté
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle Chital
+- Calle Yalku
+
+---
+
+MANZANA: 158
+
+CALLES:
+- Calle Esmeraldo
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- Ty Coz Express
+
+CALLES:
+- Avenida Instituto Politécnico Nacional
+- Avenida La Luna
+
+DIVISIONES:
+- Hospital General Regional 17
+- Pemex
+
+---
+
+MANZANA: 351
+
+CALLES:
+- Calle Paseo de la Serena
+- Privada Cauquene
+- Privada Curicó
+- Privada Temuco
+- Privada Valdivia
+
+---
+
+MANZANA: 395
+
+CALLES:
+- Avenida Cancún
+- Calle Caracol
+- Paseo de la Araucania
+- Privada Arica
+- Privada Bauco
+- Privada Linares
+- Privada Lontue
+- Privada Valparaíso
+- Privada Vichuquen
+
+---
+
+MANZANA: 243
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Privada Cauquene
+- Privada Curicó
+- Privada Temuco
+- Privada Valdivia
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Avenida Cancún
+- Calle Paseo Las Brisas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chac Mool
+- Avenida Santa Fe
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chac Mool
+
+---
+
+MANZANA: 12
+
+LUGARES:
+- Cancun Airport Transportation
+- Oxxo
+- Tacos Arabe
+
+---
+
+MANZANA: 281
+
+CALLES:
+- Avenida Santa Fe
+- Calle Dalila
+- Calle Gladiola
+- Calle Jasmín
+
+---
+
+MANZANA: 497
+
+LUGARES:
+- El Antojo
+
+CALLES:
+- Avenida Santa Fe
+- Calle Helecho
+- Calle Lirio
+- Calle Violeta
+- Calle Zinnia
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Narciso
+
+---
+
+MANZANA: 9
+
+LUGARES:
+- AV
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Gladiola
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Lirio
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Lirio
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Narciso
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle 2

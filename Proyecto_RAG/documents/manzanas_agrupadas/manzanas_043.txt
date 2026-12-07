@@ -1,0 +1,934 @@
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 140
+
+CALLES:
+- Calle Buenavista
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 75
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 108
+
+DIVISIONES:
+- Escuela Primaria Chetumal
+- Supermanzana 225
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 102
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 95
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle 98
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle 98
+- Calle L. Milagros
+- Calle Mahahual
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 297
+
+CALLES:
+- Calle 98
+- Calle Buenavista
+- Calle Calderitas
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 256
+
+CALLES:
+- Calle 104
+- Calle Calderitas
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 250
+
+CALLES:
+- Calle 102-A
+- Calle 103
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 103
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle 100
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle 102
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 211
+
+CALLES:
+- Calle 103
+- Calle 105
+- Calle 98
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle 107
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Avenida Chetumal
+- Calle 104
+
+DIVISIONES:
+- Supermanzana 225
+- Supermanzana 245
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle 104
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle 107
+
+DIVISIONES:
+- Supermanzana 225
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 110
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 66
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Calle 8 Almendro
+- Calle Paseo Los Almendros
+- Paseo El Durazno
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 3
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle 8 Almendro
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 194
+
+CALLES:
+- Calle 8 Almendro
+- Calle Paseo El Mango
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 11
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle 8 Almendro
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 24
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 121
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 9
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 110
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 74
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 74
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle 8 Almendro
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 398
+
+CALLES:
+- Avenida Chetumal
+- J. Ma. Liceaga
+
+DIVISIONES:
+- Secundaria Federal Juan de la Barrera
+- Supermanzana 223
+- Unidad Deportiva
+
+---
+
+MANZANA: 834
+
+CALLES:
+- Calle Juan Escutia
+- José Antonio Torres
+- José María Coss
+- Privada Josefa Ajarrista
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 840
+
+CALLES:
+- Calle Antonio León
+- Calle Gonzalo Guerrero
+- Calle Juan Escutia
+- Privada Gertrudis Bocanegra
+- Privada Mariano Rodríguez del Toro
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 378
+
+CALLES:
+- Calle Juan Escutia
+- Calle Venustiano Carranza
+- Calle Álvaro Obregón
+- Privada Lázaro Cárdenas
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 781
+
+CALLES:
+- José Antonio Torres
+- José María Coss
+- Privada Josefa Ajarrista
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 851
+
+CALLES:
+- Calle Antonio León
+- Calle Gonzalo Guerrero
+- Privada Gertrudis Bocanegra
+- Privada Mariano Rodríguez del Toro
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 776
+
+CALLES:
+- Calle Venustiano Carranza
+- Calle Álvaro Obregón
+- Privada Lázaro Cárdenas
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 361
+
+CALLES:
+- Privada Filomeno Mata
+- Privada José María Pino Suárez
+- Privada Ricardo Flores Magón
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 490
+
+CALLES:
+- Cecilio Chí
+- Privada Filomeno Mata
+- Privada José María Pino Suárez
+- Privada Ricardo Flores Magón
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 397
+
+CALLES:
+- Privada Gertrudris Sánchez
+- Privada Joaquín Amaro
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 813
+
+CALLES:
+- Avenida Felipe Carrillo Puerto
+- Privada Gertrudris Sánchez
+- Privada Joaquín Amaro
+- Privada Pedro José Méndez
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 850
+
+CALLES:
+- Avenida Centenario
+- Jesús Glez. Ortega
+- Privada Josefa Ortiz de Domínguez
+- Privada Mariano Azuela
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 844
+
+CALLES:
+- Calle Gonzalo Guerrero
+- Privada Francisco I. Madero
+- Privada Ignacio López Rayón
+- Privada Ignacio Zaragoza
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 888
+
+CALLES:
+- Avenida Chetumal
+- Cecilio Chí
+- Hnos. Flores Magón
+- Manuel Gómez
+- Privada Cecilio Chimbre
+- Privada Juan José de los Reyes
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 790
+
+CALLES:
+- Privada Josefa Ortiz de Domínguez
+- Privada José María Iglesias
+- Privada Mariano Azuela
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 805
+
+CALLES:
+- Calle Gonzalo Guerrero
+- Privada Francisco I. Madero
+- Privada Ignacio López Rayón
+- Privada Ignacio Zaragoza
+
+DIVISIONES:
+- Supermanzana 223
+- Unidad Deportiva
+
+---
+
+MANZANA: 767
+
+CALLES:
+- Privada Anastasio Bustamante
+- Privada Andrés Quintana Roo
+- Privada Leona Vicario
+
+---
+
+MANZANA: 638
+
+CALLES:
+- Privada Abraham González
+- Privada Guadalupe Victoria
+- Privada Justo Sierra
+
+---
+
+MANZANA: 666
+
+CALLES:
+- Fco. González Bocanegra
+- José Vasconcelos
+- Plutarco Elías Calles
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 863
+
+CALLES:
+- Avenida Centenario
+- Privada Anastasio Bustamante
+- Privada Andrés Quintana Roo
+- Privada Leona Vicario
+
+---
+
+MANZANA: 562
+
+CALLES:
+- Privada José Manuel Herrera
+- Privada Pedro Moreno
+- Privada Valeria Trujano
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Super Aki
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- Cinemex
+- Soriana Mercado
+
+CALLES:
+- Avenida Chac Mool
+
+---
+
+MANZANA: 750
+
+CALLES:
+- Privada Aquiles Serdán
+- Privada Emiliano Zapata
+- Privada Francisco Villa
+
+---
+
+MANZANA: 919
+
+CALLES:
+- Privada Francisco May
+- Privada José María Bustamante
+- Privada Porfirio Díaz
+
+---
+
+MANZANA: 751
+
+CALLES:
+- Privada Francisco May
+- Privada Porfirio Díaz
+
+---
+
+MANZANA: 592
+
+CALLES:
+- Privada Fray Servando Teresa de Mier
+- Privada José María Luis Mora
+- Privada Melchor Ocampo
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 427
+
+CALLES:
+- Calle Belisario Domínguez
+- Calle Pedro Celestino Negrete
+- Privada Valentín Gómez Farías
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 592
+
+CALLES:
+- Avenida Chetumal
+- Calle Juan de la Barrera
+- José Vasconcelos
+- Plutarco Elías Calles
+
+DIVISIONES:
+- Secundaria Federal Juan de la Barrera
+- Supermanzana 223
+
+---
+
+MANZANA: 480
+
+CALLES:
+- Calle Juan de la Barrera
+- Privada Fray Servando Teresa de Mier
+- Privada José María Luis Mora
+- Privada Melchor Ocampo
+
+DIVISIONES:
+- Supermanzana 223
+
+---
+
+MANZANA: 563
+
+CALLES:
+- Avenida Centenario
+- Calle Belisario Domínguez
+- Calle Pedro Celestino Negrete
+- Privada Valentín Gómez Farías
+
+DIVISIONES:
+- Supermanzana 222
+
+---
+
+MANZANA: 858
+
+CALLES:
+- Avenida Centenario
+- Privada Hermenelgido Galeana
+- Privada Mariano Matamoros
+- Privada Nicolás Bravo
+
+---
+
+MANZANA: 827
+
+CALLES:
+- Privada Francisco Javier Mina
+- Privada Ignacio Allende
+- Privada José María Morelos
+
+---
+
+MANZANA: 911
+
+CALLES:
+- Privada Agustín de Iturbide
+- Privada Ignacio Ramírez
+- Privada Pedro Ascencio
+
+---
+
+MANZANA: 755
+
+CALLES:
+- Privada Aquiles Serdán
+- Privada Emiliano Zapata
+- Privada Francisco Villa
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Calle Hermenegildo Galeana

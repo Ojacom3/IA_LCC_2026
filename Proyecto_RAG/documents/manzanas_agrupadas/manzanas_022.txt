@@ -1,0 +1,1082 @@
+MANZANA: 102
+
+CALLES:
+- Calle 52 Poniente
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle 52 Poniente
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 20 Poniente
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle 56
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle 16 Poniente
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 36 Poniente
+
+DIVISIONES:
+- Colegio de Bachilleres Plantel "Cancún 2"
+- Domo
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle 30 Poniente
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 40
+
+LUGARES:
+- Supermanzana 74
+
+CALLES:
+- Calle 10 B Norte
+- Retorno 20 de Noviembre
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 10 B Norte
+- Retorno Valladolid
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 56
+
+LUGARES:
+- Tacos Doña Eva
+
+CALLES:
+- Calle 10 A Norte
+- Retorno Artículo 27
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 10 A Norte
+- Retorno Artículo 3°
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle 10 C Norte
+- Retorno 20 de Noviembre
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle 10 C Norte
+- Retorno Valladolid
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Calle 10 Norte
+- Retorno Artículo 27
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 10 Norte
+- Retorno Artículo 3°
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle 12 Norte
+- Retorno Plan de Ayala
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 12 Norte
+- Retorno Artículo 123
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle 8 B Norte
+- Retorno Librado E. Rivera
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle 8 B Norte
+- Retorno Heriberto Jara
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle 12 A Norte
+- Retorno Plan de Ayala
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle 12 A Norte
+- Retorno Artículo 123
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 8 A Norte
+- Retorno Librado E. Rivera
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle 8 A Norte
+- Retorno Heriberto Jara
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle 14 Norte
+- Retorno Práxedis Guerrero
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 14 Norte
+- Retorno Aquiles Serdán
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle 8 Norte
+- Retorno Unión Donceles
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle 8 Norte
+- Retorno Enrique Rangel
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle 16 Norte
+- Retorno Práxedis Guerrero
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle 16 Norte
+- Retorno Aquiles Serdán
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Unión Donceles
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 6 Norte
+- Retorno Enrique Rangel
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle Francisco Villa
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle Francisco Villa
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle 12 Norte
+
+DIVISIONES:
+- Capilla de Nuestra Señora de Guadalupe
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle 12 Norte
+
+DIVISIONES:
+- Capilla de Nuestra Señora de Guadalupe
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Calle 10 C Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 10 C Norte
+
+DIVISIONES:
+- Distrito 3
+- Escuela Primaria Nachi Cocom
+- Supermanzana 74
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle 10 C Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle 12 A Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 12 A Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle 10 B Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle 10 B Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle 14 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle 14 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 10 A Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle 10 A Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 16 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 56
+
+LUGARES:
+- Comité Ambiental Laguna Manatí
+
+CALLES:
+- Calle 16 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Calle 10 Norte
+- Calle 128 Oriente
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 10 Norte
+- Calle 128 Oriente
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle Francisco Villa
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Francisco Villa
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 8 B Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 8 B Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 167
+
+DIVISIONES:
+- Candelario Lira
+- Distrito 3
+- Supermanzana 74
+- Supermanzana 83
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle 8 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 8 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 6 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 12 Norte
+
+DIVISIONES:
+- Capilla de Nuestra Señora de Guadalupe
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle 2
+
+DIVISIONES:
+- Almacén Diconsa
+- Distrito 3
+- Supermanzana 85
+- Zona Sujeta a Conservación Ecológica Refugio Estatal de Flora y Fauna Laguna Manatí
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 53
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 108
+- Calle 51
+
+DIVISIONES:
+- Distrito 3
+- Parque Urbano "Puerto Juárez"
+- Supermanzana 85
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 108
+- Calle 49
+
+DIVISIONES:
+- Distrito 3
+- Pemex
+- Supermanzana 85
+- Templo Nuestra Señora del Perpetuo Socorro
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle 47
+
+DIVISIONES:
+- Centro de Salud Urbano No. 9
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 108
+- Calle 53
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 9
+
+LUGARES:
+- Europcar
+
+CALLES:
+- Calle 51
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 113
+
+LUGARES:
+- Kiosco Verde
+- Parqueo 100 pesos
+- Supermanzana 85
+
+CALLES:
+- Calle Benito Juárez
+
+DIVISIONES:
+- Distrito 3
+- Escuela primaria de tiempo completo Melchor Ocampo
+- Supermanzana 85
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle 2
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle 2
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle 2
+- Calle 53
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+- Zona Sujeta a Conservación Ecológica Refugio Estatal de Flora y Fauna Laguna Manatí
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Calle 2
+- Calle 51
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+- Zona Sujeta a Conservación Ecológica Refugio Estatal de Flora y Fauna Laguna Manatí
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Centro de Salud Urbano No. 9
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 135
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 60 Oriente
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 149
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 52 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 51 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 140
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 45 Norte
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle 45 Norte
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 76
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 75

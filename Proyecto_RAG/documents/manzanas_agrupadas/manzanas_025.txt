@@ -1,0 +1,882 @@
+MANZANA: 82
+
+CALLES:
+- Calle Chiltepec
+- Calle Laguna Bacalar
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Laguna Verde
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Avenida Francisco I. Madero
+- Calle 157
+- Calle 24 Poniente
+
+---
+
+MANZANA: 174
+
+CALLES:
+- Calzada Nohol
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calzada Nohol
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle Ixtepec
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle Ixtepec
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calzada Nohol
+
+DIVISIONES:
+- Gulf
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calzada Nohol
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 74
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle 26 A
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle 113
+- Calle 26 B
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle 26 A
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle 26 A
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 26 B
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 163
+
+LUGARES:
+- MACROPAY (Soriana Nichupte)
+- Soriana
+
+CALLES:
+- Avenida Chac Mool
+- Avenida Nichupté
+- Ciclovía Parque de la Equidad Av Chaacmol
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle 26 A
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 26 A
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 26 A
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle 26 A
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida La Luna
+- Avenida Nichupté
+- Calle Rana
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Avenida Nichupté
+- Calle Mariposa
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Avenida Kohunlich
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 101
+
+LUGARES:
+- Little Caesars
+
+CALLES:
+- Avenida Nichupté
+- Calle Abeja
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 74
+
+LUGARES:
+- Especialidades Médicas del Suroeste
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Avenida Tecnológico
+- Calle Chemuyil
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida Nichupté
+- Calle Rana
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Rana
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Rana
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle Cocodrilo
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 515
+
+LUGARES:
+- Oxxo
+
+CALLES:
+- Andador Santa Crúz
+- Avenida Tecnológico
+- Calle Del Bosque
+- Calle Hormiga
+- Calle Mariposa
+- Privada del Maquech
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Del Bosque
+- Calle Tixcacal Guardia
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Andador Dziuche
+- Calle Del Bosque
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Del Bosque
+- Calle Instituto Politécnico
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida La Luna
+- Avenida Tecnológico
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Instituto Politécnico
+- Avenida La Luna
+
+DIVISIONES:
+- Parque Columna Maya
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Avenida La Luna
+- Calle Chital
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Avenida La Luna
+- Calle Ek Balám
+- Calle Palancar
+
+---
+
+MANZANA: 76
+
+LUGARES:
+- Domino's
+
+CALLES:
+- Avenida La Luna
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Avenida La Luna
+- Calle Chunhuas
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Cerrada Chen Río
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Chemuyil
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Chemuyil
+- Cerrada Xcaret
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle Chemuyil
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Avenida Tecnológico
+- Calle Chemuyil
+- Calle Iguana
+
+---
+
+MANZANA: 126
+
+CALLES:
+- Calle Ek Balám
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Chun Chacab
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chun Chacab
+- Calle Instituto Politécnico Nacional
+- Calle Kana
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle Instituto Politécnico Nacional
+- Calle Kana
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chiquila
+- Calle Palancar
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Instituto Politécnico Nacional
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 64
+
+LUGARES:
+- Oxxo
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle Isla Magdalena
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Isla Magdalena
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Isla Chipre
+- Calle Isla La Palma
+- Calle Isla Magdalena
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Hawai
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Venustiano Carranza
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 126
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 87
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 143
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle 70
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 146
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Venustiano Carranza
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 322
+
+CALLES:
+- Calle 62
+- Calle 64
+- Nauyaca
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 138
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 151
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 168
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle 62
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 232
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Nauyaca
+
+DIVISIONES:
+- Supermanzana 231
+
+---
+
+MANZANA: 126
+
+CALLES:
+- Calle 76
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle 76
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 76
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 76
+
+DIVISIONES:
+- Supermanzana 233
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Manzana 40
+- Parque 231
+- Supermanzana 231

@@ -1,0 +1,751 @@
+MANZANA: 86
+
+CALLES:
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 156
+
+CALLES:
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 220
+
+CALLES:
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 150
+
+LUGARES:
+- Aki Lavanderia
+- Pollos Asados El Campero
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 150
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Avenida Venustiano Carranza
+- Calle Francisco Villa
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle Francisco Villa
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle Francisco Villa
+
+---
+
+MANZANA: 109
+
+LUGARES:
+- Tienda Diconta
+
+CALLES:
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 116
+
+LUGARES:
+- Pollos Rancheros
+- Tortillería Michoacán
+
+---
+
+MANZANA: 48
+
+LUGARES:
+- Tacos y Tortas Primo
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 82
+
+LUGARES:
+- Panadería La Sirena
+
+---
+
+MANZANA: 9
+
+LUGARES:
+- El Super Del Ahorro
+
+DIVISIONES:
+- Casa Ejidal
+- Escuela Primaria Emiliano Zapata
+- Iglesia Nuestra Señora de Guadalupe
+- Jardín de Niños el Pipila
+
+---
+
+MANZANA: 58
+
+LUGARES:
+- El Pechugon
+- Polleria Darany
+
+---
+
+MANZANA: 59
+
+LUGARES:
+- King Taco
+- Las Quekas
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 133
+
+LUGARES:
+- Emanuel Barber Shop
+
+CALLES:
+- Avenida Plutarco Elías Calles
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle General Lázaro Cárdenas
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Avenida José María Morelos
+- Calle General Lázaro Cárdenas
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle General Lázaro Cárdenas
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle General Lázaro Cárdenas
+
+---
+
+MANZANA: 107
+
+LUGARES:
+- Los Moy´s
+
+---
+
+MANZANA: 164
+
+LUGARES:
+- Minisuper Los 3 Hermanos
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Avenida Alfredo V. Bonfil
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Alfredo V. Bonfil
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Privada Granadillo
+
+---
+
+MANZANA: 175
+
+CALLES:
+- Calle Granillo
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Calle Granillo
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle Carlos Salinas de Gortari
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 233
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 138
+
+CALLES:
+- Calle Francisco Villa
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle Carlos Salinas de Gortari
+- Calle Francisco Villa
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle Francisco Villa
+- Calle Pedro Joaquín Coldwell
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 144
+
+CALLES:
+- Calle Vicente Guerrero
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle Francisco Villa
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Calle Carlos Salinas de Gortari
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Luis Echeverría Álvarez
+- Calle Miguel de la Madrid
+
+DIVISIONES:
+- Colegio de Bachilleres 3
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Panteón
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Antonio Neyra García
+- Calle Chapultepec
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 5
+
+LUGARES:
+- Temazcal
+
+CALLES:
+- Calle C. Rogelio Castorena
+- Calle Jesús Martínez Ross
+- Calle Juan de la Rosa Terraza
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Martha Chávez
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chapultepec
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Miguel de la Madrid
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Miguel de la Madrid
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Calle Alfonso Alarcón Morales
+- Calle Chapultepec
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Calle Solidaridad
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Chapultepec
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle C. Rogelio Castorena
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Martha Chávez
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle Luis Echeverría Álvarez
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Alfonso Alarcón Morales
+- Calle Francisco Villa
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle Javier Rojo Gómez
+- Calle Luis Echeverría Álvarez
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Calle David Gustavo Gutiérrez Ruiz
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle Francisco Villa
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Alfonso Alarcón Morales
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle Felipe Amaro Santana
+- Calle Javier Rojo Gómez
+- Calle Luis Echeverría Álvarez
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Antonio Neyra García
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle Antonio Neyra García
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Emiliano Zapata
+- Calle Ignacio Allende
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Pedro Joaquín Coldwell
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle General Lázaro Cárdenas
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle General Lázaro Cárdenas
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle General Lázaro Cárdenas
+- Calle Miguel de la Madrid
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle Miguel de la Madrid
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Miguel de la Madrid
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Martha Chávez
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Antonio Neyra García
+- Calle General Lázaro Cárdenas
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Pedro Joaquín Coldwell
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle Baja California
+- Calle Pedro Joaquín Coldwell
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Calle Pedro Joaquín Coldwell
+- Calle Sonora
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Pedro Joaquín Coldwell
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Durango
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Coahuila
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle Coahuila
+- Calle Pedro Joaquín Coldwell
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Calle Sonora
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Avenida de los Colegios

@@ -1,0 +1,938 @@
+MANZANA: 0
+
+LUGARES:
+- Laser Hot Bar
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Bonampak
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Carlos Nader
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Soriana Súper
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- Mi pinconcito colombiano
+
+DIVISIONES:
+- Edificio Madrid
+- Estacionamiento Soriana
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Oxxo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Carlos Nader
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 1
+
+DIVISIONES:
+- Biblioteca DR. Enrique Barocio Barrios
+- Conalep (009)
+- Cooperativa de Don Chino y Doña Chela
+- Escuela Secundaria Tecnica Moises Saenz Garza #11
+- Estacionamiento Maestros
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle 10 Poniente
+- Calle 47 Norte
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 59
+
+LUGARES:
+- Pemex
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 135
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 142
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 198
+
+LUGARES:
+- La Loteria taqueria
+
+CALLES:
+- Calle 53 Norte
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 23
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 66
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 4
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 40
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 62
+
+LUGARES:
+- A la burger
+- Mora mora
+
+CALLES:
+- Calle 4
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 5
+
+LUGARES:
+- Tienda orlando
+
+CALLES:
+- Calle 6 Poniente
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle 12
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 25
+
+LUGARES:
+- Iglesia Cristiana Pentecostes Roca de Salvación
+
+CALLES:
+- Avenida Uxmal
+
+DIVISIONES:
+- Ancona
+- Distruibuidor de Ilusión
+- Supermanzana 62
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle 10 Poniente
+- Calle 39
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 7
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle 57 Norte
+- Calle 6 Poniente
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 56
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Calle 10 Poniente
+
+DIVISIONES:
+- Supermanzana 61
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chichen-Itzá
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 24
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 62
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 10
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle 10
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle 8
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle 10
+- Calle 25
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 12
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 10
+- Calle 15
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle 15
+- Calle 8
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 6
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 21
+- Calle 6
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle 6
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle 6
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 31
+
+LUGARES:
+- Bus a Chiapas
+
+CALLES:
+- Calle 6
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle 27
+- Calle 29
+- Calle 6
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 10
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 32
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 4
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Avenida José López Portillo
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 12
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 10
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 127
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle 27
+- Calle 4
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle 10
+- Calle 29
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 35
+
+LUGARES:
+- Electrónica González
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Avenida José López Portillo
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle 10
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle 4
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 29
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 10
+- Calle 33
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle 31
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 26
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Radial llantas (OK precios)
+
+CALLES:
+- Calle 10
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 38
+
+LUGARES:
+- Avante
+
+CALLES:
+- Calle 12
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 6
+
+LUGARES:
+- Forward Tires
+- Tienda d arma
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 15
+- Calle 2
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle 2
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 2
+- Calle 23
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Little Caesars
+- tienda Bolsos López Portillo
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Calle 10
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 7
+- Calle 8
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle 6
+- Calle 7
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Monumento a la Madre
+- Oxxo
+- Policía Federal Cancun Centro.
+
+CALLES:
+- Avenida Chichen-Itzá
+- Calle 11
+- Calle 2
+- Calle 7
+- Calle 9
+
+DIVISIONES:
+- Pemex
+- Supermanzana 63
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 13
+
+LUGARES:
+- Bus Stop Crucero
+
+CALLES:
+- Avenida José López Portillo
+- Calle 5
+
+DIVISIONES:
+- La Iglesia de Jesucristo de los Santos de los Últimos Días
+- Supermanzana 63
+
+---
+
+MANZANA: 115
+
+LUGARES:
+- Centro Comercial Soriana
+- Comidas cafetería
+- Tienda cuba soriana del crusero
+
+CALLES:
+- Avenida Tulum
+- Calle 10
+- Calle 3
+- Calle 5
+
+DIVISIONES:
+- Parque Plaza Las Tiendas/El Crucero
+- Plaza Las Tiendas C
+- Supermanzana 63
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 6
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 59
+
+LUGARES:
+- Tienda cuba panama
+
+CALLES:
+- Avenida José López Portillo
+- Calle 3
+
+DIVISIONES:
+- Supermanzana 63
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 298
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 76
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 10
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 287
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 16
+
+DIVISIONES:
+- Supermanzana 64
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 64

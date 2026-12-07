@@ -1,0 +1,756 @@
+MANZANA: 202
+
+CALLES:
+- Avenida 135
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Avenida 135
+- Porto Taranto
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Porto Benevento
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Avenida 135
+- Porto Taranto
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Porto Benevento
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Porto Benevento
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Avenida 135
+- Porto Benevento
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida 135
+- Porto Calabria
+- Porto Roma
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Avenida 135
+- Porto Novo
+- Porto Roma
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Avenida 135
+- Porto Novo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle Arrecife
+- Calle Brisa
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle Jazmines
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur
+- Supermanzana 326
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Calle Guatemala
+- Prolongación Arco Norte
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Quintana Roo
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Calle Campeche
+
+---
+
+MANZANA: 208
+
+LUGARES:
+- Taqueria Katy
+
+CALLES:
+- Avenida Cancún
+- Calle Campeche
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Avenida Cancún
+- Calle Bahamas
+
+---
+
+MANZANA: 175
+
+CALLES:
+- Calle Belice
+- Calle El Salvador
+- Calle Jamaica
+- Calle Panamá
+- Privada Islas Caimán
+- Prolongación Arco Norte
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Honduras
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle Haití
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Campeche
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle Haití
+- Calle Jamaica
+- Calle Nicaragua
+- Prolongación Arco Norte
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle Honduras
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle Haití
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle Alemania
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Calle Nicaragua
+
+---
+
+MANZANA: 17
+
+LUGARES:
+- Lagas
+
+CALLES:
+- Prolongación Arco Norte
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle Venezuela
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle Egipto
+- Calle Paraguay
+
+DIVISIONES:
+- Cuna del mestizaje
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Corea
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle Paraguay
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle Ecuador
+
+---
+
+MANZANA: 13
+
+CALLES:
+- Calle España
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Perú
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Privada Camerún
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle Venezuela
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle China
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Corea
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Filipinas
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle Japón
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle Australia
+- Calle Pakistán
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Prolongación Avenida 135
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle Francia
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Prolongación Arco Norte
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Turquía
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle Croacia
+- Prolongación Avenida 135
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Holanda
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Irlanda
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle Luxemburgo
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Prolongación Avenida 135
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Prolongación Avenida 135
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle Irak
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle Irak
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Calle Italia
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle Italia
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Italia
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Prolongación Arco Norte
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Prolongación Arco Norte
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Privada Portugal
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Privada Dinamarca
+- Privada Kenya
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Privada Noruega
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Irlanda
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Privada Portugal
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Privada Rumania
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle Egipto
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Allende
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Ignacio Zaragoza
+- Calle Morelos
+- Calle Nayarit
+- Calle Nuevo León
+- Calle Oaxaca
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Calle Allende
+- Calle Jalisco
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Independencia
+- Calle Jalisco
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Calle Independencia
+- Calle México
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle Independencia
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle Independencia
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Independencia
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Calle Nayarit
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Allende
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Independencia
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle Allende
+- Calle Guanajuato

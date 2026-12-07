@@ -1,0 +1,938 @@
+MANZANA: 119
+
+CALLES:
+- Calle Ekchuan
+
+---
+
+MANZANA: 420
+
+CALLES:
+- Calle Ixchel
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle Ec Ahua
+- Calle Itzamná
+- Calle Nacon
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle Morocoy
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Avenida Cancún
+- Calle Ekchuan
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle Puerto Escondido
+
+---
+
+MANZANA: 262
+
+CALLES:
+- Calle Morocoy
+- Calle Puerto Ángel
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Calle Huracán
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Puerto Vallarta
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle Ixbalanqué
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle Huracán
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Huracán
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle Huracán
+
+---
+
+MANZANA: 220
+
+CALLES:
+- Calle Puerto Progreso
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Porto Ferrato
+
+---
+
+MANZANA: 258
+
+LUGARES:
+- Oxxo
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Fonatur
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 59
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle Paseo de Andalucía
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Gran Sante Fé 1
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Cancún Fase 2 Tramo 2
+
+DIVISIONES:
+- CUAM Cancún
+- Centro Escolar Balám
+- HDI Seguros
+- Hospiten Cancún
+- Inbursa
+- Kia
+- Monteverde International School
+- Universidad Tecmilenio
+- Área de Protección de Flora y Fauna San Buenaventura
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Beta
+- Ciclovía Puerto Juárez
+- San Miguel
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 86
+
+---
+
+MANZANA: 158
+
+LUGARES:
+- Bajo Del Mar
+- Barba Negra
+- Europcar
+- Mandinga
+
+CALLES:
+- Avenida José López Portillo
+- Calle 47
+- Calle 49
+- Calle 51
+
+DIVISIONES:
+- Distrito 3
+- Puerto Juárez
+- Supermanzana 84
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Cebra
+- Ciclovía Puerto Juárez
+- San Miguel
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 86
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Avenida José López Portillo
+- Calle Pez Dorado
+- Ciclovía Puerto Juárez
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 86
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle Gupi
+- Ciclovía Puerto Juárez
+- San Miguel
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 86
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Avenida José López Portillo
+- Ciclovía Puerto Juárez
+- San Miguel
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 86
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+- Supermanzana 86
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 85
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Starbucks
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Reserva Ecológica Puerto Cancún
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Av Bonampak
+- Extra
+
+CALLES:
+- Calle El Mangle
+- Ciclovía Parque Km, 0
+- Ciclovía Zona Hotelera 1ra Etapa
+
+---
+
+MANZANA: 295
+
+DIVISIONES:
+- Puerto Cancún
+
+---
+
+MANZANA: 168
+
+DIVISIONES:
+- Diómeda
+- Diómeda Residencial
+- Puerto Cancún
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Starting Point
+
+CALLES:
+- Calle Puerto Acapulco
+
+DIVISIONES:
+- Black 430 yds
+- Blue 408 yds
+- Club House
+- Diómeda
+- Diómeda Residencial
+- Puerto Cancun Driving Range Powered by Top Tracer
+- Puerto Cancún
+- Reserva Ecológica Puerto Cancún
+- White 367 yds
+- Yellow 348 yds
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Ka'anali
+- Kabeek
+- Puerto Cancún
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Puerto Cancún
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Puerto La Paz
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Puerto La Paz
+- Calle Puerto Loreto
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Puerto Escondido
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Puerto Altamira
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Puerto Escondido
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Novo Cancun
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Circuito Bacalar
+
+DIVISIONES:
+- Allure
+- Artila
+- Grand Hyatt Cancun Beach Resort
+- Punta del Mar
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- La Laguna II - La Marina
+
+CALLES:
+- Calle Bahía
+- Calle Ciénaga
+- Calle Ensenada
+- Calle Estereo
+- Calle Estuario
+- Calle Lago
+- Calle Laguna
+- Cerrada Océano
+- Circuito Marina
+
+DIVISIONES:
+- Al Mare
+- Alba
+- La Marina Residencial
+- Port Marina
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Torre 100
+- Torre 200
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Residencial
+
+CALLES:
+- Avenida Puerto Cancún
+- Boulevard Puerto Cancún
+
+DIVISIONES:
+- Bahía Azul
+- Cancún Towers
+- Distrito 3
+- Isola Cancún
+- Palmeras
+- Puerto Cancún
+- Reserva Ecológica Puerto Cancún
+- Sky Cancún Residences
+- Supermanzana 84
+- Torre II
+- Torre III
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Avenida Puerto Cancún
+- Cerrada de Puerto Cancun
+
+DIVISIONES:
+- Distrito 3
+- Puerta del Mar
+- Puerto Cancún
+- Supermanzana 84
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Cerrada Bojórquez
+- Cerrada Morales
+- Cerrada Nichupté
+- Ciclovía Zona Hotelera 1ra Etapa
+- Circuito Laguna
+- Privada Laguna
+
+DIVISIONES:
+- Allure
+- Jardinera Plaza
+- Plaza Espacio Puerto Cancún
+- Riva
+
+---
+
+MANZANA: 276
+
+LUGARES:
+- Celebrity Barberia Puerto Cancun
+- Marina Town
+- Starbucks
+- West Elm
+
+CALLES:
+- Boulevard Puerto Cancún
+- Calle Puerto Marqués
+- Fashion Street
+- Main Street
+- Marina Condos & Canal Homes
+- Market Street
+
+DIVISIONES:
+- Aria
+- Marina Canal Homes
+- Marina Condos
+- Marina Puerto Cancún
+- Renaissance Cancún Resort & Marina
+- Shark Tower
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Barezzito Puerto Cancún
+- Cafe Nader
+- Estatus Nightclub
+- Honda
+- Televisa Quintana Roo
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Reserva Ecológica Puerto Cancún
+- Walmart Express
+
+---
+
+MANZANA: 482
+
+DIVISIONES:
+- Be Towers
+- Reserva Ecológica Puerto Cancún
+- WOHA
+
+---
+
+MANZANA: 853
+
+CALLES:
+- Ciclovía Donceles
+
+DIVISIONES:
+- Axent
+- Axent By Isola
+- Cancún Towers
+- Isola Cancún
+- Palmeras
+- Puerto Cancún
+- Reserva Ecológica Puerto Cancún
+- Residencial Isola Cancún
+- Sky Cancún Residences
+- Torre A
+- Torre B
+- Torre C
+- Torre D
+- Torre I
+- Torre II
+- WOHA
+
+---
+
+MANZANA: 6
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Lak'In
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Avenida Lak'In
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 61
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 6
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Avenida Hacienda de la Ciénega
+- Avenida Lak'In
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tulipanes
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 66
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 183
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 191
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 95
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 205
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 198
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 172
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 201
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 110
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 215
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 102
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 259

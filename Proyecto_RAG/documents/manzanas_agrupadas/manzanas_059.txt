@@ -1,0 +1,900 @@
+MANZANA: 310
+
+CALLES:
+- Calle Palma Vino
+- Palma Abanico
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 205
+
+CALLES:
+- Calle Palma Canaria
+- Calle Palma Fortune
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 188
+
+CALLES:
+- Calle Palma Azul
+- Calle Palma Fortune
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Calle Palma Adonidea
+- Calle Palma Alexandrae
+- Calle Palma Fortune
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 256
+
+CALLES:
+- Calle Palma Paraíso
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 163
+
+CALLES:
+- Calle Palma Azul
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle Palma Canaria
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Avenida Palma Africana
+- Calle Palma Guinea
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 219
+
+CALLES:
+- Calle Palma Blanca
+- Calle Palma Paraíso
+- Calle Palma Senegal
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle Palma Guinea
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 207
+
+CALLES:
+- Calle Palma Fortune
+- Calle Palma Paraíso
+- Calle Palma Senegal
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 154
+
+CALLES:
+- Calle Palma Paraíso
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 196
+
+CALLES:
+- Avenida Centenario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 240
+
+CALLES:
+- Avenida Centenario
+- Avenida Palma Africana
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle Palma Betel
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Avenida Palma Africana
+- Calle Palma Betel
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle Palma Fortune
+- Calle Palma Mcarthur
+- Cerrada Palma Mcarthur
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 144
+
+CALLES:
+- Calle Palma Azul
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Calle Palma Alexandrae
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Palma Adonidea
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Palma Adonidea
+- Calle Palma Fortune
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Palma Africana
+- Calle Palma Catechu
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Centenario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 147
+
+CALLES:
+- Calle Palma Canaria
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 286
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle Palma Betel
+- Calle Palma Fortune
+- Calle Palma Senegal
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 75
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 127
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 149
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 79
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 134
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 129
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 129
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 130
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque de Villas Otoch
+- Supermanzana 259
+
+---
+
+MANZANA: 144
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chetumal
+- Calle Ingeniero Antonio Polo Rodríguez
+- Calle Vicaría
+
+---
+
+MANZANA: 146
+
+DIVISIONES:
+- Lagas
+
+---
+
+MANZANA: 201
+
+CALLES:
+- Calle Amate
+
+---
+
+MANZANA: 151
+
+CALLES:
+- Calle Amate
+
+---
+
+MANZANA: 352
+
+CALLES:
+- Calle Álamo
+
+---
+
+MANZANA: 420
+
+CALLES:
+- Amona
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle Caracolillo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chetumal
+- Avenida Lak'In
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- Supermanzana 10
+
+CALLES:
+- Avenida Iztacahualt
+- Circuito Popocatépetl
+- Puente Nichupté
+
+DIVISIONES:
+- Central Park Towers Cancun
+- Colegio St. John's
+- Instituto Americano Leonardo Da Vinci
+- Instituto Césare
+- Torre Aqua
+- Torre Selva
+- Torre Terra
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Iztacahualt
+- Circuito Popocatépetl
+
+---
+
+MANZANA: 11
+
+DIVISIONES:
+- MAcC
+- Modern Academy Cancún
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Pico de Orizaba
+- Circuito Popocatépetl
+
+DIVISIONES:
+- Mera Center
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Paricutín
+- Calle Pico de Orizaba
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Circuito Popocatépetl
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- Go Mart
+
+DIVISIONES:
+- Gulf
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- McDonald's
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Paricutín
+- Circuito Popocatépetl
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Circuito Popocatépetl
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- McDonald's
+
+---
+
+MANZANA: 121
+
+LUGARES:
+- Bodegas America Cancun
+- jm car cancun
+
+CALLES:
+- Ciclovía Av. Colosio
+
+DIVISIONES:
+- Gimnasios CEDAR
+- Pista CEDAR
+- Universidad de Oriente
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Av. Colosio
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Avenida Nazareth
+
+DIVISIONES:
+- Torre 25
+
+---
+
+MANZANA: 614
+
+CALLES:
+- Avenida Nazareth
+- Calle Jazmin
+- Calle Los Olivos
+- Privada Kaambul
+- Privada Xtakay
+
+DIVISIONES:
+- Torre 25
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Boulevard Luis Donaldo Colosio
+
+DIVISIONES:
+- Pemex
+- Torre 25
+
+---
+
+MANZANA: 1090
+
+LUGARES:
+- Marbha Cancún
+
+CALLES:
+- Avenida Central de Villa Magna
+- Boulevard Luis Donaldo Colosio
+- Calle Salerno
+- Cerrada Marsella
+- Privada Nápoles
+
+DIVISIONES:
+- AMMA Food Park
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Avenida Central de Villa Magna
+- Privada Alejandría
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle Sierra Leona
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Monte Altai
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Sierra Teyra
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle Sierra Nevada
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle Monte Apeninos
+- Calle Monte Escandinavos
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle Monte Sinaí
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle Sierra Nevada
+- Calle Sierra Teyra
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Sierra Nevada
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle Monte Maltrata
+
+---
+
+MANZANA: 417
+
+LUGARES:
+- Parroquia Sta Maria de las Cumbres
+
+CALLES:
+- Calle Monte Pirineos
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle Monte Olimpo
+
+---
+
+MANZANA: 1518
+
+LUGARES:
+- Farmacia yza
+- Five Elements Wellness Clinic
+- Krispy Kreme
+- Nissan
+- Renault
+
+CALLES:
+- Boulevard Cumbres
+- Boulevard Luis Donaldo Colosio
+- Calle Aconcagua
+- Calle Monte Blanco
+- Calle Monte Everest
+
+---
+
+MANZANA: 336
+
+CALLES:
+- Calle Palma Real
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle Palma Areca
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle Palma Real
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle Palmetto
+
+---
+
+MANZANA: 148
+
+CALLES:
+- Calle Palma Araucaria
+
+---
+
+MANZANA: 17
+
+LUGARES:
+- 7-Eleven
+- Bambu NailSpa Cancún
+- Filerios Motors
+- La romana Cancun
+- Plaza Bulan
+- Rincón Canino Estetica Canina
+
+CALLES:
+- Avenida Prolongación La Luna
+- Avenida Sierra Madre
+- Calle Orquídeas
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- El Doctorcito
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Avenida Prolongación La Luna
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Avenida Prolongación La Luna
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Naranjo

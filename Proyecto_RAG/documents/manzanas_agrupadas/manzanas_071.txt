@@ -1,0 +1,500 @@
+MANZANA: 93
+
+CALLES:
+- Calle Coahuila
+- Calle Lázaro Urbina Maldonado
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle Aguascalientes
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle Aguascalientes
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle Aguascalientes
+- Calle Pedro Joaquín Coldwell
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Lázaro Urbina Maldonado
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Calle Durango
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Calle Carlos Salinas de Gortari
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Lázaro Urbina Maldonado
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Durango
+- Calle Lázaro Urbina Maldonado
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Miguel de la Madrid
+
+---
+
+MANZANA: 145
+
+CALLES:
+- Calle Coahuila
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle Sonora
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Aguascalientes
+- Calle Luis Donaldo Colosio Murrieta
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle Serapio Flota Mass
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle Baja California
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Avenida Benito Juárez
+- Avenida Miguel Hidalgo
+- Calle Constitución Mexicana
+- Rogelio Castorena
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle Sergio Butrón Casas
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle Lol Ka
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Feliciano Flores
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Calle Constitución Mexicana
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Calle Constitución Mexicana
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida José María Morelos
+- Calle Constitución Mexicana
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Chapultepec
+
+---
+
+MANZANA: 338
+
+LUGARES:
+- CRIT
+
+CALLES:
+- Calle Luis Donaldo Colosio Murrieta
+- Calle Rinconada de las Chachalacas
+- Privada Chachalacas
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle Felipe Amaro Santana
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Durango
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle Felipe Amaro Santana
+- Calle General Lázaro Cárdenas
+- Calle Lázaro Cárdenas
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Lázaro Cárdenas
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Durango
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Calle Felipe Amaro Santana
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Leona Vicario
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle Leona Vicario
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Luis Echeverría Álvarez
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Baja California
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Leona Vicario
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Antonio Neyra
+- Calle Felipe Amaro Santana
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle Felipe Amaro Santana
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle C. Rogelio Castorena
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle C. Rogelio Castorena
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Calle Insurgentes
+- Calle Josefa Ortiz de Domínguez
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Josefa Ortiz de Domínguez
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle Felipe Amaro Santana
+- Calle Josefa Ortiz de Domínguez
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Antonio Neyra García
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Antonio Neyra García
+- Calle Feliciano Flores
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Mario Ernesto Villanueva
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Alfonso Alarcón Morales
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Nuevo León
+- Calle Querétaro
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Quintana Roo
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Privada Tzalam
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle Quintana Roo
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle David Gustavo Gutiérrez Ruiz
+- Calle Martha Chávez
+- Calle Querétaro
+
+DIVISIONES:
+- Lagas
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle Las Flores
+- Privada Diego Rivera
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Lagas
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Calle Carlos Salinas de Gortari
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Lázaro Urbina Maldonado
+- Calle Querétaro
+- Calle Quintana Roo
+- Privada Lorenzo Barrera
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Calle Lázaro Urbina Maldonado
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Sonora
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Calle Emiliano Zapata
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 30
+
+LUGARES:
+- Anáhuac
+- Caribbean Transfers
+
+CALLES:
+- Avenida Chac Mool
+- Boulevard Luis Donaldo Colosio
+- Calle Lol Be
+
+DIVISIONES:
+- Central Turbogas Nizuc
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Lol Be
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chac Mool
+- Calle Ignacio Zaragoza
+- Calle Lol Be

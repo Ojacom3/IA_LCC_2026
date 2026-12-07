@@ -1,0 +1,855 @@
+MANZANA: 99
+
+CALLES:
+- Circuito Hacienda de Belem
+
+---
+
+MANZANA: 140
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 178
+
+CALLES:
+- Calle 74
+- Privada Río Esperanza
+
+---
+
+MANZANA: 305
+
+CALLES:
+- Avenida Leona Vicario
+- Calle Guadalupana
+- Privada Santa Ana
+- Privada Santa Lucía
+
+---
+
+MANZANA: 227
+
+CALLES:
+- Avenida Leona Vicario
+- Calle Guadalupana
+- Privada Stacecilia
+
+DIVISIONES:
+- Parque La Guadalupana
+
+---
+
+MANZANA: 587
+
+CALLES:
+- Calle 78
+- Calle 80
+- Privada Río Candelaria
+
+---
+
+MANZANA: 326
+
+CALLES:
+- Calle 62
+- Privada Santa Rita
+- Privada Santa Rosa
+
+---
+
+MANZANA: 358
+
+CALLES:
+- Calle 62
+
+---
+
+MANZANA: 1081
+
+LUGARES:
+- yza
+
+CALLES:
+- Calle 62
+- Privada 56
+- Privada 58
+- Privada 60
+- Privada 62
+- Privada 64
+- Privada Santa Catalina
+- Privada Santa Inés
+- Privada Santa Magdalena
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Chedraui
+
+CALLES:
+- Avenida Leona Vicario
+- Calle 31 Poniente
+- Calle 58
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 91
+
+LUGARES:
+- La Michoacana
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle 58
+
+---
+
+MANZANA: 276
+
+LUGARES:
+- Farmacias del Ahorro
+
+CALLES:
+- Calle 31 Poniente
+- Calle Mar de Barents
+- Calle Mar de Cara
+
+---
+
+MANZANA: 205
+
+CALLES:
+- Calle Mar Caspio
+
+---
+
+MANZANA: 267
+
+CALLES:
+- Calle 31 Poniente
+- Calle Mar de Bering
+- Calle Mar de Laptien
+
+---
+
+MANZANA: 385
+
+CALLES:
+- Calle 80
+- Calle Mar de Java
+- Calle Mar de Jónico
+
+---
+
+MANZANA: 214
+
+CALLES:
+- Calle Mar de Aral
+- Calle Mar de Bering
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 80
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Mar de Java
+
+---
+
+MANZANA: 205
+
+CALLES:
+- Calle Mar de Blanco
+
+---
+
+MANZANA: 150
+
+CALLES:
+- Calle Mar Caspio
+
+---
+
+MANZANA: 146
+
+CALLES:
+- Calle Mar de Bering
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle Mar de Irlanda
+
+---
+
+MANZANA: 262
+
+CALLES:
+- Avenida Niños Héroes
+- Calle Mar de Japón
+
+---
+
+MANZANA: 351
+
+CALLES:
+- Calle 74
+- Privada Río Caribe
+- Privada Río Esperanza
+
+---
+
+MANZANA: 332
+
+CALLES:
+- Avenida 12 de Diciembre
+- Calle Mar Argentino
+- Calle Mar del Norte
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Calle 103
+- Calle 105
+- Calle 105-A
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 103
+- Calle 94
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 103
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle 107-A
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle 94
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 155
+
+CALLES:
+- Avenida Centenario
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 117
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle 94
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Calle 94
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 23
+
+CALLES:
+- 92
+- Calle 107-A
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Calle 107-A
+- Calle 94
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 147
+
+CALLES:
+- Avenida Centenario
+- Calle 103
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 40
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle 94
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle 94
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 226
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 100
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 113
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 116
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Avenida Centenario
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Avenida Centenario
+- Calle 16
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle 100
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 133
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle 16
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 25
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 107
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 87
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 106
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 106
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle 108
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle 90
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle 108
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 108
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 75
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Calle 86
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 39
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 24
+
+DIVISIONES:
+- Supermanzana 227
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 227

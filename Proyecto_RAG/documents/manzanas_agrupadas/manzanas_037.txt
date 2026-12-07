@@ -1,0 +1,810 @@
+MANZANA: 248
+
+CALLES:
+- Avenida Villas del Caribe
+
+---
+
+MANZANA: 229
+
+CALLES:
+- Calle Villa Marmara
+- Villas del Jordán
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle Villa de Zempoala
+- Calle Villa de Zumpango
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Cerrada Villas Tirreno
+- Cerrada Villas Yuridia
+
+---
+
+MANZANA: 140
+
+CALLES:
+- Cerrada Villas de Plata
+- Cerrada Villas del Pacífico
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle Manuel Rivera Anaya
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida Instituto Politécnico Nacional
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle Francisco Silva Romero
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle Licenciado David Gustavo Gutierrez
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle Presidente Luis Echeverría
+
+---
+
+MANZANA: 380
+
+CALLES:
+- Avenida Ingeniero Mario Villanueva Madrid
+- Calle Miguel Borge Martín
+- Privada Vista Hermosa
+
+---
+
+MANZANA: 265
+
+CALLES:
+- Calle Licenciado Antonio Enríquez S.
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Avenida Instituto Politécnico Nacional
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Avenida Instituto Politécnico Nacional
+- Calzada de los Mayas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Privada Vista Hermosa
+
+---
+
+MANZANA: 431
+
+CALLES:
+- Avendia Licenciado Pedro Joaquín Coldwell
+- Calle Licenciado Antonio Enríquez S.
+- Calle Licenciado Jesús Martínez Ross
+- Privada Vista Hermosa 2
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Privada Vista Hermosa 2
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Boulevard Kukulcán
+- Ciclovía Zona Hotelera 1ra Etapa
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Avenida Contoy
+
+---
+
+MANZANA: 91
+
+LUGARES:
+- Oxxo
+- Super Salads
+
+CALLES:
+- Avenida Nizuc
+- Calle Copán
+- Calle Punta Molas
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Baic
+- Go Mart
+- McDonald's
+- Tycoz
+
+CALLES:
+- Calle Copán
+
+DIVISIONES:
+- La Gas
+
+---
+
+MANZANA: 282
+
+LUGARES:
+- BBVA México
+- Banamex
+- Bovino's Churrascaria
+- El Oasis Mariscos
+- La Organica
+- Olympus Tours
+- Santander
+
+---
+
+MANZANA: 240
+
+LUGARES:
+- Go Mart
+- Oxxo
+
+CALLES:
+- Avenida Yaxchilán
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 371
+
+CALLES:
+- Avenida Nizuc
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Contoy
+- Cerrada Bacalar
+
+---
+
+MANZANA: 172
+
+CALLES:
+- Avenida Nizuc
+- Calle Lagartos
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Punta Molas
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Copán
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Punta Piedras
+
+---
+
+MANZANA: 65
+
+LUGARES:
+- Supermanzana 19
+
+CALLES:
+- Cerrada Contoy
+
+---
+
+MANZANA: 107
+
+LUGARES:
+- Café Antoinette
+
+CALLES:
+- Calle Copán
+- Cerrada Contoy
+
+DIVISIONES:
+- Pabellón Caribe
+
+---
+
+MANZANA: 606
+
+CALLES:
+- Calle Playa Caracol
+- Calle Playa Coral
+- Calle Playa Turquesa
+- Circuito Caracol
+- Circuito Coral
+- Circuito Turquesa
+
+---
+
+MANZANA: 587
+
+CALLES:
+- Calle Playa Caracol
+- Calle Playa Coral
+- Calle Playa Turquesa
+- Circuito Bahía
+- Circuito Jade
+- Circuito Perla
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle Playa Turquesa
+- Circuito Perla
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Circuito Turquesa
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Circuito Coral
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Playa Caracol
+- Circuito Bahía
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Circuito Caracol
+
+---
+
+MANZANA: 249
+
+CALLES:
+- Calle Canaima
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle La Troje
+
+---
+
+MANZANA: 162
+
+CALLES:
+- Calle La Noria
+
+---
+
+MANZANA: 551
+
+CALLES:
+- Avenida Cancún
+- Avenida Instituto Politécnico Nacional
+- Calle Canaima
+- Calle El Pajar
+- Cerrada Barinas
+- Cerrada Curbati
+- Cerrada el Viajo
+- Cerrada los Andes
+
+---
+
+MANZANA: 139
+
+CALLES:
+- 1a Cerrada Celul
+- 2a Cerrada Celul
+
+---
+
+MANZANA: 199
+
+CALLES:
+- 1a Cerrada Chactemal
+- 2a Cerrada Chactemal
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle Caracas
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Caracas
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle Canaima
+- Calle Caracas
+
+---
+
+MANZANA: 422
+
+CALLES:
+- Calzada Lakin
+- Privada Termita
+- Retorno Ke
+- Retorno Koh
+
+DIVISIONES:
+- Parroquia "San Judas Tadeo"
+- Primaria Tenochtitlan
+
+---
+
+MANZANA: 876
+
+CALLES:
+- Calle Lindavista
+- Retorno Vainilla
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle Lindavista
+
+---
+
+MANZANA: 203
+
+CALLES:
+- Retorno Chim
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calzada Tierra Maya
+
+---
+
+MANZANA: 550
+
+CALLES:
+- Calle Ha
+- Utsub
+
+DIVISIONES:
+- Oxxo
+
+---
+
+MANZANA: 182
+
+CALLES:
+- Retorno Chamal
+
+---
+
+MANZANA: 165
+
+CALLES:
+- Retorno Ke
+
+---
+
+MANZANA: 526
+
+CALLES:
+- Calle Sinam
+
+DIVISIONES:
+- Primaria Tenochtitlan
+
+---
+
+MANZANA: 169
+
+CALLES:
+- Retorno Balamte
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle Esmeralda
+
+---
+
+MANZANA: 194
+
+DIVISIONES:
+- Fullgas
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle Esmeralda
+
+---
+
+MANZANA: 151
+
+CALLES:
+- Retorno Utsub
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calzada Nohol
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle Lindavista
+
+---
+
+MANZANA: 276
+
+CALLES:
+- Circuito Hacienda de Juachi
+- Circuito Hacienda de Lima
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Circuito Hacienda de Juachi
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Circuito Hacienda Las Lajas
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Circuito Hacienda Las Lajas
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Circuito Hacienda de Lima
+
+---
+
+MANZANA: 437
+
+CALLES:
+- Circuito Hacienda Jaral
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Circuito Hacienda de la Llave
+
+---
+
+MANZANA: 467
+
+CALLES:
+- Calle de la Luz
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Circuito Hacienda del León
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Circuito Hacienda del León
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Circuito Hacienda Vilote
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Calle Las Lajas
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Circuito Hacienda de la Luz
+
+---
+
+MANZANA: 246
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Circuito Hacienda Jajalpa
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Circuito Hacienda Jalatengo
+
+---
+
+MANZANA: 417
+
+CALLES:
+- Avenida Hacienda de Paxila
+- Calle 56
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Circuito Hacienda La Labor
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Circuito Hacienda Copan
+
+---
+
+MANZANA: 696
+
+CALLES:
+- Circuito Hacienda Cocoyoc
+- Circuito Hacienda Copan
+- Circuito Hacienda Dorada
+- Circuito Hacienda Echegaray
+- Circuito Hacienda de la Cieneguilla
+
+---
+
+MANZANA: 336
+
+CALLES:
+- Circuito Hacienda Bustillos
+- Circuito Hacienda de la Cañada
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Circuito Hacienda Echegaray
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Circuito Hacienda Cocoyoc
+
+---
+
+MANZANA: 155
+
+CALLES:
+- Circuito Hacienda de la Cañada
+
+---
+
+MANZANA: 427
+
+CALLES:
+- Circuito Hacienda de Atenco
+- Circuito Hacienda de Belem
+- Circuito Hacienda de Chinconcuac
+
+DIVISIONES:
+- Parque Iris Mora
+- Quiosco
+
+---
+
+MANZANA: 155
+
+CALLES:
+- Circuito Hacienda de la Cieneguilla
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Circuito Hacienda Hueyapan
+
+---
+
+MANZANA: 216
+
+CALLES:
+- Calle 56
+
+DIVISIONES:
+- Parque Iris Mora
+
+---
+
+MANZANA: 174
+
+CALLES:
+- Calle 56
+
+---
+
+MANZANA: 128
+
+LUGARES:
+- Farmacia Similares
+- Oxxo
+
+CALLES:
+- Calle 56
+
+---
+
+MANZANA: 731
+
+CALLES:
+- Avenida Leona Vicario
+- Circuito Hacienda Ixtaflayuca
+- Circuito Hacienda de Huehuetoca
+
+DIVISIONES:
+- Parque de la Supermanzana 200
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Circuito Hacienda Ixtlán
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Circuito Hacienda Ixtaflayuca
+
+---
+
+MANZANA: 126
+
+CALLES:
+- Circuito Hacienda Bustillos

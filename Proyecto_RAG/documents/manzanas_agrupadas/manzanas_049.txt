@@ -1,0 +1,841 @@
+MANZANA: 59
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 259
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Avenida Centenario
+- Calle Paseo de Persia
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Avenida Centenario
+- Avenida Jacinto Canek
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Avenida Jacinto Canek
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Avenida Jacinto Canek
+
+---
+
+MANZANA: 280
+
+CALLES:
+- Calle Flamenco Rosa
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Flamenco Rosa
+- Calle Petirrojo
+- Calle Pinzon
+- Privada Aider
+- Privada Emú
+- Privada Faisán
+- Privada Frailecillo
+
+DIVISIONES:
+- Jaime Sabines
+
+---
+
+MANZANA: 283
+
+CALLES:
+- Privada Frailecillo
+- Privada Ganso
+
+---
+
+MANZANA: 262
+
+CALLES:
+- Calle Herrerillo
+- Jil Guero
+- Mara Bui
+- Privada Frailecillo
+
+---
+
+MANZANA: 296
+
+CALLES:
+- Calle Flamenco Rosa
+- Ibis Sagrado
+
+---
+
+MANZANA: 244
+
+CALLES:
+- Avenida Tules
+
+---
+
+MANZANA: 290
+
+CALLES:
+- Avenida Tules
+
+---
+
+MANZANA: 319
+
+CALLES:
+- Privada Aider
+
+---
+
+MANZANA: 287
+
+CALLES:
+- Privada Emú
+- Privada Faisán
+
+---
+
+MANZANA: 259
+
+LUGARES:
+- Oxxo
+
+---
+
+MANZANA: 254
+
+CALLES:
+- Privada Buho
+
+---
+
+MANZANA: 279
+
+CALLES:
+- Privada Bengala
+
+---
+
+MANZANA: 187
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 264
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 161
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle Mar Báltico
+- Calle Mar Caspio
+- Calle Mar Egeo
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 269
+
+CALLES:
+- Calle Paseo El Abeto
+
+DIVISIONES:
+- Bodega Aurrera
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 1 Almendro
+- Calle 6 Almendro
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+- Supermanzana 248
+
+---
+
+MANZANA: 200
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 139
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle Mar Jónico
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 202
+
+CALLES:
+- Avenida Chac Mool
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Avenida Chac Mool
+- Primera Oriente
+- Privada Aider
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Bugambilias
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle Mar Jónico
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 74
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle Mar de Japón
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle Mar de Filipinas
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Bugambilias
+- Privada Girasoles 1
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 321
+
+CALLES:
+- Avenida Kabah
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 299
+
+CALLES:
+- Calle Novena P. El Limonero
+
+DIVISIONES:
+- Multiplaza Kabah
+- Supermanzana 248
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Chedraui
+
+DIVISIONES:
+- Multiplaza Kabah
+- Pemex
+- Supermanzana 248
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Avenida Kabah
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle Maracuya
+- Calle Paseo El Abeto
+- Privada Cecilio Chimbre
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 119
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Avenida Chac Mool
+- Privada Faisán
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 126
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Privada Girasoles 1
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Privada Girasoles 2
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Mar de Siberia
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 174
+
+LUGARES:
+- Preparatoria Xel Baalam
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 172
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 31
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 354
+
+CALLES:
+- Avenida Chetumal
+- Privada Grosella
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 12
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 147
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 382
+
+CALLES:
+- Mar Negro
+- Mar Rojo
+- Mar del Norte
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 162
+
+CALLES:
+- Mar Negro
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 168
+
+CALLES:
+- Mar Rojo
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 423
+
+CALLES:
+- Mar Arabigo
+- Mar del Norte
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 153
+
+CALLES:
+- Mar del Norte
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 159
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 249
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 189
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 201
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 525
+
+CALLES:
+- Calle Primera La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 31
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle Primera La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Primera La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 3A Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 605
+
+CALLES:
+- Calle 3A Kabáh
+- Calle 7A Kabáh
+- Calle Primera Kabáh
+
+DIVISIONES:
+- Supermanzana 247
+- Supermanzana 248
+
+---
+
+MANZANA: 56
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle Primera Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Segunda La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 215
+
+CALLES:
+- Calle Segunda La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 248

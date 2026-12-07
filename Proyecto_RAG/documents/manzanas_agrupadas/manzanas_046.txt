@@ -1,0 +1,775 @@
+MANZANA: 143
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 7
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 23
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Paseo El Mango
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 76
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 183
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 4
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Avenida Chetumal
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle 8 Almendro
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 7 La Auricaria
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 16
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 11
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Paseo El Maple
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 23
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 133
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 8
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Avenida Río Hondo
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Avenida Río Hondo
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 188
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 139
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Avenida Río Hondo
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Avenida Río Hondo
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 151
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 214
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Avenida Río Hondo
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Avenida Río Hondo
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 230
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 209
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 151
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 74
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 118
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 102
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 13
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 75
+- Calle 77
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 93
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 12
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 12
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle 93
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 56
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle 87
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 9
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle 81
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Calle 81
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Calle 85
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 87
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle 87
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle 85
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 235
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle 75
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle 83
+
+---
+
+MANZANA: 9
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle 83
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 250
+
+CALLES:
+- Calle 138
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 26
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 26
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 160
+
+CALLES:
+- Calle 138
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle 49
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle 132-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 218
+
+CALLES:
+- Calle 136
+
+DIVISIONES:
+- Supermanzana 236
+- Supermanzana 242
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 14
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 126
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 242

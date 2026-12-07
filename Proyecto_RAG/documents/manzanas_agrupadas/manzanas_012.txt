@@ -1,0 +1,890 @@
+MANZANA: 119
+
+LUGARES:
+- Floreria Yeina
+
+CALLES:
+- Calle 42 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 112
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle 24 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 154
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 151
+
+CALLES:
+- Calle 24 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 171
+
+CALLES:
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 140
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 125
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 127
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 114
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 46 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle 46 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 148
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 157
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 130
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 160
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 123
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 144
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 110
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 136
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 128
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 3
+
+LUGARES:
+- Caja Popular
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 122
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 129
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 169
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 126
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 192
+
+CALLES:
+- Avenida Andrés Quintana Roo
+- Calle Aurora
+- Calle Crepúsculo
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle Crepúsculo
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Simón Bolivar
+
+CALLES:
+- Calle Orto
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Ocaso
+- Calle Orto
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Calle Ocaso
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Alba
+- Calle Eclipse
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Amanecer
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Avenida Andrés Quintana Roo
+- Calle Orto
+- Calle Rodrigo Gómez
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 77
+
+LUGARES:
+- Toltecáyotl
+
+CALLES:
+- Calle Ocaso
+- Calle Orto
+- Calle Venus
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 44
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Oyamel
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle Sauce
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle Ébano
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Ciprés
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle Roble
+- Calle Sauce
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Las Palmas
+- Supermanzana 43
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Avenida La Luna
+- Avenida del Sol
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 172
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Roca
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 96
+
+LUGARES:
+- a la burger
+
+CALLES:
+- Avenida La Luna
+- Avenida de las Palmas
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida La Luna
+- Calle Rodrigo Gómez
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Nogal
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle Roble
+- Calle Sauce
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 98
+
+LUGARES:
+- Cancun Airport Transportation
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida La Luna
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida La Luna
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida La Luna
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Ciprés
+- Calle Nogal
+
+DIVISIONES:
+- Supermanzana 43
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida La Luna
+
+---
+
+MANZANA: 123
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Avenida Xpuhil
+- Calle Privada de Lava
+
+DIVISIONES:
+- Jardín Miramar
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Farallón
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Miramar Oriente
+
+DIVISIONES:
+- Jardín Miramar
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Cantera
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Avenida Xpuhil
+- Calle Bacalar
+- Calle Punta Miramar
+
+DIVISIONES:
+- Jardín Miramar
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Avenida Copán
+- Avenida Xpuhil
+- Calle Lava
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Vips
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Cantera
+
+DIVISIONES:
+- Jardín Miramar
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Avenida Xpuhil
+- Calle Crater
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Avenida Copán
+- Calle Lava
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle Pedregal
+
+DIVISIONES:
+- Jardín Miramar
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle Meseta
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Avenida Copán
+
+DIVISIONES:
+- Jardín Miramar
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Avenida Copán
+
+DIVISIONES:
+- La Alhambra
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Acanceh
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle Meseta
+
+DIVISIONES:
+- Jardín Miramar

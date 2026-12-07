@@ -1,0 +1,782 @@
+MANZANA: 66
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Kabah
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque San Antoño
+- Supermanzana 93
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 21
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 31
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 115
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 121
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 121
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle 97
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 93
+
+---
+
+MANZANA: 111
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle 4
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 4
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle 105
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 117
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 146
+
+CALLES:
+- Calle 4
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 102
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Calle 4
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 111
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Avenida Andrés Quintana Roo
+- Calle 111
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 8
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 8
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 117
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 123
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 95
+
+---
+
+MANZANA: 77
+
+LUGARES:
+- Iglesia de Dios (Israelita) Mex A.R. IDI96
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 133
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Avenida 135
+- Calle 14
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle 20
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Calle 20
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 20
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle 4
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 4
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle 2
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle 24
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle 24
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 133
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 8
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Escuela Secundaria
+
+CALLES:
+- Calle 8
+
+DIVISIONES:
+- Unidad Deportiva de la Reg. 96
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 123
+- Calle 4
+
+DIVISIONES:
+- Unidad Deportiva de la Reg. 96
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle 123
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle 4
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 4
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 123
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle 129
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Calle 123
+- Calle 20
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle 20
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle 20
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle 20
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 129
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle 125
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 110
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 114
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle 46 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Avenida 127
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida 127
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 100

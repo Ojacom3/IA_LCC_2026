@@ -1,0 +1,715 @@
+MANZANA: 197
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 202
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 187
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 104
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 199
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 112
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 214
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 175
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 184
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 241
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 208
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 212
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 198
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 191
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 140
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 134
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 192
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 154
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 108
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 118
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 223
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 216
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 114
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 190
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 88
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 87
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 190
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Calle Palma Enana
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 110
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Carlos Nader
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 207
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 220
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 187
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 104
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 188
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 135
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 193
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 196
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 121
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 210
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 141
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 95
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 218
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 204
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 128
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 197
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Avenida Palma Real
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 104
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 190
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 132
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 175
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 149
+
+CALLES:
+- Avenida Palma Real
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 194
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Avenida Palma Real
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 184
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 207
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 95
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 182
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 121
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 191
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 177
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 106
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 222
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 185
+
+DIVISIONES:
+- Supermanzana 259

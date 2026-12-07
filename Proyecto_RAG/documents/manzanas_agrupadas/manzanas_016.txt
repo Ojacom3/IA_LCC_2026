@@ -1,0 +1,933 @@
+MANZANA: 226
+
+CALLES:
+- Calle Suchiapa
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 257
+
+DIVISIONES:
+- Parque Puesta del Sol
+- Supermanzana 48
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 153
+
+CALLES:
+- Calle Huixtla
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 214
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 151
+
+CALLES:
+- Calle Suchiapa
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 185
+
+CALLES:
+- Calle Huixtla
+- Calle Tlaltepec
+
+DIVISIONES:
+- Supermanzana 48
+- parque
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle Palma Caribeña
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 76
+
+DIVISIONES:
+- Canchas Ocotepec
+- Supermanzana 48
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parque Puesta del Sol
+- Supermanzana 48
+
+---
+
+MANZANA: 104
+
+DIVISIONES:
+- Supermanzana 48
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Calcetoc
+- Calle Loltún
+- Calle Nachi Cocom
+- Calle Tepich
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Cihuatlán
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle Amecueca
+- Calle Mazamitla
+- Calle Quitupam
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 182
+
+CALLES:
+- Calle Calcetoc
+- Calle del Carmen
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 136
+
+LUGARES:
+- Los Hochos Del Bro
+
+CALLES:
+- Calle Comunal
+- Calle de la Paz
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 178
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Toltman
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle Cihuatlán
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 74
+
+LUGARES:
+- Fiestas Ok
+
+CALLES:
+- Calle Loltún
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 184
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle Cihuatlán
+- Calle Pihuamo
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 108
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle Sal-Loc
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle Chilam Balám
+- Calle Loltún
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 119
+
+LUGARES:
+- Banamex
+- Banco Santander
+- Cerveceria Chapultepec
+- Guanatos
+- La Misión
+- Oxxo
+- STATUS SALOM
+
+CALLES:
+- Calle Halachó
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 200
+
+LUGARES:
+- Salud Mental Cancun
+
+CALLES:
+- Calle Chilam Balám
+- Retorno Chilam Balám
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- BBVA Bancomer
+- Cajero Bitcoin CryptoFlamingo
+- La Parilla
+- Santander
+- Scotiabank
+- Soriana Súper
+- Toks
+
+CALLES:
+- Avenida La Luna
+
+DIVISIONES:
+- MultiPlaza La Luna
+- Pemex
+- Supermanzana 49
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Go Mart
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- LaGas
+- Supermanzana 50
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Retorno Chilam Balám
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 250
+
+CALLES:
+- Calle Loltún
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle Loltún
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle 3
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 118
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 146
+
+CALLES:
+- Calle Calcetoc
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 102
+
+LUGARES:
+- Flamboyanes
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 123
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 115
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Jajalkin
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Calle Interior 3
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Interior 3
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle Interior 1
+- Calle Interior 2
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Avenida Andrés Quintana Roo
+- Calle Interior 4
+- Calle Nachi Cocom
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 30
+
+LUGARES:
+- Taxi Riviera Maya
+
+CALLES:
+- Calle 1
+- Calle 2
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 36
+
+LUGARES:
+- Farmacia Yza
+- Oxxo
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 419
+
+CALLES:
+- Avenida Nichupté
+- Calle Paseo Cumarú
+- Calle Paseo Maropa
+- Calle Paseo Muiracatiara
+
+DIVISIONES:
+- Plaza Madeiras
+- Supermanzana 50
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 201
+
+CALLES:
+- Andador Besaya
+- Calle Chilam Balám
+- Calle Nachi Cocom
+- Calle Nicte Há
+- Calle Río NaVía
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Calle Río Duero
+- Calle Río NaVía
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 59
+
+LUGARES:
+- Casa Grande
+
+CALLES:
+- Calle Nachi Cocom
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 127
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Nachi Cocom
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 67
+
+LUGARES:
+- Buena Vista
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Nachi Cocom
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 76
+
+LUGARES:
+- La Calma
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Nachi Cocom
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Andrés Quintana Roo
+- Calle Nachi Cocom
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Nachi Cocom
+- Calle Nicte Há
+
+DIVISIONES:
+- Supermanzana 50
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 123
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 112
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 115
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 113
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 122
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle 50 Poniente
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 61 Norte
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 111
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Supermanzana 91
+
+---
+
+MANZANA: 128
+
+DIVISIONES:
+- Supermanzana 91

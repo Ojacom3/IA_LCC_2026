@@ -1,0 +1,847 @@
+MANZANA: 40
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 211
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 189
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 211
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 208
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 174
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 39
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 184
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 173
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 193
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 216
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 174
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 194
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 179
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 16
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 183
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 179
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 143
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 205
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 105
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Avenida Tulipanes
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 34
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Avenida Tulipanes
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 7
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Avenida Puerto Juárez Poniente
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 14
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 9
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 2
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 222
+
+CALLES:
+- Calle Palma Canaria
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Lak'In
+- Calle Palma Excelsa
+- Calle Palma Senegal
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle Palma Paraíso
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 202
+
+CALLES:
+- Calle Palma Senegal
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 252
+
+CALLES:
+- Calle Palma Paraíso
+- Calle Palma Senegal
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 208
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 250
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 240
+
+CALLES:
+- Avenida Lak'In
+- Calle Palma Guinea
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 213
+
+CALLES:
+- Calle Palma Guinea
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 229
+
+CALLES:
+- Calle Palma Paraíso
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 266
+
+CALLES:
+- Calle Palma Azul
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 238
+
+CALLES:
+- Avenida Lak'In
+- Calle Palma Betel
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 235
+
+CALLES:
+- Calle Palma Betel
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Amado Nervo
+- Supermanzana 259
+
+---
+
+MANZANA: 196
+
+CALLES:
+- Calle Palma Alexandrae
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Avenida 20 de Noviembre
+- Avenida Lak'In
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 214
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 169
+
+CALLES:
+- Calle Palma Areca
+- Calle Palma Catechu
+- Calle Palma Roebellini
+- Calle Palma del Vino
+- Calle Palmito
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 185
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 238
+
+CALLES:
+- Avenida Centenario
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 168
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 153
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle Palma Botella
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Avenida 20 de Noviembre
+- Avenida Lak'In
+- Calle Palma Bambú
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle Palma Silvestre
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Avenida 20 de Noviembre
+- Calle Palma Manaca
+- Calle Palma Mexicana
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Palma Roebellini
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 194
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Palma Catechu
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle Palma Enana
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 194
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 236
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 193
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 149
+
+CALLES:
+- Calle Palma del Vino
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chetumal
+- Calle Caoba
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Pemex
+- Supermanzana 259
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Zazil Be
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Calle Nicte Ha
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Nicte Ha
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Huayin
+- Privada Nicte Ha
+- Privada Zazil Be
+
+DIVISIONES:
+- Jardín de Niños Xochilt Angélica Palomino
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Quetzalcóatl
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle Xcaret
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle Huayin
+
+DIVISIONES:
+- Supermanzana 259
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Privada Sergio Flores
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Centenario
+- Privada Francisco Villa
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Privada Roberta Arreta
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle Revolución
+
+---
+
+MANZANA: 184
+
+CALLES:
+- Calle Valladolid
+- Privada Chichén Itzá
+- Privada Xelha

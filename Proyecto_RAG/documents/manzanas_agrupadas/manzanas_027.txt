@@ -1,0 +1,935 @@
+MANZANA: 138
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 154
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 187
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 220
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 220
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 220
+
+---
+
+MANZANA: 136
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 220
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 106
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 144
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 160
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 220
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 220
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 220
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 220
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 149
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 219
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 80
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 107
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle 70
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 70
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 125
+
+LUGARES:
+- Bardana
+
+CALLES:
+- Calle 70
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Cecite 1
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 113
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 107
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle 72
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 72
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 72
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 137
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 149
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 88
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle 74
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 145
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Avenida Niños Héroes
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 63
+
+CALLES:
+- Calle 60
+
+DIVISIONES:
+- Cancha sintetica
+- Supermanzana 230
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 58
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 104
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle 64
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle 68
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle 70
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 102
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 127
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle 72
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Tabasco
+
+DIVISIONES:
+- Supermanzana 230
+
+---
+
+MANZANA: 140
+
+DIVISIONES:
+- Supermanzana 229
+
+---
+
+MANZANA: 108
+
+DIVISIONES:
+- Supermanzana 229

@@ -1,0 +1,820 @@
+MANZANA: 112
+
+CALLES:
+- Calle 78
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 78
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 74
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 74
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle 72
+
+---
+
+MANZANA: 351
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 163
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Calle 80
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 72
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle 82
+
+---
+
+MANZANA: 139
+
+CALLES:
+- Calle 70
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle 82
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 82
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 82
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle 78
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Calle 74
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle 70
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 78
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 74
+
+---
+
+MANZANA: 38
+
+CALLES:
+- Calle 82
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle 72
+
+---
+
+MANZANA: 231
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 697
+
+CALLES:
+- Calle Monte Bello
+- Calle Monte Sinaí
+- Privada Monte Blanco
+- Privada Monte Cristo
+
+---
+
+MANZANA: 198
+
+CALLES:
+- Calle Monte Atlas
+
+---
+
+MANZANA: 217
+
+CALLES:
+- Calle Monte Atlas
+- Calle Monte Fujiyama
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Monte Sinaí
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Leona Vicario
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 16
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 40
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Avenida Centenario
+- Calle Aquamarina
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Puctepec
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle Tulipán
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Calle Puctepec
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Calle Tulipán
+- Privada Tulipán
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Centenario
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Calle Puctepec
+
+---
+
+MANZANA: 168
+
+CALLES:
+- Avenida Centenario
+- Calle Puctepec
+- Privada Cuarzo
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Avenida 20 de Noviembre
+
+---
+
+MANZANA: 154
+
+CALLES:
+- Avenida Niños Héroes
+- Calle 143
+- Calle Paraíso
+- Calle Villa Diamante
+- Calle Villa Mediterráneo
+- Calle Villa Toscán
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Paraíso
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Catepec
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Catepec
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Villa Diamante
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle V. Paraíso
+
+---
+
+MANZANA: 385
+
+CALLES:
+- 1 El Ciruelo
+- 2 El Manzano
+- Paseo El Ciruelo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 744
+
+CALLES:
+- 1 El Manzano
+- 3 El Manzano
+- 5 El Manzano
+- 7 El Manzano
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 467
+
+CALLES:
+- Avenida Tules
+- Calle 6 Almendro
+- Calle Paseo El Mango
+- Privada 2 Mango
+- Privada 3 Mango
+- Privada 5 Mango
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tules
+- Calle Paseo El Manzano
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 175
+
+CALLES:
+- Avenida Tules
+- Paseo El Ciruelo
+- Paseo El Durazno
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle El Mandarino
+- Paseo del Naranjo
+
+DIVISIONES:
+- Escuelita del Maestro César
+- Parque Ecológico de Villas Otoch
+- Supermanzana 247
+
+---
+
+MANZANA: 194
+
+CALLES:
+- 1 El Naranjo
+- 2 El Naranjo
+- Paseo del Naranjo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 378
+
+CALLES:
+- 1 El Naranjo
+- 3 El Ciruelo
+- 4 El Manzano
+- Paseo El Ciruelo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 276
+
+CALLES:
+- Avenida Tules
+- Calle 2 Almendro
+- Calle Paseo Los Almendros
+- Calle Paseo del Tamarindo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 192
+
+CALLES:
+- Calle 2 Almendro
+- Paseo El Durazno
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 185
+
+CALLES:
+- 2 El Naranjo
+- 2 Privada Los Olmos
+- 4 Los Olivos
+- Calle Paseo El Fresno
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 287
+
+CALLES:
+- 4 El Naranjo
+- Calle Paseo El Fresno
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 229
+
+CALLES:
+- 3 El Naranjo
+- 4 El Naranjo
+- Paseo del Naranjo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 396
+
+CALLES:
+- 3 El Naranjo
+- 5 El Ciruelo
+- 6 El Manzano
+- Paseo El Ciruelo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 374
+
+CALLES:
+- Calle 1 Almendro
+- Calle Paseo Los Almendros
+- Calle Paseo del Tamarindo
+- Privada 2 Mango
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 191
+
+CALLES:
+- Calle 1 Almendro
+- Paseo El Durazno
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 277
+
+CALLES:
+- 4 El Naranjo
+- Calle Paseo El Fresno
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 252
+
+CALLES:
+- 5 Privada El Naranjo
+- Paseo del Naranjo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 384
+
+CALLES:
+- 8 Privada del Manzano
+- Paseo El Ciruelo
+- Paseo El Roble
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 406
+
+CALLES:
+- Calle 6 Almendro
+- Calle Paseo Los Almendros
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 174
+
+CALLES:
+- Calle 6 Almendro
+- Paseo El Durazno
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 128
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 39
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 141
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 145
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Paseo El Maple
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Supermanzana 245

@@ -1,0 +1,903 @@
+MANZANA: 116
+
+CALLES:
+- Calle Mariano Abasolo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle Mariano Abasolo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Mariano Abasolo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle Mariano Abasolo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Andrés Quintana Roo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Guadalupe Victoria
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle Guadalupe Victoria
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Guadalupe Victoria
+- Calle Morelos
+- Calle Simon Bolivar
+
+DIVISIONES:
+- Distrito 3
+- Escuela Primaria Naciones Unidas
+- Supermanzana 64
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle Guadalupe Victoria
+- Calle Simon Bolivar
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle Guadalupe Victoria
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Ignacio Allende
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle Allende
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Avenida Independencia
+- Calle Mariano Matamoros
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+- Supermanzana 84
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Mariano Matamoros
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle Pípila
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle Pípila
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Avenida José López Portillo
+- Revolución Mexicana
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 104
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle Francisco Javier Mina
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle De La Insurgencia
+- Calle Francisco Javier Mina
+- Calle Pedro Moreno
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle De La Insurgencia
+- Manuel López Rayón
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle Francisco Javier Mina
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle De La Insurgencia
+- Calle Juan Aldama
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle De La Insurgencia
+- Calle Niño Artillero
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Juan Aldama
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle Vicente Guerrero
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle Nicolas Bravo
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Cancha Donceles
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Simon Bolivar
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Francisco Javier Mina
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 64
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle 8
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 10
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle 10
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle 8
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 6
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 6
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 6
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle 137
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- GoMart
+
+CALLES:
+- Calle 139
+- Calle 14
+- Calle 141
+- Calle 143
+- Calle 145
+
+DIVISIONES:
+- Bodega Aurrera
+- Jardines de Paz
+- Panteón Municipal Los Olivos
+- Pemex
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle 10
+- Calle 145
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle 145
+- Calle 8
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle 145
+- Calle 6
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle 145
+- Calle 4
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 137
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle 145
+- Calle 2
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 2
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 2
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 2
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle 2
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 145
+- Calle 4
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Avenida Andrés Quintana Roo
+- Calle 145
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 145
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Avenida Chichen-Itzá
+- Calle Opichen
+
+DIVISIONES:
+- Chedraui
+- Estacionamiento Chedraui
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 129 Norte
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 127 Norte
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Avenida Chichen-Itzá
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 18
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Calle Niebla
+
+DIVISIONES:
+- Niza
+
+---
+
+MANZANA: 146
+
+CALLES:
+- Avenida Yaxchilán
+- Calle Niebla
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Yaxchilán
+
+DIVISIONES:
+- Instituto La Salle Cancún
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Centella
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle Centella
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Avenida Labná
+- Calle Relámpago
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Relámpago
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Sol
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Escarcha
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Escarcha
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle Escarcha
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Avenida Palenque
+- Avenida Yaxchilán
+- Calle Eclipse
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Eclipse
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Avenida Labná
+- Avenida Palenque
+- Avenida Yaxchilán
+- Calle Eclipse
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Avenida Labná
+- Calle Centella
+- St. Moritz
+
+---
+
+MANZANA: 216
+
+CALLES:
+- Calle Relámpago
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Calle Sol
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle Sol
+
+---
+
+MANZANA: 119
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Avenida Itzal
+
+DIVISIONES:
+- Supermanzana 39
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Avenida Itzal
+- Calle Petén
+
+DIVISIONES:
+- Supermanzana 39
+
+---
+
+MANZANA: 145
+
+CALLES:
+- Calle Neptuno
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 187
+
+DIVISIONES:
+- Supermanzana 39
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Farallón
+- Calle Mayapán
+
+DIVISIONES:
+- Supermanzana 39
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle Copán
+- Calle Petén
+
+DIVISIONES:
+- Supermanzana 39
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- R-Mart
+
+DIVISIONES:
+- Supermanzana 37
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Banorte
+- Santander
+- The Home Depot
+
+DIVISIONES:
+- AutoZone
+- Italian Coffee Company
+- MEGA Soriana
+- Supermanzana 37
+- The Home Depot
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 38
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 38

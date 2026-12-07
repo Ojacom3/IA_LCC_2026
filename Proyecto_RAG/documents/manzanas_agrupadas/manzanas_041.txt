@@ -1,0 +1,895 @@
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Calle 92
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 84
+
+DIVISIONES:
+- Escuela Secundaria General # 14 Los Corales
+- Supermanzana 77
+
+---
+
+MANZANA: 167
+
+CALLES:
+- Estacionamiento Privado Juzgados
+- Jardines de la Costa
+- Prolongación Avenida Bonampak
+
+DIVISIONES:
+- Distrito 3
+- Jardines de la Costa 15
+- Juzgado Familiar
+- Supermanzana 77
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 55
+- Calle 84
+- Prolongación Avenida Bonampak
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 77
+
+---
+
+MANZANA: 109
+
+LUGARES:
+- Jardines de Bonampak
+
+CALLES:
+- Calle Jardines Bugambilias
+- Calle de la Riviera
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle Jardines Del Sol
+- Calle del Caribe
+- Jardín de las Palmas
+- Prolongación Avenida Bonampak
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 77
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Jardines del Sol
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle 55
+- Jardines del Oasis
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Acceso Jardines de la Costa
+- Calle 84
+- Prolongación Avenida Bonampak
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 77
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Privada Jardines Del Sol
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 39
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 274
+
+CALLES:
+- Calle 55
+- Calle de los Jardines
+- Prolongación Avenida Bonampak
+- Retorno de los Jardínes
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 77
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 40
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 66
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Calle 2 Sur
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 32
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Kabah
+- Avenida de las Palmas
+- Avenida del Bosque
+- Calle Amatán
+- Calle Laja
+- Calle Ocotepec
+- Calle Ostuacán
+- Calle Palma Real
+- Calle Roble
+- Calle Rodrigo Gómez
+- Calle Sauce
+- Calle Ébano
+- Entrada / Salida
+- Ruta Parque Kabah
+
+DIVISIONES:
+- Arcamo De Agua Aguakan
+- Supermanzana 53
+- Vivero Municipal
+- hut
+
+---
+
+MANZANA: 74
+
+LUGARES:
+- Cancun Airport Transportation
+
+CALLES:
+- Calle Mar Egeo
+
+---
+
+MANZANA: 24
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Calle Chac Té
+- Calle Del Bosque
+- Calle Granadillo
+- Calle Mar Adriatico
+- Calle Mar Mediterraneo
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle Mar Adriatico
+- Calle Mar Caribe
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 155
+
+LUGARES:
+- Cancun Transportation
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 204
+
+CALLES:
+- Calle Mar Cantabrico
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle Mar Báltico
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle Mar Adriatico
+- Calle Mar Báltico
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Mar Adriatico
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 124
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Cerrada Mar Rojo
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Mar Báltico
+- Calle Mar Cantabrico
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 23
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Mar Cantabrico
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Libélula
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 69
+
+LUGARES:
+- Boutique Cancunikini
+- el Sano Juicio
+
+CALLES:
+- Avenida Tecnológico
+- Calle Chaca
+- Calle Ciricote
+- Calle Del Bosque
+- Calle Luciérnaga
+- Libélula
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- IMSS UMF 16
+- Supermanzana 51
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Del Bosque
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle Pucte
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Calle Chaca
+
+---
+
+MANZANA: 8
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 60
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 9
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 74
+
+LUGARES:
+- La Chocita
+
+CALLES:
+- Avenida Nichupté
+
+DIVISIONES:
+- Pemex
+- Supermanzana 51
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Libélula
+
+DIVISIONES:
+- Supermanzana 51
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Circuito Punto Seris
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 136
+
+CALLES:
+- Calle Porto Barantes
+- Calle de Porto Marmara
+- Circuito de Porto Angelo
+- Circuito de Puerto Barantes
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Circuito de Porto Principe
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Circuito de Porto Principe
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Circuito Punto Kino
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 225
+
+CALLES:
+- Avenida Nichupté
+- Calle de Puerto Tirreno
+- Calle de Puerto Venecia
+
+DIVISIONES:
+- Instituto Tecnológico de Cancún
+- Supermanzana 51
+- Supermanzana 55
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Circuito de Porto Principe
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Circuito de Porto Principe
+- Circuito de Puerto Príncipe
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Circuito de Puerto Príncipe
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Circuito de Porto Angelo
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle Porto Barantes
+- Circuito de Porto Angelo
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Circuito de Puerto Príncipe
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Circuito de Porto Principe
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Circuito de Porto Angelo
+
+DIVISIONES:
+- Supermanzana 55
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Circuito de Porto Angelo
+
+DIVISIONES:
+- Supermanzana 55

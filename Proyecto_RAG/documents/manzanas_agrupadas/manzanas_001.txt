@@ -1,0 +1,854 @@
+MANZANA: 59
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 16
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 5
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 331
+- Supermanzana 332
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 331
+- Supermanzana 332
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 331
+
+---
+
+MANZANA: 25
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 25
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 332
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Jardines del Sur 4
+- Supermanzana 331
+- Supermanzana 332
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle Yalahau 7
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Calle Tintal 10
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Yalahau 13
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle Machiche
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 2
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 116
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 74
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 76
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 5
+- Supermanzana 333
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 20
+
+CALLES:
+- Pecarí
+
+DIVISIONES:
+- Comicíon de los Derechos Humanos
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Antílope
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Tejón
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Jaleb
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Venado
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Venado
+
+DIVISIONES:
+- Xungla Cancun
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Xcaret
+- Calle Venado
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Avenida Xcaret
+- Calle Reno
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Avenida Xcaret
+- Calle Jaleb
+
+---
+
+MANZANA: 67
+
+LUGARES:
+- Cafe Para Todos
+- Hotel Handall
+- Prontto
+
+CALLES:
+- Avenida Xcaret
+- Calle Jaleb
+
+---
+
+MANZANA: 13
+
+LUGARES:
+- BBVA México
+- Banamex
+
+CALLES:
+- Calle Jaleb
+- Calle Reno
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Tejón
+
+---
+
+MANZANA: 36
+
+LUGARES:
+- Rivers Plaza
+
+CALLES:
+- Calle Tejón
+
+DIVISIONES:
+- Comicíon de los Derechos Humanos
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Pecarí
+
+DIVISIONES:
+- Oficina Consular de la República de Cuba
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle Pecarí
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Liebre
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Liebre
+
+DIVISIONES:
+- Instituto de la Cultura y las Artes
+
+---
+
+MANZANA: 7
+
+LUGARES:
+- La Gotita
+
+CALLES:
+- Calle Jabalí
+
+DIVISIONES:
+- Ambiance Suites Cancún
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Gacela
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Gacela
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Antílope
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Antílope
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle Alce
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Alce
+
+---
+
+MANZANA: 111
+
+LUGARES:
+- Juan Carlito
+- Sha-va
+
+CALLES:
+- Calle Venado
+
+---
+
+MANZANA: 45
+
+LUGARES:
+- Los de Pescado
+
+CALLES:
+- Avenida Xcaret
+- Avenida Yaxchilán
+
+DIVISIONES:
+- Route 666 Highway to hell
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Jabalí
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Avenida Cobá
+- Avenida Yaxchilán
+
+DIVISIONES:
+- IMSS
+- Supermanzana 52
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Alce
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle Yun-Kax
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 12
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle Sac Xib
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 16
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Yun-Kax
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 42
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Mártires de Río Blanco
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Ricardo Flores Magón
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 130
+
+LUGARES:
+- R6 to Puerto Juárez
+
+CALLES:
+- Calle Kukulkán
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Avenida Tankah
+- Calle Sac Xib
+
+DIVISIONES:
+- Hostal Venado 28
+- Supermanzana 26
+
+---
+
+MANZANA: 75
+
+LUGARES:
+- Tokio Sushi & Bol
+
+CALLES:
+- Calle Ah Canúl
+- Cerrada Ah-Balam
+- Ixchel
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle Ah Canúl
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 136
+
+CALLES:
+- Calle Primero de Mayo
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 30
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 5
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 3
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Avenida XelHa
+- Avenida Xpuhil
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Ixchel
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 8
+
+DIVISIONES:
+- Supermanzana 26
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 26

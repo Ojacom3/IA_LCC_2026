@@ -21,3 +21,6 @@ __pycache__/
 
 # ChromaDB (base de datos local)
 chroma/
+
+# Todas las manzanas
+documents/manzanas/*

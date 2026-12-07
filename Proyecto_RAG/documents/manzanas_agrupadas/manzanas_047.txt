@@ -1,0 +1,864 @@
+MANZANA: 26
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 39
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 32
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 106
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- *
+- Supermanzana 242
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- *
+- Supermanzana 242
+
+---
+
+MANZANA: 48
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Calle 154
+- Prolongación Tulum
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 128
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 74
+
+DIVISIONES:
+- Supermanzana 242
+
+---
+
+MANZANA: 532
+
+LUGARES:
+- La Casa de Los Abuelos
+- Las de Guanatos
+- OfficeMax
+- Seat
+- Supermanzana 4-A
+- Taste of India
+
+CALLES:
+- Avenida A. Enríquez Savignac
+- Ciclovía Cancún Fase 2
+
+DIVISIONES:
+- GOmart
+- KUN 21º86º
+- Krystal Urban Cancún & Beach Club
+- Pemex
+- Plaza de Toros
+- TV Azteca Quintana Roo
+
+---
+
+MANZANA: 390
+
+CALLES:
+- Malecón Fonatur
+
+DIVISIONES:
+- Supermanzana 4-B
+- Supermanzana 6
+- Villalta Condominio
+- Área de Protección de Flora y Fauna Jacinto Pat
+
+---
+
+MANZANA: 33
+
+LUGARES:
+- Baala
+
+---
+
+MANZANA: 50
+
+LUGARES:
+- La Vicenta Cancun
+- PLAZA PENINZULA
+- Starbucks
+- Supermanzana 9
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Destination Services México
+- Hotelbeds Group
+
+CALLES:
+- Avenida Punta Celaráin
+
+DIVISIONES:
+- Hyundai Cancun
+- Juzgados Cancun
+- Plaza Mayaland
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Audi
+- BMW
+- BMW - MINI Seminuevos
+- Mini
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Go Mart
+
+DIVISIONES:
+- LaGas
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Chedraui
+- Cinepolis
+- Hertz
+- Liverpool
+- Sears
+- Supermanzana 7
+- Volkswagen
+
+CALLES:
+- Avenida Sayil
+- Avenida Tulum
+
+DIVISIONES:
+- Amerimed Hospital
+- Malecón Américas
+- Plaza las Américas
+- Supermanzana 6
+- Supermanzana 7
+
+---
+
+MANZANA: 595
+
+LUGARES:
+- AT&T
+- BBVA México
+- Banamex
+- Banco Santander
+- Banorte
+- Carl's Jr
+- Cristal Joyas
+- Gandhi
+- Hooters
+- La Cantinita
+- Scotiabank
+- Telcel
+- Toks
+- Twin Peaks
+- Waffle Boutique
+
+DIVISIONES:
+- Glorieta fuente las américas
+- Malecón Américas
+- Supermanzana 6
+- Torre Buenos Aires
+- Torre Cartagena
+- Torre Montevideo
+- Torre Panama
+
+---
+
+MANZANA: 120
+
+LUGARES:
+- Lincoln
+- Volvo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Fresno
+
+---
+
+MANZANA: 31
+
+LUGARES:
+- Estancias Infantiles En Cancún, Misión Del Ángel 1
+
+CALLES:
+- Avenida Huayacán
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle Paseo del Real
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle Paseo del Real
+- Calle Paseo del Valle Real
+
+---
+
+MANZANA: 56
+
+LUGARES:
+- Konigs Bier Cancún
+
+CALLES:
+- Avenida Huayacán
+- Calle Paseo del Jardín
+- Calle Paseo del Prado
+- Calle Paseo del Real
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle Gladiola
+- Calle Orquídea
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle Encino
+- Calle Naranjo
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Paseo del Fresno
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Paseo del Jardín
+- Calle Paseo del Prado
+- Calle Paseo del Real
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle Paseo del Prado
+- Calle Paseo del Valle Real
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Paseo del Jardín
+
+---
+
+MANZANA: 34
+
+LUGARES:
+- Life Grill
+
+CALLES:
+- Calle Gladiola
+- Calle Tulipán
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle Orquídea
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Encino
+
+---
+
+MANZANA: 6
+
+LUGARES:
+- CARIBBEAN COLLEGE
+
+CALLES:
+- Calle Encino
+- Calle Fresno
+- Calle Paseo del Fresno
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Avenida Fonatur
+- Calle Naranjo
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Avenida Fonatur
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Orquídea
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Avenida Fonatur
+- Calle Paseo del Castaño
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Avenida Fonatur
+- Privada del Olmo
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Avenida Fonatur
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Calle Fonatur
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle Limón
+
+DIVISIONES:
+- Despacho Arquitecto
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Naranjo
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle Paseo del Castaño
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Naranjo
+
+DIVISIONES:
+- Despacho Arquitecto
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Avenida Fonatur
+- Calle Paseo del Fresno
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Maple
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Mandarino
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Paseo del Fresno
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Privada del Olmo
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Encino
+- Calle Fresno
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Naranjo
+- Privada del Olmo
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Maple
+- Lat. Fonatur
+
+---
+
+MANZANA: 516
+
+CALLES:
+- Calle Del Bosque
+
+---
+
+MANZANA: 269
+
+CALLES:
+- Avenida Cancún
+- Avenida La Luna
+- Paseo Las Lajas
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Prolongación La Luna
+
+DIVISIONES:
+- Villa Aurora Residencial
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Segunda Cerrada
+
+---
+
+MANZANA: 10
+
+DIVISIONES:
+- Villa Aurora Residencial
+
+---
+
+MANZANA: 6
+
+DIVISIONES:
+- Villa Aurora Residencial
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 46
+
+---
+
+MANZANA: 127
+
+CALLES:
+- Calle 44
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 44
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 46
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle 48
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 46
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle 42
+
+---
+
+MANZANA: 148
+
+CALLES:
+- Calle 50
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Calle 50
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Avenida Instituto Politécnico Nacional
+- Calle 133
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Avenida Instituto Politécnico Nacional
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Avenida Instituto Politécnico Nacional
+- Calle 129
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle 52
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida 135
+- Calle 52
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Avenida 127
+- Avenida Cancún
+- Calle 54
+
+DIVISIONES:
+- LaGas
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Avenida 135
+- Avenida Cancún
+- Calle 54
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Avenida Cancún
+- Calle 54
+
+---
+
+MANZANA: 292
+
+CALLES:
+- Calle Río Bravo
+- Calle Río Colorado
+- Calle Río Concepción
+- Calle Río Conchos
+- Calle Río Sabinas
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle Río Bravo
+
+---
+
+MANZANA: 152
+
+CALLES:
+- Calle Río Ebro
+- Calle Río Hudson
+- Calle Río Tiber
+- Calle Río Volga
+- Calle Río de la Plata
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- Oxxo
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle Río Tiber
+
+---
+
+MANZANA: 818
+
+CALLES:
+- Calle Ameca
+- Calle Mezquital
+- Calle Pánuco
+- Calle Río Balsas
+- Calle Río Grijalva
+- Calle Río Hondo
+- Calle Río Lerma
+- Calle Río Názas
+- Calle Río Suchiate
+- Calle Río Usumasinta
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Cecyte 2
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Río Hudson
+- Calle Río Tiber
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Río Tiber
+
+---
+
+MANZANA: 192
+
+CALLES:
+- Avenida Cancún
+- Calle Río Duero
+
+---
+
+MANZANA: 167
+
+CALLES:
+- Avenida Santa Fe
+- Calle Río Duero
+- Calle Río Elba
+- Calle Río Ganges
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Santa Fe
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida 145
+- Calle 145
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Avenida Pedregal

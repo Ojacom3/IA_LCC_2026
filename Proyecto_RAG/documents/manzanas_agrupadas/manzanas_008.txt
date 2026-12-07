@@ -1,0 +1,934 @@
+MANZANA: 50
+
+CALLES:
+- Calle Playa Mahahual
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Avenida Chichen-Itzá
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Poniente 2 A
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle Oriente 1-A
+- Calle Playa Brava
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 10
+
+CALLES:
+- Calle Playa Larga
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Playa Larga
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Oriente 1-A
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Avenida Chichen-Itzá
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Playa Larga
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Playa Regatas
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Avenida Chichen-Itzá
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Playa Varadero
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Avenida Chichen-Itzá
+- Calle Playa Varadero
+- Calle Poniente 2 A
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Avenida Chichen-Itzá
+- Calle Oriente 1-A
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Playa Mahahual
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Playa Quieta
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle Playa Regatas
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Calle Playa Mocambo
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Playa Brava
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 2
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Playa Brava
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Playa Brava
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle Playa Brava
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Playa Brava
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 9
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Calle Oriente 1-A
+- Calle Playa Brava
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle Playa Brava
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Todo Limpio Cancun
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 5
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 11
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 11
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Playa Olasa
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Oxxo
+
+CALLES:
+- Calle Playa Chica Oriente
+
+DIVISIONES:
+- Supermanzana 29
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Playa del Carmen
+
+DIVISIONES:
+- Supermanzana 29
+- sin nombre
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Kanachen
+- Calle Tunkas
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle Kanachen
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle Sisbic
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle Sisbic
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle Kumal
+- Calle Xuencal
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle Dzula
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Yaxché
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 56
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle Mayapán
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Andador Izamal Ticimul
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Banqueta
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle Nohcacab
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Nohcacab
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 43
+
+LUGARES:
+- Oxxo
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Nuestra señora de Fatima
+- Nuestra señora de fatima
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Banqueta
+
+DIVISIONES:
+- Goodyear
+- Taqueria Leo
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle Chunchumil
+
+DIVISIONES:
+- Elide
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Yexchunal
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 69
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Avenida José López Portillo
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Yexchunal
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 56
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Panabá
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 53
+
+LUGARES:
+- Little cesar's
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Yaxcopoil
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 80
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Xuencal 58, 77515 Cancún, Q.R.
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Mandinga
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Coyuca
+
+DIVISIONES:
+- Iglesia La Sagrada Familia
+- Supermanzan 30
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Yalahan
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Blanca
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Nichupté
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Nichupté
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Avenida Palenque
+- Calle Blanca
+- Calle Bojórquez
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Guerrero
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Avenida Las Playas
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 22
+
+LUGARES:
+- Farmacias del Ahorro
+- Hamburgesas Brontos
+- Tacos Rigo
+- The Tiki Mug
+
+CALLES:
+- Avenida Las Playas
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 24
+
+LUGARES:
+- Assaggiare
+- Oxxo
+
+CALLES:
+- Coyuca
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Bacalar
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Guerrero
+- Guerrero
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Escuela Primaria
+- Supermanzan 30
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 10
+
+LUGARES:
+- Antojitos del Mar
+- Las Kekas
+- Lavandria la costa
+- Sabor del DF
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 36
+
+LUGARES:
+- Colegio Abugaber
+- Todo de Football
+
+CALLES:
+- Calle Guerrero
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Avenida Palenque
+- Calle Colorado
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Tres Palos
+
+DIVISIONES:
+- Supermanzan 30

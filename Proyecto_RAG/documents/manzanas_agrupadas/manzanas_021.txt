@@ -1,0 +1,731 @@
+MANZANA: 131
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle 46 Poniente
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle 44 Poniente
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle 46 Poniente
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle 48 Poniente
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 138
+
+CALLES:
+- Calle 52 Poniente
+
+---
+
+MANZANA: 167
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 152
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 260
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle 56
+
+---
+
+MANZANA: 1
+
+CALLES:
+- Calle 60
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle 56
+- Calle 60
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 30 Poniente
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle 30 Poniente
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Calle 30 Poniente
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 147
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 102
+
+LUGARES:
+- Mercado de la Unidad
+
+CALLES:
+- Calle 34 Poniente
+- Calle 36 Poniente
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 36 Poniente
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Calle 24 Poniente
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Calle 24 Poniente
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle 20 Poniente
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Calle 22 Poniente
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 138
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle 20 Poniente
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle 16 Poniente
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle 133
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Avenida 135
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle 22 Poniente
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Calle 36 Poniente
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Calle 36 Poniente
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 34 Poniente
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Calle 34 Poniente
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle 32 Poniente
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Calle 32 Poniente
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle 30 Poniente
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 30 Poniente
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 143
+- Calle 48 Poniente
+
+---
+
+MANZANA: 146
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 28 Poniente
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Parque de la Región 102
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle 22
+
+DIVISIONES:
+- Templo El-Shaddai
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle 22
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Avenida Puerto Juárez
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle 20 Poniente
+
+DIVISIONES:
+- Abarrotes "Cime"
+- God is Love
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 20 Poniente
+
+---
+
+MANZANA: 227
+
+CALLES:
+- Avenida Leona Vicario
+- Calle Monte Atlas
+- Calle Monte Fujiyama
+- Calle Monte Sinaí
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle 18 Poniente
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle 16 Poniente
+
+DIVISIONES:
+- EL ÁNGEL CANCÚN
+- Impulsor Comunicaciones
+- Papa John's Pizza - Av. López Portillo
+- REFACCIONARIA VARGAS
+- Refaccionaria Apymsa Cancún
+- SURPESA
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 16 Poniente
+
+DIVISIONES:
+- DOMINO'S CAMPO MILITAR
+- OUTLET MUEBLES HOGAR CANCUN
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Calle 42 Poniente
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle 44 Poniente
+
+---
+
+MANZANA: 144
+
+CALLES:
+- Calle 44 Poniente
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle 36 Poniente
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle 46 Poniente
+
+---
+
+MANZANA: 169
+
+CALLES:
+- Calle 46 Poniente
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Avenida Francisco I. Madero
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle 48 Poniente
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 48 Poniente
+
+---
+
+MANZANA: 117
+
+CALLES:
+- Calle 24 Poniente
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 24 Poniente
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Calle 22
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 22
+
+DIVISIONES:
+- Tienda de Abarrotes "ISLA HOLBOX"

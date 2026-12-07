@@ -1,0 +1,813 @@
+MANZANA: 12
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 14
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 75
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 41
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Avenida Mallorca
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 25
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 36
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Long Island
+- Midtown B
+- Supermanzana 329
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Long Island
+- Midtown B
+- Supermanzana 329
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Avenida Mallorca
+- Calle Kings
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Kings
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Kings
+
+DIVISIONES:
+- Long Island
+- Supermanzana 329
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Calle Kings
+- Calle Madison R12
+- Calle Madison R13
+
+DIVISIONES:
+- Long Island
+- Madison R12
+- Madison R13
+- Supermanzana 329
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle Madison
+- Calle Madison R15
+
+DIVISIONES:
+- Long Island
+- Madison R15
+- Supermanzana 329
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Madison
+- Calle Madison R14
+- Calle Madison R15
+
+DIVISIONES:
+- Long Island
+- Madison R14
+- Madison R15
+- Supermanzana 329
+- Torre 20
+- Torre 21
+- Torre 22
+- Torre 23
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 329
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 329
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 329
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Privada Chontal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida El Cedral
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 26
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 75
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardines del Sur 3
+- Piscina Noni
+- Supermanzana 333
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 52
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 33
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- Little Álamos
+
+DIVISIONES:
+- Little Alamos
+- Supermanzana 333
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Jardines del Sur 3
+- Supermanzana 333
+
+---
+
+MANZANA: 200
+
+CALLES:
+- Circuito Abedul
+
+DIVISIONES:
+- Jardines del Sur 3
+- Piscina Abedul
+- Supermanzana 333
+
+---
+
+MANZANA: 316
+
+CALLES:
+- Calle Ikin
+- Paseo Nikté
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle Kabil
+- Circuito Cozumel
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Circuito Canet
+- Circuito Xareni
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Circuito Cozumel
+- Paseo Nikté
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Avenida Galaxia del Sol
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Avenida Galaxia del Sol
+
+---
+
+MANZANA: 313
+
+CALLES:
+- Avenida Jacaranda
+
+---
+
+MANZANA: 159
+
+CALLES:
+- Avenida Flor de Mayo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Arrecifes
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Arrecifes
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Arrecifes
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Arrecifes
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Aruba
+- Calle Isla Holbox
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Hawai
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Aruba
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Hawai
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Isla Aruba
+
+---
+
+MANZANA: 0
+
+CALLES:
+- 1ª Privada Isla de Aruba
+- 2ª Privada Isla de Aruba
+- 3ª Privada Isla de Aruba
+- Avenida Arco Norte
+- Calle Isla Magdalena
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Avenida Álvaro Obregón
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+DIVISIONES:
+- Jardin de Niños  Alfredo V. Bonfil
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Telesecundaria Ramón Santa Ana Moguel
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Calle General Lázaro Cárdenas
+- Calle Leona Vicario
+
+DIVISIONES:
+- El Domo
+- La Parcela
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle Francisco Villa
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle Emiliano Zapata
+
+---
+
+MANZANA: 17
+
+CALLES:
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 161
+
+CALLES:
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Avenida Alfredo V. Bonfil
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 125
+
+LUGARES:
+- Mini Super El Regio
+
+CALLES:
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Avenida Álvaro Obregón
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 137
+
+CALLES:
+- Avenida Álvaro Obregón
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 42
+
+CALLES:
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle Sor Juana Inés de la Cruz
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Calle Ignacio Allende
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Leona Vicario
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle Leona Vicario
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle Leona Vicario
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle General Lázaro Cárdenas
+
+---
+
+MANZANA: 155
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Calle Javier Rojo Gómez
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle Javier Rojo Gómez

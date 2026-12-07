@@ -1,0 +1,844 @@
+MANZANA: 15
+
+CALLES:
+- Avenida 127
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chetumal
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Galaxia del Sol
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Chetumal
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 177
+
+CALLES:
+- Privada Mirlo 02
+
+---
+
+MANZANA: 154
+
+CALLES:
+- Privada Mirlo 02
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Privada Mirlo 01
+- Privada Mirlo 05
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Privada Mirlo 02
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Privada Mirlo 06
+
+---
+
+MANZANA: 178
+
+CALLES:
+- Privada Pinzon 02
+- Privada Pinzon 03
+- Privada Pinzon 04
+
+---
+
+MANZANA: 267
+
+LUGARES:
+- Nuevo Hospital General
+
+CALLES:
+- Tercera Privada El Avellano
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 160
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Calle 10Ma. Privada Kabah
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 164
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 135
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 115
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 128
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Parque Amapola
+- Supermanzana 248
+
+---
+
+MANZANA: 87
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 365
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 384
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 108
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 351
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 111
+
+DIVISIONES:
+- Bepensa
+- Supermanzana 248
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Privada Novena Privada Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Privada Novena Privada Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 245
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 374
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 80
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 64
+
+LUGARES:
+- Oxxo
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 279
+
+CALLES:
+- Calle Gerona
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Arrecifes
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Avenida Paseo del Rey
+
+---
+
+MANZANA: 267
+
+LUGARES:
+- Alberca Villa Maya
+
+CALLES:
+- Avenida Itzan Na
+
+DIVISIONES:
+- Parque Villa Maya
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 89
+
+CALLES:
+- Avenida Itzan Na
+
+DIVISIONES:
+- Parque Villa Maya
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 17
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 21
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 25
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Circuito Hunab
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Avenida Robles
+- Calle Ix Tab
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Avenida Hunab
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 31
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Uayeb
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 8
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Avenida Itzan Na
+- Circuito Hunab
+
+DIVISIONES:
+- Supermanzana 326
+- Villa Maya
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Villa Maya
+
+DIVISIONES:
+- Kalam
+- Supermanzana 326
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Avenida Jade
+- Calle Cuarzo
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle Cuarzo
+- Calle Zafiro
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 156
+
+CALLES:
+- Avenida Jade
+- Calle Cuarzo
+- Calle Turquesa
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Avenida Rodin
+
+DIVISIONES:
+- Centro Escolar Natkán
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Esmeralda
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle Esmeralda
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle Ámbar
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Avenida Jade
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Granate
+- Calle Zafiro
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Cuarzo
+- Calle Granate
+- Calle Zafiro
+
+DIVISIONES:
+- Jade
+- Supermanzana 326
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 78
+- Universidad del Caribe
+- Zona Sujeta a Conservación Ecológica Refugio Estatal de Flora y Fauna Sistema Lagunar Chacmochuch
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 78
+- Universidad del Caribe
+
+---
+
+MANZANA: 193
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 245
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 90
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 215
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 212
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 413
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 220
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 106
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 302
+
+CALLES:
+- Privada Segunda El Girasoles
+
+DIVISIONES:
+- Bodega Aurrera Express
+- Supermanzana 248
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 123
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 95
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 426
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 392
+
+CALLES:
+- Calle Ninguno (10160)
+- Calle Ninguno (10162)
+- Calle Ninguno (10163)
+- Calle Ninguno (10164)
+- Primera Privada de Franbuesas
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle Ninguno (10165)
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 76
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 427
+
+CALLES:
+- Calle Ninguno (10160)
+- Calle Ninguno (10161)
+- Calle Ninguno (10165)
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 415
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 119
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 396
+
+CALLES:
+- Primera Privada de Franbuesas
+
+DIVISIONES:
+- Supermanzana 248

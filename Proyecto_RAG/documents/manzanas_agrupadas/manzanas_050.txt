@@ -1,0 +1,785 @@
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 440
+
+CALLES:
+- Calle 6A La Ceiba
+- Calle Cuarta La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 843
+
+CALLES:
+- Calle 3A La Ceiba
+- Calle 5A La Ceiba
+- Calle Paseo El Encino
+- Privada 3A El Encino
+- Privada Primera El Encino
+- Privada Segunda El Encino
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 29
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle 6A La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 34
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 381
+
+LUGARES:
+- Go Mart Villas del Mar
+
+CALLES:
+- Privada Primera El Encino
+- Privada Segunda El Encino
+
+DIVISIONES:
+- Pemex
+- Supermanzana 248
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Calle 5A La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle 5A La Ceiba
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 43
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 142
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 79
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle 7A Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle 7A Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle 3A Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 68
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle 3A Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle 3A Kabáh
+
+DIVISIONES:
+- Supermanzana 248
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Calle Bora Bora
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle Bermuda
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Puerto Rico
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Palma
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Mykanos
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle Chipre
+
+---
+
+MANZANA: 32
+
+CALLES:
+- Calle Barbados
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Rodas
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Moorea
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle Colón
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle Bahamas
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle San José
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle Cozumel
+
+---
+
+MANZANA: 29
+
+CALLES:
+- Calle Aruba
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Santa Lucía
+
+---
+
+MANZANA: 65
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Los Ibiza
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 57
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Isla Mujeres
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Menorca
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Martinica
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Maracaibo
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Malvinas
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle Isla Mujeres
+- Calle Mallorca
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle Jicarón
+
+---
+
+MANZANA: 7
+
+CALLES:
+- Calle Gran Caimán
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle Galapagos
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle Dominicana
+
+---
+
+MANZANA: 34
+
+CALLES:
+- Calle Cuba
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Avenida Huayacán
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Avenida Huayacán
+- Calle Jamaica
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Isla Margarita
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Haití
+- Calle Isla Mujeres
+
+---
+
+MANZANA: 50
+
+CALLES:
+- Calle Granada
+- Calle Isla Mujeres
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Gran Canaria
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Avenida Huayacán
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle Hacienda Santa Rosa
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle Hacienda de Tankucite
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle Hacienda de Tankucite
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Hacienda de Tankucite
+
+---
+
+MANZANA: 570
+
+CALLES:
+- Avenida Niños Héroes
+- Calle Hacienda Santa Rosa
+- Calle Val Paraíso
+- Calle Valladolid
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Calle Hacienda San Bernardo
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Hacienda San Bernardo
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle Hacienda San Bernardo
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle Val Paraíso
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Avenida Carlos Nader
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 365
+
+CALLES:
+- Avenida Hacienda de la Ciénega
+- Calle Hacienda de Teruel
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Avenida Hacienda de la Ciénega
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Avenida Ixtepec
+
+---
+
+MANZANA: 176
+
+CALLES:
+- Avenida Hacienda de Cuzama
+
+---
+
+MANZANA: 154
+
+CALLES:
+- Avenida Hacienda de Cuzama
+
+DIVISIONES:
+- Escuela Primaria Cozumel
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Circuito Hacienda de San Juan
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Circuito Hacienda de San Juan
+
+---
+
+MANZANA: 114
+
+CALLES:
+- Calle Hacienda de Teruel
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Circuito Hacienda Los Pinos
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle Val Paraíso
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle Hacienda Santa Rosa
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 92
+
+CALLES:
+- Avenida Niños Héroes
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle Acanceh
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle Acanceh
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle Acanceh
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle La Plata
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle Begoña
+
+---
+
+MANZANA: 159
+
+CALLES:
+- Calle Dzimen
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Avenida Leona Vicario
+
+DIVISIONES:
+- Elektra
+- Papelería del Ahorro
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Avenida Quinta Los Gavilanes
+
+---
+
+MANZANA: 148
+
+CALLES:
+- Avenida Hacienda de Chable
+- Calle Dzimen
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle Begoña
+
+---
+
+MANZANA: 136
+
+LUGARES:
+- Farmacia Similares
+- Oxxo
+
+---
+
+MANZANA: 112
+
+CALLES:
+- Calle Begoña
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Avenida Leona Vicario

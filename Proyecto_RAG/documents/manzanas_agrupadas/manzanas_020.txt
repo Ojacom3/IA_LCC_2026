@@ -1,0 +1,898 @@
+MANZANA: 123
+
+CALLES:
+- Avenida 127
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 38
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Avenida Puerto Juárez
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 47
+
+LUGARES:
+- similares
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 31 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 115
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Calle 115
+- Calle 50 Poniente
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 40
+
+CALLES:
+- Calle 115
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 115
+- Calle 46 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle 115
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 51
+
+CALLES:
+- Calle 115
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 20
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 100
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 96
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle 42 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 88
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Puerto Juárez
+- Ciclovía Parque de la Equidad Av Chaacmol
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 104
+
+CALLES:
+- Calle 34 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 36 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 140
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 34 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Calle 36 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 88
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 48
+
+CALLES:
+- Calle 36 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 59
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle 30 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 75
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 30 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Avenida 127
+- Calle 30 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Avenida 127
+- Calle 34 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Avenida 127
+- Calle 36 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Avenida 127
+- Avenida Miguel Hidalgo
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Avenida Miguel Hidalgo
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Calle 36 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 77
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle 28 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 28 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle 28 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Avenida 127
+- Calle 28 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 38
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 130
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 85
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 121
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 143
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 130
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 20 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 18 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 49
+
+CALLES:
+- Calle 18 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Avenida 127
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Avenida 127
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 102
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 66
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 63
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Calle 20 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 19
+
+CALLES:
+- Calle 18 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle 16 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 13
+
+LUGARES:
+- Dunosusa
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 16 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 22
+
+CALLES:
+- Avenida 127
+- Calle 16 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 10
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 8
+
+LUGARES:
+- piezas de bicicleta
+
+CALLES:
+- Calle 16 Poniente
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 16 Poniente
+- Ciclovía Parque de la Equidad Av Chaacmol
+
+DIVISIONES:
+- Supermanzana 100
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle 131
+- Calle 48 Poniente
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calle 46 Poniente
+
+---
+
+MANZANA: 115
+
+CALLES:
+- Calle 48 Poniente
+
+---
+
+MANZANA: 99
+
+CALLES:
+- Calle 50 Poniente
+
+---
+
+MANZANA: 137
+
+CALLES:
+- Calle 52 Poniente
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle 52 Poniente
+
+---
+
+MANZANA: 133
+
+CALLES:
+- Calle 52 Poniente

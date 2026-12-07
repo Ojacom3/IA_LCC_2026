@@ -1,0 +1,861 @@
+MANZANA: 44
+
+CALLES:
+- Avenida Quinta Los Gavilanes
+
+---
+
+MANZANA: 4
+
+CALLES:
+- Avenida Quinta Los Gavilanes
+
+---
+
+MANZANA: 59
+
+CALLES:
+- Avenida Quinta Los Gavilanes
+
+---
+
+MANZANA: 72
+
+CALLES:
+- Avenida Quinta Los Gavilanes
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Leona Vicario
+- Calle 151
+
+---
+
+MANZANA: 199
+
+CALLES:
+- Calle Paseo El Fresno
+- Paseo El Sauce
+
+---
+
+MANZANA: 204
+
+CALLES:
+- Paseo El Sauce
+
+---
+
+MANZANA: 273
+
+CALLES:
+- 5 La Palma
+- 6 Abedul
+
+---
+
+MANZANA: 214
+
+CALLES:
+- 5 Fresno
+- 6 La Palma
+
+---
+
+MANZANA: 106
+
+CALLES:
+- 6ta. Privada El Fresno
+
+---
+
+MANZANA: 97
+
+CALLES:
+- 8ta. Privada El Fresno
+
+---
+
+MANZANA: 228
+
+CALLES:
+- Calle Paseo El Cedro
+- Paseo El Roble
+
+---
+
+MANZANA: 226
+
+CALLES:
+- 7 Abedul
+- 8 El Roble
+
+---
+
+MANZANA: 266
+
+CALLES:
+- 3 Abedul
+- 4 El Roble
+
+---
+
+MANZANA: 204
+
+CALLES:
+- 3 La Palma
+- 4 Abedul
+
+---
+
+MANZANA: 204
+
+CALLES:
+- 3 Fresno
+- 4 La Palma
+
+---
+
+MANZANA: 105
+
+CALLES:
+- 4ta. Privada El Fresno
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Álamo
+
+---
+
+MANZANA: 118
+
+CALLES:
+- 4 El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 135
+
+CALLES:
+- 3 Privada El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 59
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 750
+
+CALLES:
+- 10 Privada El Maple
+- 2 Privada El Maple
+- 4 Privada El Maple
+- 6 Privada El Maple
+- 8 Privada El Maple
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 120
+
+CALLES:
+- 6 El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 129
+
+CALLES:
+- 5 Privada El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Avenida Río Hondo
+- Avenida Tules
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tules
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 153
+
+CALLES:
+- 8 El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 118
+
+CALLES:
+- 7 Privada El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 109
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 328
+
+CALLES:
+- Calle 1 La Auricaria
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 125
+
+CALLES:
+- 10 El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 116
+
+CALLES:
+- 9 El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Avenida Río Hondo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 108
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 344
+
+CALLES:
+- Calle 3 La Auricaria
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Boulevard Bahía Cancún
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 114
+
+CALLES:
+- 11 El Eucalipto
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 137
+
+CALLES:
+- Avenida Río Hondo
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 118
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 339
+
+CALLES:
+- Calle 5 La Auricaria
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 194
+
+CALLES:
+- Calle 22 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle 19 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Calle 17 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 186
+
+CALLES:
+- Calle 20 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 208
+
+CALLES:
+- Calle 24 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 223
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle 15 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 229
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 638
+
+CALLES:
+- Privada 15 El Zapote
+- Privada 9 El Zapote
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 184
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle 13 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 525
+
+CALLES:
+- Calle 16 El Laurel
+- Privada 12 El Laurel
+- Privada 14 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 158
+
+CALLES:
+- Calle 11 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 9 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 7 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 666
+
+CALLES:
+- 1 El Laurel
+- 3 El Laurel
+- 5 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 125
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 256
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 266
+
+CALLES:
+- Calle 4 El Laurel
+- Calle 6 El Laurel
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 244
+
+CALLES:
+- Avenida Tules
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Tules
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 169
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Jardin de Niños Tumben K'in
+- Primaria Ek Balam
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Muyil
+- Privada El Zapote
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 278
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Avenida Nakbe
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 152
+
+CALLES:
+- Quirigua
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 186
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 174
+
+CALLES:
+- Petén
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 176
+
+CALLES:
+- Cerrada Tikal
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 165
+
+CALLES:
+- Cerrada Coba
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 218
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 316
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Bakalal
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 191
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle Kaniste
+
+DIVISIONES:
+- Supermanzana 245
+- Supermanzana 247
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 62
+
+DIVISIONES:
+- Oxxo Gas
+- Supermanzana 245
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 245
+
+---
+
+MANZANA: 308
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 457
+
+CALLES:
+- Avenida Nakbe
+- Ceibal
+- Cerrada Coba
+- Petén
+- Uaxactún
+
+DIVISIONES:
+- Supermanzana 247
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Avenida Rancho Viejo
+
+---
+
+MANZANA: 44
+
+CALLES:
+- Avenida Rancho Viejo
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+- Calle Cantera
+- Calle Obsidiana
+
+---
+
+MANZANA: 136
+
+CALLES:
+- Avenida Cancún
+- Privada Laguna
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Pedregal
+- Calle Ónix
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Privada Rejoyada
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Avenida Cancún
+
+---
+
+MANZANA: 16
+
+CALLES:
+- Privada Río Sumacinta
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Yum Kaax

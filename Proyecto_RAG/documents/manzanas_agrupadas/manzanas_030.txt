@@ -1,0 +1,858 @@
+MANZANA: 380
+
+CALLES:
+- Calle Guerrero
+- Calle Oaxaca
+- Calle Puebla
+- Calle Sonora
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 122
+
+CALLES:
+- Calle Quintana Roo
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 165
+
+CALLES:
+- Calle Yucatán
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle Yucatán
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Yucatán
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calle Yucatán
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 13
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 133
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 76
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle Chabacano
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Calle Chabacano
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 24
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle 130
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Calle 126
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 80
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 125
+
+CALLES:
+- Calle Oaxaca
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle Oaxaca
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 217
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 213
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 21
+
+DIVISIONES:
+- Supermanzana 77
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calle 134
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 134
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle 130
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 110
+
+CALLES:
+- Calle 130
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 130
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 134
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 83
+
+CALLES:
+- Calle Oaxaca
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Hertz
+- KFC
+
+CALLES:
+- Avenida Xcaret
+
+DIVISIONES:
+- Suburbia
+- Walmart
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Casa de La Cultura
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Palenque
+
+DIVISIONES:
+- Auditorio Casa de la Cultura
+- Campo de Futbol Pepe Gomez
+- Ka´Yok´ Planetario
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- BBVA México
+- Banco Santander
+- HSBC
+- La Europea
+- Starbucks
+
+DIVISIONES:
+- Plaza Hollywood
+- Supermanzana 35
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Xcaret
+
+DIVISIONES:
+- Cruz Roja Mexicana
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Supermanzana 21
+
+CALLES:
+- Avenida Mayapán
+
+DIVISIONES:
+- Costco
+- MEGA Soriana
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Rubí
+
+DIVISIONES:
+- Plaza Hollywood
+- Supermanzana 35
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Plaza Caracol
+
+CALLES:
+- Avenida Cobá
+- Avenida Tankah
+
+DIVISIONES:
+- Pemex
+- Supermanzana 35
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Banco Santander
+- Grand Mambo Cafe
+- Green & Wash
+- Green Wash
+- Hong Kong
+- Las Tostadillas del Mar
+- Scotiabank
+
+CALLES:
+- Avenida Cobá
+
+DIVISIONES:
+- Gulf
+- Supermanzana 35
+
+---
+
+MANZANA: 1
+
+LUGARES:
+- El Portón
+- R2 to hotel zone
+- XHCCU TVCun
+- sam
+
+CALLES:
+- Avenida Labná
+- Avenida Xcaret
+
+DIVISIONES:
+- Sam's Club
+- Vips
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Cerrada Yaxchilán
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 32
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 30A
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle 32
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle 30A
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle 32A
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Calle 34 A
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle 34 A
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 34 A
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 30
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Calle 30
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Calle 30
+
+---
+
+MANZANA: 18
+
+CALLES:
+- Calle 36
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Calle 36
+
+---
+
+MANZANA: 90
+
+CALLES:
+- Calle 36
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle 36
+
+---
+
+MANZANA: 32
+
+LUGARES:
+- Farmacias del Ahorro
+
+---
+
+MANZANA: 15
+
+CALLES:
+- Avenida Nichupté
+
+---
+
+MANZANA: 6
+
+CALLES:
+- Avenida Nichupté
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle 38
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 38
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 38
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 12
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Calle 12
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Andrés Quintana Roo
+
+DIVISIONES:
+- Lagas
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Avenida Chichen-Itzá
+
+---
+
+MANZANA: 55
+
+CALLES:
+- Calle 12
+
+---
+
+MANZANA: 95
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 103
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 126
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 122
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 131
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 130
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 83
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 101
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 119
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 93
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 82
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 75
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 76
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 69
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 100
+
+CALLES:
+- Calle 80
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Escuela abierta ICAT
+- Primaria armada de México
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 98
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 71
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 111
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 45
+
+DIVISIONES:
+- Supermanzana 221
+
+---
+
+MANZANA: 54
+
+DIVISIONES:
+- Supermanzana 221

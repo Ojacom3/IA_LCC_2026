@@ -1,0 +1,933 @@
+MANZANA: 5
+
+CALLES:
+- Bacalar
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Bacalar
+- Chancanab
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Calle Guerrero
+- Chancanab
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Tres Palos
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 19
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Macax
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzan 30
+
+---
+
+MANZANA: 123
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 102
+
+LUGARES:
+- café, por favor
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 62
+
+CALLES:
+- Calle Tanlum
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 59
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 50
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle Yucaxiu
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 46
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 86
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 60
+
+CALLES:
+- Tixcocob
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 44
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle Kabáh
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 87
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle Maxcanú
+- Calle Tekanto
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Tixcocob
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 64
+
+CALLES:
+- Calle Xocchel
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 124
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 88
+
+CALLES:
+- Calle Kabáh
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 70
+
+DIVISIONES:
+- Supermanzana 58
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Escuela Primaria Francisco I. Madero
+- Supermanzana 58
+
+---
+
+MANZANA: 49
+
+DIVISIONES:
+- Dunosusa
+- Estacionamiento de Oxxo
+- Oxxo
+- Supermanzana 58
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- El Granero
+- Supermanzana 58
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Madero
+- Calle Mazatlán
+- Morelos
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 31
+
+CALLES:
+- Calle Acapulco
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 26
+
+CALLES:
+- Calle Acapulco
+- Calle Las Truchas
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 3
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Ensenada
+- Calle Madero
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Madero
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 47
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Morelos
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Morelos
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle Progreso
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 49
+
+LUGARES:
+- Oxxo
+
+CALLES:
+- Calle Ensenada
+- Calle Las Truchas
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 51
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Avenida Puertos
+- Morelos
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 17
+
+LUGARES:
+- Cheesters
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 22
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 39
+
+LUGARES:
+- Barbacoa
+- Pollo Brujo
+
+CALLES:
+- Calle Ensenada
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 18
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 8
+
+LUGARES:
+- Primo
+
+CALLES:
+- Calle Progreso
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 24
+
+CALLES:
+- Calle Progreso
+- Progreso
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 25
+
+CALLES:
+- Progreso
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Progreso
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 21
+
+CALLES:
+- Progreso
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 27
+
+CALLES:
+- Progreso
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 23
+
+CALLES:
+- Progreso
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 27
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 25
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 29
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 34
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Morelos
+
+DIVISIONES:
+- Supermanzana 31
+
+---
+
+MANZANA: 33
+
+CALLES:
+- Calle Progreso
+- Calle Tampico
+
+DIVISIONES:
+- Oxxo
+- Supermanzana 31
+
+---
+
+MANZANA: 3
+
+LUGARES:
+- Envío de paquetes/cargas a Cuba
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chalchuapa
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- LaGas
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Santander
+- Walmart
+
+CALLES:
+- Avenida Tonina
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Cobá
+
+DIVISIONES:
+- Chedraui
+- Mobil
+- Supermanzana 36
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Cobá
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Casa de los Abuelos
+- Papa Bill
+- Sushi Akai
+
+CALLES:
+- Avenida Cobá
+
+DIVISIONES:
+- McDonald's
+- Supermanzana 36
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Xcaret
+
+DIVISIONES:
+- Estadio Beto Avila
+- Estadio Olímpico Andrés Quintana Roo
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 36
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Blockbuster
+
+CALLES:
+- Avenida Cobá
+- Avenida Palenque
+
+DIVISIONES:
+- Elektra
+- OfficeMax
+- Supermanzana 36
+
+---
+
+MANZANA: 5
+
+CALLES:
+- Avenida La Luna
+- Avenida Xcaret
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Pescador
+
+DIVISIONES:
+- La Lupe
+
+---
+
+MANZANA: 35
+
+LUGARES:
+- Oxxo
+
+CALLES:
+- Galeon
+
+DIVISIONES:
+- Parroquia de Cristo Resucitado
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Marina Chac Chi
+
+---
+
+MANZANA: 47
+
+LUGARES:
+- Restauran Hollerik
+- Sirenas Raw Bar
+- Spa Miile
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Occidental Costa Cancún
+
+---
+
+MANZANA: 116
+
+CALLES:
+- Calle Pescador
+
+---
+
+MANZANA: 179
+
+LUGARES:
+- Banco Intercam Cancun
+
+CALLES:
+- Acceso Isla Mujeres Tour
+- Ciclovía Zona Hotelera 1ra Etapa
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- My Friend drugs & deli
+- Starbucks
+
+CALLES:
+- Galeon
+
+DIVISIONES:
+- Parroquia de Cristo Resucitado
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Parroquia de Cristo Resucitado
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Cale Albatros
+- Calle Flamingos
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Pok Ta Pok
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Pok Ta Pok
+
+---
+
+MANZANA: 38
+
+LUGARES:
+- GO Mart
+- La Euopea Express
+- La Palapa Belga
+- Mini Market
+- Subway
+
+CALLES:
+- Boulevard Kukulcán
+- Calle Quetzal
+- Paseo Pok Ta Pok
+
+DIVISIONES:
+- Pemex
+- Pok Ta Pok
+
+---
+
+MANZANA: 12
+
+CALLES:
+- Calle Colibri
+
+DIVISIONES:
+- Pok Ta Pok
+
+---
+
+MANZANA: 46
+
+CALLES:
+- Calle Cenzontle
+
+DIVISIONES:
+- Pok Ta Pok
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Cale Albatros
+- Calle Gaviota
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Pok Ta Pok
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Ferry Isla Mujeres
+- Oxxo
+
+CALLES:
+- Ciclovía Zona Hotelera 1ra Etapa
+
+DIVISIONES:
+- Playa Tortugas
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Golden Scissors Barbershop
+- La Mestiza, Asada Al Carbón
+- La Rossti MX
+
+CALLES:
+- Calle Quetzal

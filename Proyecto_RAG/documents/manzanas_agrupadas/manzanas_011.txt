@@ -1,0 +1,956 @@
+MANZANA: 141
+
+CALLES:
+- Avenida Puerto Juárez
+- Calle 43 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 163
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 165
+
+CALLES:
+- Calle 43 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 163
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 35
+
+CALLES:
+- Diagonal Tulum
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 89
+
+---
+
+MANZANA: 57
+
+DIVISIONES:
+- Supermanzana 89
+
+---
+
+MANZANA: 324
+
+LUGARES:
+- Bici Cross
+
+CALLES:
+- Calle 44
+- Calle 46 Poniente
+
+DIVISIONES:
+- Supermanzana 89
+
+---
+
+MANZANA: 172
+
+CALLES:
+- Calle 46 Poniente
+
+DIVISIONES:
+- Supermanzana 89
+
+---
+
+MANZANA: 136
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle 36 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 109
+
+CALLES:
+- Calle 27 Norte
+- Calle 36 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 123
+
+CALLES:
+- Calle 27 Norte
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 131
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 144
+
+CALLES:
+- Calle 36 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 132
+
+CALLES:
+- Calle 31 Norte
+- Calle 36 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 175
+
+CALLES:
+- Calle 30 Oriente
+- Calle 33 Norte
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 159
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 105
+
+CALLES:
+- Calle 36 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle 36 Oriente
+- Calle 37 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 230
+
+CALLES:
+- Calle 17 Norte
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 251
+
+CALLES:
+- Calle 17 Norte
+- Calle 36 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 143
+
+CALLES:
+- Calle 36 Oriente
+- Calle 41 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+- Súper Akí Colonia
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 65
+- Supermanzana 75
+
+---
+
+MANZANA: 218
+
+CALLES:
+- Calle 34 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 36 Oriente
+- Calle 43 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 163
+
+CALLES:
+- Calle 30 Oriente
+- Calle 9
+
+DIVISIONES:
+- Supermanzana 65
+- Supermanzana 75
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 65
+- Supermanzana 75
+
+---
+
+MANZANA: 153
+
+CALLES:
+- Calle 34 Oriente
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 93
+
+CALLES:
+- Calle 36 Oriente
+- Calle 45 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 67
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 37
+
+CALLES:
+- Calle 30 Oriente
+
+DIVISIONES:
+- Secundaria Miguel Hidalgo y Costilla
+- Supermanzana 65
+- Supermanzana 75
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 3
+- Calle 34 Oriente
+- Calle 38
+- Diagonal Tulum
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 41
+
+CALLES:
+- Calle 36 Oriente
+- Calle 47 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Calle 36 Oriente
+- Calle 49 Norte
+
+DIVISIONES:
+- Supermanzana 75
+
+---
+
+MANZANA: 8
+
+CALLES:
+- Calle 30 Oriente
+- Calle 47 Norte
+
+DIVISIONES:
+- Supermanzana 68
+
+---
+
+MANZANA: 168
+
+CALLES:
+- Calle 38
+
+DIVISIONES:
+- Supermanzana 89
+
+---
+
+MANZANA: 155
+
+CALLES:
+- Calle 39
+- Calle 40 Poniente
+
+DIVISIONES:
+- Supermanzana 89
+
+---
+
+MANZANA: 39
+
+DIVISIONES:
+- Candelario Lira
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 36
+
+LUGARES:
+- Pizza Casa Jaguar
+
+CALLES:
+- Calle 16 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 9
+
+CALLES:
+- Calle Francisco Villa
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle 16 Norte
+
+DIVISIONES:
+- Distrito 3
+- Supermanzana 74
+
+---
+
+MANZANA: 99
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 127
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 155
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 14
+
+CALLES:
+- Calle 52 Poniente
+- Calle 87
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 113
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 128
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 130
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 137
+
+CALLES:
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 129
+
+CALLES:
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 133
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 124
+
+CALLES:
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 118
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 94
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 37
+
+LUGARES:
+- Farmacias del Ahorro
+
+CALLES:
+- Calle 42
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 20
+
+CALLES:
+- Calle 44 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 45
+
+CALLES:
+- Calle 46
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 58
+
+CALLES:
+- Calle 48 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 50
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle 52 Poniente
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 15
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 65
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 73
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 30
+
+LUGARES:
+- campos piezas
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 8
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 11
+
+CALLES:
+- Calle 56
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 3
+
+CALLES:
+- Calle 56
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 5
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 1
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 3
+
+DIVISIONES:
+- Supermanzana 92
+
+---
+
+MANZANA: 5
+
+DIVISIONES:
+- Escuela Preescolar Rosas de la Infancia
+- Sagrado Corazon de Jesus
+- Supermanzana 94
+
+---
+
+MANZANA: 112
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 115
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 141
+
+CALLES:
+- Avenida Francisco I. Madero
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 82
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 120
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 132
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Calle 34 Poniente
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 112
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 119
+
+DIVISIONES:
+- Supermanzana 94
+
+---
+
+MANZANA: 84
+
+DIVISIONES:
+- Supermanzana 94

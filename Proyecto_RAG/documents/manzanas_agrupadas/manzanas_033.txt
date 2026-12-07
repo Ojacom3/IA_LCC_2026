@@ -1,0 +1,901 @@
+MANZANA: 59
+
+CALLES:
+- Calle 114
+- Copérnico
+
+DIVISIONES:
+- Supermanzana 238
+
+---
+
+MANZANA: 70
+
+CALLES:
+- Calle 116
+- Calle 61
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 47
+
+CALLES:
+- Calle 116-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 126
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 122
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle 120
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 134
+
+CALLES:
+- Calle 116-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 101
+
+CALLES:
+- Calle 116-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 111
+
+CALLES:
+- Calle 116-A
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 61
+
+CALLES:
+- Calle 114
+
+DIVISIONES:
+- Supermanzana 236
+- Supermanzana 238
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Calle 112
+
+DIVISIONES:
+- Supermanzana 238
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Calle 108
+
+DIVISIONES:
+- Supermanzana 238
+
+---
+
+MANZANA: 138
+
+CALLES:
+- Calle 106
+
+DIVISIONES:
+- Supermanzana 238
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Copérnico
+
+DIVISIONES:
+- Supermanzana 236
+
+---
+
+MANZANA: 58
+
+DIVISIONES:
+- Supermanzana 238
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 238
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 238
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Ciclovía Parque Equidad Tramo Av. 20 de noviembre
+
+---
+
+MANZANA: 0
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 89
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 91
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 104
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 103
+
+CALLES:
+- Calle 112
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 128
+
+CALLES:
+- Calle 112
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 28
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 37
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 72
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 81
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 121
+
+CALLES:
+- Calle 112
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 91
+
+CALLES:
+- Calle 114
+- Calle 41
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 114
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 113
+
+CALLES:
+- Calle 114
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 114
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 120
+
+CALLES:
+- Calle 112
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 36
+
+CALLES:
+- Calle 104
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 130
+
+CALLES:
+- Calle 102
+- Calle 3
+- Calle 7
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 53
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 92
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 67
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 97
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 80
+
+CALLES:
+- Calle 116
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 116
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 97
+
+CALLES:
+- Calle 116
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 85
+
+CALLES:
+- Calle 116
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 9
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 78
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle 102
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 95
+
+CALLES:
+- Calle 104
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 78
+
+CALLES:
+- Calle 118
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 96
+
+CALLES:
+- Calle 118
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 94
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 106
+
+CALLES:
+- Calle 118
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle 120
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 98
+
+CALLES:
+- Calle 122
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 218
+
+CALLES:
+- Calle 124
+- Calle Guelaguetza
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 64
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle 3
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Calle 110
+
+DIVISIONES:
+- Supermanzana 239
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle Guelaguetza
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 107
+
+CALLES:
+- Calle Guelaguetza
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 52
+
+CALLES:
+- Calle 25
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 108
+
+CALLES:
+- Calle Guelaguetza
+
+DIVISIONES:
+- Supermanzana 237
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle Conkal
+
+---
+
+MANZANA: 82
+
+CALLES:
+- Calle Conkal
+
+---
+
+MANZANA: 74
+
+CALLES:
+- Calle Conkal
+
+---
+
+MANZANA: 86
+
+CALLES:
+- Calle Lerma
+
+---
+
+MANZANA: 137
+
+CALLES:
+- Calle Conkal
+
+---
+
+MANZANA: 39
+
+CALLES:
+- Calle Yaxcaba
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Retorno Juan de la Barrera
+
+---
+
+MANZANA: 81
+
+CALLES:
+- Calle Xicalango
+
+---
+
+MANZANA: 135
+
+CALLES:
+- Calle Xocchel
+
+---
+
+MANZANA: 57
+
+CALLES:
+- Calle Tekanto
+
+---
+
+MANZANA: 87
+
+CALLES:
+- Calle Yaxcaba
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Tienda de Muebles
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Punto d Gas Cocina
+
+CALLES:
+- Avenida Chichen-Itzá
+- Avenida Industrial
+- Avenida Yaxcaba
+- Chumayel
+
+---
+
+MANZANA: 2
+
+CALLES:
+- Calle 119
+
+---
+
+MANZANA: 68
+
+CALLES:
+- Calle 119
+
+---
+
+MANZANA: 71
+
+CALLES:
+- Calle 119
+
+---
+
+MANZANA: 191
+
+CALLES:
+- Calle Temozón
+
+---
+
+MANZANA: 84
+
+CALLES:
+- Calle Pustunich
+
+---
+
+MANZANA: 77
+
+CALLES:
+- Chumayel
+
+---
+
+MANZANA: 53
+
+CALLES:
+- Maxcanu
+
+---
+
+MANZANA: 79
+
+CALLES:
+- Calle 117
+- Calle Yaxcopoil
+
+---
+
+MANZANA: 73
+
+CALLES:
+- Calle Yaxcopoil
+
+---
+
+MANZANA: 119
+
+CALLES:
+- Calle Yaxcopoil
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Edzná
+
+DIVISIONES:
+- Pemex
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Calle Chalchuapa
+
+---
+
+MANZANA: 29
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 43
+
+CALLES:
+- Avenida Paraíso
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 12
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 30
+
+CALLES:
+- Avenida Paraíso
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 34
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 28
+
+CALLES:
+- Avenida Paraíso
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 56
+
+CALLES:
+- Privada Isla Romántica
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 54
+
+CALLES:
+- Avenida Paraíso
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 35
+
+DIVISIONES:
+- Isla Dorada
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- Armani Exchange
+- Bershka
+- Cinemex
+- H&M
+- HSBC
+- Johnny Rockets
+- L'Occitane
+- La Parilla
+- Lego
+- Miniso
+- Skechers
+- Sonora Grill
+- Starbucks
+- Sunglass Hut
+- Vans
+
+DIVISIONES:
+- La Isla Mall
+
+---
+
+MANZANA: 0
+
+CALLES:
+- Avenida Paraíso
+
+---
+
+MANZANA: 0
+
+LUGARES:
+- 2Cap
+- Alamo
+- Aldo's
+- CHANEL
+- Calzedonia
+- Cambalache
+- Cartier
+- Fat Tuesday
+- HERMÈS
+- Hooters
+- La Parilla
+- McDonald's
+- Oysho
+- Plaza la Isla. Atardecer al lado del muelle
+- Senor Frog
+- Starbucks
+- Taco & Tequila
+- Zara
+- benefit BROWbar san francisco
+
+CALLES:
+- Boulevard Kukulkan
+
+DIVISIONES:
+- 7-Eleven
+- Centro Empresarial Cancun
+- La Isla
+
+---
+
+MANZANA: 55
+
+DIVISIONES:
+- Isla Dorada
