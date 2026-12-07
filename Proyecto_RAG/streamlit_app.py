@@ -9,6 +9,8 @@ import streamlit as st
 
 from urllib.parse import quote
 
+from pathlib import Path
+
 
 # --------------------------------------------------
 # Configuration
@@ -21,10 +23,23 @@ API_URL = "http://127.0.0.1:8000"
 # Page configuration
 # --------------------------------------------------
 
-st.set_page_config(page_title="RAG Chatbot", page_icon="📚", layout="wide")
+st.set_page_config(page_title="Geopy", page_icon="🔎", layout="wide")
 
-st.title("📚 RAG Chatbot")
-st.caption("Asistente de preguntas y respuestas basado en documentos.")
+
+def load_css():
+    css_path = Path(__file__).parent / "ui" / "style.css"
+
+    with open(css_path, encoding="utf-8") as file:
+        st.markdown(
+            f"<style>{file.read()}</style>",
+            unsafe_allow_html=True,
+        )
+
+
+load_css()
+
+st.title("🔎 Geopy")
+st.caption("Asistente geográfico basado en recuperación de información.")
 
 
 # --------------------------------------------------

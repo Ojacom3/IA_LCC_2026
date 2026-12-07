@@ -1,0 +1,113 @@
+/* =========================================
+   GEOPY — Visual identity
+   ========================================= */
+
+:root {
+    --walnut: #3B2A22;
+    --green: #557A46;
+    --ivory: #F6F4EF;
+    --white: #FFFFFF;
+    --brown: #6B4F3F;
+    --pale-green: #E8EFE5;
+}
+
+/* General application */
+
+.stApp {
+    background-color: var(--ivory);
+    color: var(--walnut);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Main content */
+
+main .block-container {
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3 {
+    color: var(--walnut);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 600;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: var(--white);
+    border-right: 1px solid #E5E0D8;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: var(--walnut);
+}
+
+/* Buttons */
+
+.stButton>button {
+    background-color: var(--walnut);
+    color: var(--white);
+    border: 1px solid var(--walnut);
+    border-radius: 8px;
+    font-family: Georgia, "Times New Roman", serif;
+    transition: background-color 0.2s ease;
+}
+
+.stButton>button:hover {
+    background-color: var(--green);
+    border-color: var(--green);
+    color: var(--white);
+}
+
+/* Inputs */
+
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] {
+    background-color: var(--white);
+    border-radius: 8px;
+}
+
+/* Chat messages */
+
+[data-testid="stChatMessage"] {
+    background-color: var(--white);
+    border: 1px solid #E8E3DB;
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+/* Chat input */
+
+[data-testid="stChatInput"] {
+    background-color: var(--white);
+    border: 1px solid #D9D1C7;
+    border-radius: 10px;
+}
+
+/* Expanders */
+
+[data-testid="stExpander"] {
+    background-color: var(--white);
+    border: 1px solid #E8E3DB;
+    border-radius: 10px;
+}
+
+/* Links */
+
+a {
+    color: var(--green);
+}
+
+/* Dividers */
+
+hr {
+    border-color: #E5E0D8;
+}
