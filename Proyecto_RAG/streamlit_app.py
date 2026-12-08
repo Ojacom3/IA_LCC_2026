@@ -11,6 +11,7 @@ from urllib.parse import quote
 
 from pathlib import Path
 
+from app.map_view import display_locations_map
 
 # --------------------------------------------------
 # Configuration
@@ -160,16 +161,40 @@ with st.sidebar:
 # Chat history
 # --------------------------------------------------
 
-for message in st.session_state.messages:
+
+for i, message in enumerate(st.session_state.messages):
     with st.chat_message(message["role"]):
-        st.markdown(message["content"])
+        locations = message.get("geocoded_locations", [])
 
-        if message["role"] == "assistant" and message.get("citations"):
-            with st.expander("Consultar fuentes"):
-                for citation in message["citations"]:
-                    st.markdown(f"**[{citation['index']}] {citation['source']}**")
+        if message["role"] == "assistant" and locations:
+            left_column, right_column = st.columns([1, 1], gap="medium")
 
-                    st.write(citation["text"])
+            with left_column:
+                st.markdown(message["content"])
+
+                if message.get("citations"):
+                    with st.expander("Consultar fuentes"):
+                        for citation in message["citations"]:
+                            st.markdown(
+                                f"**[{citation['index']}] {citation['source']}**"
+                            )
+                            st.write(citation["text"])
+
+            with right_column:
+                st.caption("Ubicaciones mencionadas")
+                display_locations_map(
+                    locations,
+                    key=f"map_{i}",
+                )
+
+        else:
+            st.markdown(message["content"])
+
+            if message["role"] == "assistant" and message.get("citations"):
+                with st.expander("Consultar fuentes"):
+                    for citation in message["citations"]:
+                        st.markdown(f"**[{citation['index']}] {citation['source']}**")
+                        st.write(citation["text"])
 
 
 # --------------------------------------------------
@@ -204,8 +229,23 @@ if question:
 
             answer = data["answer"]
             citations = data.get("citations", [])
+            geocoded_locations = data.get("geocoded_locations", [])
 
-            st.markdown(answer)
+            if geocoded_locations:
+                left_column, right_column = st.columns([1, 1], gap="medium")
+
+                with left_column:
+                    st.markdown(answer)
+
+                with right_column:
+                    st.caption("Ubicaciones mencionadas")
+                    display_locations_map(
+                        geocoded_locations,
+                        key=f"map_{len(st.session_state.messages)}",
+                    )
+
+            else:
+                st.markdown(answer)
 
             if data.get("abstained"):
                 st.info("No se encontró evidencia suficiente.")
@@ -218,7 +258,12 @@ if question:
                         st.write(citation["text"])
 
             st.session_state.messages.append(
-                {"role": "assistant", "content": answer, "citations": citations}
+                {
+                    "role": "assistant",
+                    "content": answer,
+                    "citations": citations,
+                    "geocoded_locations": geocoded_locations,
+                }
             )
 
         except requests.HTTPError as error:

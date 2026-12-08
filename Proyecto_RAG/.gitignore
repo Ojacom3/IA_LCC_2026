@@ -20,7 +20,10 @@ __pycache__/
 .ipynb_checkpoints/
 
 # ChromaDB (base de datos local)
-chroma/
+# chroma/
 
 # Todas las manzanas
 documents/manzanas/*
+
+# Datos tipo CSV
+data/

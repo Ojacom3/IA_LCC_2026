@@ -7,7 +7,7 @@ import streamlit as st
 from streamlit_folium import st_folium
 
 
-def display_locations_map(locations: list[dict]):
+def display_locations_map(locations: list[dict], key: str):
     """
     Display geocoded locations on an interactive Folium map.
 
@@ -52,11 +52,17 @@ def display_locations_map(locations: list[dict]):
             ),
         ).add_to(map_object)
 
+    print(f"Ubicaciones recibidas: {len(locations)}")
+
+    for location in locations:
+        print(location["toponym"], location["latitude"], location["longitude"])
+
     # Display map in Streamlit.
     st_folium(
         map_object,
-        width=None,
-        height=450,
+        # width=350,
+        height=350,
         use_container_width=True,
         returned_objects=[],
+        key=key,
     )

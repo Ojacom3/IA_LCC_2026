@@ -10,8 +10,8 @@ import os
 from dotenv import load_dotenv
 from google import genai
 
-from location_parser import parse_locations
-from geocoder import geocode_locations
+from app.location_parser import parse_locations
+from app.geocoder import geocode_locations
 
 
 DEFAULT_MODEL = "gemini-3.8-flash"

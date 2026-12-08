@@ -168,6 +168,8 @@ def query_documents(request: QueryRequest):
             "abstained": generated["abstained"],
             "citations": generated["citations"],
             "retrieved_count": len(results),
+            "locations": generated["locations"],
+            "geocoded_locations": generated["geocoded_locations"],
         }
 
     except Exception as error:
