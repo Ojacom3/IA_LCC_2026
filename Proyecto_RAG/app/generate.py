@@ -10,6 +10,9 @@ import os
 from dotenv import load_dotenv
 from google import genai
 
+from location_parser import parse_locations
+from geocoder import geocode_locations
+
 
 DEFAULT_MODEL = "gemini-3.8-flash"
 
@@ -156,6 +159,40 @@ class GeminiGenerator:
         Alfredo V. Bonfil, en el municipio de Benito Juárez,
         Quintana Roo, México.
 
+        EXTRACCIÓN DE TOPÓNIMOS
+
+        Además de responder la pregunta del usuario, identifica los nombres
+        de lugares geográficos concretos que sean relevantes para su respuesta.
+
+        Reglas:
+        1. Extrae únicamente topónimos respaldados por la pregunta o por
+          la información recuperada.
+        2. Conserva el nombre tal como aparece en las fuentes cuando sea posible.
+        3. No inventes nombres de calles, colonias, establecimientos o lugares.
+        4. Prioriza ubicaciones concretas mencionadas explícitamente.
+        5. No extraigas conceptos geográficos demasiado generales si no
+          representan una ubicación identificable.
+        6. Si existen varios topónimos relevantes, sepáralos mediante punto y coma.
+        7. Si no existe ningún topónimo concreto que pueda localizarse,
+          utiliza NONE.
+
+        Al FINAL de tu respuesta, agrega obligatoriamente una etiqueta
+        con este formato:
+
+        [[LOCATIONS: nombre_del_lugar]]
+
+        Si hay varios lugares:
+
+        [[LOCATIONS: lugar_1; lugar_2]]
+
+        Si no hay ubicaciones identificables:
+
+        [[LOCATIONS: NONE]]
+
+        La etiqueta debe aparecer en una línea independiente.
+        No escribas explicaciones después de ella.
+
+
         CONTEXTO RECUPERADO:
 
         {context}
@@ -172,10 +209,16 @@ class GeminiGenerator:
             model=self.model, contents=prompt
         )
 
-        answer = (response.text or "").strip()
+        raw_answer = (response.text or "").strip()
 
-        if not answer:
+        if not raw_answer:
             raise RuntimeError("Gemini returned an empty response.")
+
+        # Extract geographic locations.
+        parsed = parse_locations(raw_answer)
+        answer = parsed["answer"]
+        locations = parsed["locations"]
+        geocoded_locations = geocode_locations(locations)
 
         abstained = ABSTENTION_MESSAGE.lower() in answer.lower()
 
@@ -192,4 +235,10 @@ class GeminiGenerator:
                     }
                 )
 
-        return {"answer": answer, "abstained": abstained, "citations": citations}
+        return {
+            "answer": answer,
+            "abstained": abstained,
+            "citations": citations,
+            "locations": locations,
+            "geocoded_locations": geocoded_locations,
+        }
