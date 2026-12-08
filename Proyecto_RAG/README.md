@@ -252,6 +252,26 @@ Proyecto_RAG/
 - El uso de Google Gemini puede estar sujeto a límites y condiciones del proveedor.
 - La base de datos vectorial se almacena localmente mediante ChromaDB.
 
+## Evidencias de funcionamiento
+
+### 1. Respuesta desde Streamlit
+
+La siguiente captura muestra una consulta realizada desde la interfaz de usuario, incluyendo la respuesta generada, sus citas y las puntuaciones de recuperación.
+
+![Respuesta de Geopy en Streamlit](evidencias/streamlit_respuesta.png)
+
+### 2. Respuesta desde FastAPI
+
+Esta evidencia muestra la misma consulta procesada directamente mediante la API de FastAPI.
+
+![Respuesta de Geopy desde FastAPI](evidencias/fastapi_respuesta.png)
+
+### 3. Abstención ante consultas fuera del dominio
+
+Se presenta una consulta que no pertenece al dominio geográfico del corpus y la respuesta de abstención del sistema.
+
+![Abstención de Geopy](evidencias/abstencion.png)
+
 ## Autoría
 
 Proyecto desarrollado como parte de la asignatura de Inteligencia Artificial de la Licenciatura en Ciencias de la Computación, Universidad Autónoma de Yucatán (UADY).
